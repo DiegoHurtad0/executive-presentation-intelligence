@@ -1,0 +1,4 @@
+campaign,media_spend_usd,mature_payout_usd,payout_to_spend,media_only_contribution_usd
+A,1000,1250,1.25,250
+B,1000,800,0.8,-200
+C,1000,950,0.95,-50

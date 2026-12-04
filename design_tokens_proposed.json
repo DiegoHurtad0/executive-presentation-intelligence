@@ -1,0 +1,84 @@
+{
+  "status": "proposed; contrast only",
+  "palettes": {
+    "A": {
+      "navy_900": "#0B2540",
+      "navy_700": "#123B5D",
+      "blue_600": "#175D8D",
+      "blue_500": "#1D76A7",
+      "slate_700": "#334B5C",
+      "slate_600": "#4A6578",
+      "teal_400": "#24A6B7",
+      "surface": "#F4F7F9",
+      "line": "#E6EDF1",
+      "background": "#FFFFFF"
+    },
+    "B": {
+      "primary": "#202124",
+      "accent": "#991F36",
+      "secondary_accent": "#C53D50",
+      "secondary_text": "#52606D",
+      "neutral": "#D9DEE3",
+      "surface": "#F7F5F6",
+      "background": "#FFFFFF"
+    },
+    "C": {
+      "primary": "#103C35",
+      "accent": "#007F5F",
+      "secondary_accent": "#36A681",
+      "secondary_text": "#455C55",
+      "neutral": "#DCECE5",
+      "surface": "#F1F7F4",
+      "background": "#FFFFFF"
+    },
+    "D": {
+      "primary": "#171F2C",
+      "secondary": "#34465A",
+      "accent": "#A18450",
+      "secondary_text": "#58616C",
+      "neutral": "#E9E5DE",
+      "surface": "#F3F1EC",
+      "background": "#FAF9F6"
+    },
+    "E": {
+      "primary": "#172B4D",
+      "accent": "#315EA8",
+      "secondary_accent": "#087E8B",
+      "secondary_text": "#475569",
+      "neutral": "#CBD5E1",
+      "surface": "#F4F7FB",
+      "background": "#FFFFFF"
+    },
+    "F": {
+      "primary": "#15182E",
+      "accent": "#5145CD",
+      "secondary_accent": "#087E8B",
+      "secondary_text": "#4C5673",
+      "neutral": "#A3ADD0",
+      "surface": "#F7F8FC",
+      "background": "#FFFFFF"
+    }
+  },
+  "semantic": {
+    "positive": {
+      "text": "#166534",
+      "surface": "#EAF5ED"
+    },
+    "negative": {
+      "text": "#B42318",
+      "surface": "#FDECEA"
+    },
+    "warning": {
+      "text": "#92400E",
+      "surface": "#FFF4DF"
+    },
+    "information": {
+      "text": "#1D4E89",
+      "surface": "#EAF2FB"
+    },
+    "unknown": {
+      "text": "#64748B",
+      "surface": "#F1F5F9"
+    }
+  }
+}

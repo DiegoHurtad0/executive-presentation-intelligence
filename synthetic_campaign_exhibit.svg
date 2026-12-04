@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Only campaign A exceeds media-spend break-even</title>
+<desc id="desc">Synthetic: payout-to-spend A 1.25, C 0.95, B 0.80; overall 1.00. All-in economics unknown.</desc>
+<rect width="1200" height="675" fill="#FFFFFF"/>
+<text x="54" y="51" font-family="Arial, sans-serif" font-size="16" fill="#4A6578" font-weight="bold" text-anchor="start">ILLUSTRATIVE DATA — NOT COMPANY PERFORMANCE</text>
+<text x="54" y="105" font-family="Arial, sans-serif" font-size="36" fill="#0B2540" font-weight="bold" text-anchor="start">Only campaign A exceeds media-spend break-even</text>
+<text x="54" y="142" font-family="Arial, sans-serif" font-size="23" fill="#334B5C" font-weight="normal" text-anchor="start">Mature payout ÷ media spend, USD; three hypothetical campaigns</text>
+<line x1="180" y1="211" x2="180" y2="474" stroke="#E6EDF1" stroke-width="2"/>
+<text x="180" y="505" font-family="Arial, sans-serif" font-size="19" fill="#334B5C" font-weight="normal" text-anchor="middle">0.0x</text>
+<line x1="425.0" y1="211" x2="425.0" y2="474" stroke="#E6EDF1" stroke-width="2"/>
+<text x="425.0" y="505" font-family="Arial, sans-serif" font-size="19" fill="#334B5C" font-weight="normal" text-anchor="middle">0.5x</text>
+<line x1="670" y1="211" x2="670" y2="474" stroke="#E6EDF1" stroke-width="2"/>
+<text x="670" y="505" font-family="Arial, sans-serif" font-size="19" fill="#334B5C" font-weight="normal" text-anchor="middle">1.0x</text>
+<line x1="915.0" y1="211" x2="915.0" y2="474" stroke="#E6EDF1" stroke-width="2"/>
+<text x="915.0" y="505" font-family="Arial, sans-serif" font-size="19" fill="#334B5C" font-weight="normal" text-anchor="middle">1.5x</text>
+<rect x="180" y="237" width="612.5" height="48" fill="#175D8D"/>
+<text x="148" y="269" font-family="Arial, sans-serif" font-size="24" fill="#334B5C" font-weight="bold" text-anchor="end">A</text>
+<text x="804.5" y="269" font-family="Arial, sans-serif" font-size="23" fill="#334B5C" font-weight="bold" text-anchor="start">1.25x</text>
+<rect x="180" y="316" width="465.5" height="48" fill="#AAB6BF"/>
+<text x="148" y="348" font-family="Arial, sans-serif" font-size="24" fill="#334B5C" font-weight="bold" text-anchor="end">C</text>
+<text x="657.5" y="348" font-family="Arial, sans-serif" font-size="23" fill="#334B5C" font-weight="bold" text-anchor="start">0.95x</text>
+<rect x="180" y="395" width="392.0" height="48" fill="#AAB6BF"/>
+<text x="148" y="427" font-family="Arial, sans-serif" font-size="24" fill="#334B5C" font-weight="bold" text-anchor="end">B</text>
+<text x="584.0" y="427" font-family="Arial, sans-serif" font-size="23" fill="#334B5C" font-weight="bold" text-anchor="start">0.80x</text>
+<line x1="670" y1="208" x2="670" y2="474" stroke="#334B5C" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="670" y="196" font-family="Arial, sans-serif" font-size="18" fill="#334B5C" font-weight="normal" text-anchor="middle">1.00x threshold</text>
+<text x="54" y="565" font-family="Arial, sans-serif" font-size="24" fill="#0B2540" font-weight="bold" text-anchor="start">Aggregate 1.00x. Additional costs and incremental effects are unknown.</text>
+<line x1="54" y1="601" x2="1146" y2="601" stroke="#E6EDF1"/>
+<text x="54" y="632" font-family="Arial, sans-serif" font-size="17" fill="#334B5C" font-weight="normal" text-anchor="start">Source: synthetic_campaign_data.csv | Each campaign spends $1,000 | Media-only threshold</text>
+</svg>
