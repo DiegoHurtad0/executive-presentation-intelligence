@@ -1,0 +1,195 @@
+{
+  "size": [
+    13.333,
+    7.5
+  ],
+  "boxes": {
+    "title": [
+      0.6,
+      0.34,
+      12.133000000000001,
+      0.98
+    ],
+    "context": [
+      0.6,
+      1.43,
+      12.133000000000001,
+      0.42
+    ],
+    "exhibit": [
+      0.6,
+      2.08,
+      12.133000000000001,
+      3.85
+    ],
+    "caveat": [
+      0.6,
+      6.24,
+      12.133000000000001,
+      0.48
+    ],
+    "rule": [
+      0.6,
+      6.91,
+      12.133000000000001,
+      0.015
+    ],
+    "footer": [
+      0.6,
+      7.03,
+      12.133000000000001,
+      0.26
+    ]
+  },
+  "colors": {
+    "title": "0B2540",
+    "body": "334B5C",
+    "focus": "175D8D",
+    "comparison": "4A6578",
+    "grid": "E6EDF1",
+    "background": "FFFFFF",
+    "surface": "F4F7F9"
+  },
+  "font": "Arial",
+  "sizes": {
+    "title_pt": 30,
+    "subtitle_pt": 17,
+    "body_pt": 16,
+    "chart_label_pt": 13,
+    "source_pt": 10.5
+  },
+  "slides": [
+    {
+      "title": "Only campaign A exceeded media-spend break-even",
+      "context": "Mature payout per dollar spent. Media-spend break-even is 1.00×.",
+      "caveat": "Other costs and incremental effects are unknown.",
+      "footer": "Synthetic data  |  Source: synthetic_campaign_data.csv",
+      "notes": "Each synthetic campaign spent $1,000. Only A returned more than its media spend.",
+      "chart": {
+        "labels": [
+          "A",
+          "C",
+          "B"
+        ],
+        "values": [
+          1.25,
+          0.95,
+          0.8
+        ],
+        "name": "Payout / spend"
+      }
+    },
+    {
+      "title": "Combined payout matched media spend at 1.00×",
+      "context": "Campaign reconciliation in USD",
+      "caveat": "Other costs and incremental effects are unknown.",
+      "footer": "Synthetic data  |  Source: synthetic_campaign_data.csv",
+      "notes": "Divide the $3,000 combined payout by $3,000 combined spend. The estimate excludes all other costs.",
+      "table": [
+        [
+          "Campaign",
+          "Media spend",
+          "Mature payout",
+          "Media contribution"
+        ],
+        [
+          "A",
+          "1,000",
+          "1,250",
+          "250"
+        ],
+        [
+          "C",
+          "1,000",
+          "950",
+          "-50"
+        ],
+        [
+          "B",
+          "1,000",
+          "800",
+          "-200"
+        ],
+        [
+          "Total",
+          "3,000",
+          "3,000",
+          "0"
+        ]
+      ]
+    },
+    {
+      "title": "Solo la campaña A recuperó más de un dólar por cada dólar invertido en medios",
+      "context": "Pago maduro por dólar invertido. El umbral de equilibrio es 1.00×.",
+      "caveat": "Se desconocen los demás costos y los efectos incrementales.",
+      "footer": "Datos sintéticos  |  Fuente: synthetic_campaign_data.csv",
+      "notes": "La comparación incluye tres campañas hipotéticas con el mismo gasto en medios.",
+      "chart": {
+        "labels": [
+          "A",
+          "C",
+          "B"
+        ],
+        "values": [
+          1.25,
+          0.95,
+          0.8
+        ],
+        "name": "Pago / gasto"
+      }
+    },
+    {
+      "title": "The observed lift was two points, with a plausible downside",
+      "context": "Conversion per assigned unit in a synthetic randomized experiment",
+      "caveat": "The 95% interval includes zero. Equivalence remains untested.",
+      "footer": "Synthetic data  |  Source: Phase 1A, section 9",
+      "notes": "Independent Bernoulli units. The approximate unpooled Wald interval uses 1.96 standard errors.",
+      "table": [
+        [
+          "Estimate",
+          "Observed result"
+        ],
+        [
+          "Control",
+          "100 / 1,000 (10%)"
+        ],
+        [
+          "Treatment",
+          "120 / 1,000 (12%)"
+        ],
+        [
+          "Absolute difference",
+          "+2.00 pp"
+        ],
+        [
+          "95% interval",
+          "-0.74 to +4.74 pp"
+        ]
+      ]
+    },
+    {
+      "title": "A scaling decision needs cost coverage and an incremental estimate",
+      "context": "Options for the next commercial review",
+      "caveat": "The options are proposals. No budget or rollout has been approved.",
+      "footer": "Synthetic data  |  Source: synthetic_campaign_data.csv",
+      "notes": "The media-only threshold cannot establish all-in profitability or incremental impact.",
+      "table": [
+        [
+          "Option",
+          "Evidence needed",
+          "Trade-off"
+        ],
+        [
+          "Hold allocations",
+          "Monitor mature payout",
+          "Defers a growth decision"
+        ],
+        [
+          "Run a scoped test",
+          "Full costs and assignment design",
+          "Requires time and test capacity"
+        ]
+      ]
+    }
+  ]
+}

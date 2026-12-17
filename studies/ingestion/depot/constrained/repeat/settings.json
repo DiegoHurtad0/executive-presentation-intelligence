@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning": "medium",
+  "prompt_sha256": "666b31d7f606cdfb4fcaad93dac83e8e93a9cfae47d0fbe0d3b138ce06a8c200",
+  "host": "codex",
+  "sample": 2,
+  "schema_sha256": "15242cbcaac471e6b79818b2a56756ad4269001a665a40b61111e9cf860eb611"
+}

@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Campaign media economics",
+    "audience": "Commercial analytics leadership",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "inform",
+    "question": "Which campaigns covered media spend?"
+  },
+  "storyline": [
+    "campaign-comparison",
+    "aggregate"
+  ],
+  "sources": [
+    {
+      "id": "campaign-csv",
+      "kind": "synthetic",
+      "label": "Campaign dataset (campaign-csv)",
+      "locator": "synthetic_campaign_data.csv"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "campaign-rows",
+      "source_id": "campaign-csv",
+      "locator": "Rows A, B and C",
+      "kind": "dataset",
+      "summary": "Three hypothetical campaigns, each spending $1,000.",
+      "limitations": [
+        "Other costs and incremental effects are unknown."
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "a-ratio",
+      "definition": "Mature payout in USD divided by media spend in USD",
+      "population": "Campaign A",
+      "period": "Illustrative completed campaign window",
+      "unit": "x",
+      "missingness": "All three synthetic rows have payout and spend",
+      "evidence_ids": [
+        "campaign-rows"
+      ],
+      "value": "1.25",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "1250"
+        ],
+        "denominators": [
+          "1000"
+        ]
+      }
+    },
+    {
+      "id": "c-ratio",
+      "definition": "Mature payout in USD divided by media spend in USD",
+      "population": "Campaign C",
+      "period": "Illustrative completed campaign window",
+      "unit": "x",
+      "missingness": "All three synthetic rows have payout and spend",
+      "evidence_ids": [
+        "campaign-rows"
+      ],
+      "value": "0.95",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "950"
+        ],
+        "denominators": [
+          "1000"
+        ]
+      }
+    },
+    {
+      "id": "b-ratio",
+      "definition": "Mature payout in USD divided by media spend in USD",
+      "population": "Campaign B",
+      "period": "Illustrative completed campaign window",
+      "unit": "x",
+      "missingness": "All three synthetic rows have payout and spend",
+      "evidence_ids": [
+        "campaign-rows"
+      ],
+      "value": "0.80",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "800"
+        ],
+        "denominators": [
+          "1000"
+        ]
+      }
+    },
+    {
+      "id": "combined-ratio",
+      "definition": "Mature payout in USD divided by media spend in USD",
+      "population": "Campaigns A, B and C",
+      "period": "Illustrative completed campaign window",
+      "unit": "x",
+      "missingness": "All three synthetic rows have payout and spend",
+      "evidence_ids": [
+        "campaign-rows"
+      ],
+      "value": "1.00",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "1250",
+          "950",
+          "800"
+        ],
+        "denominators": [
+          "1000",
+          "1000",
+          "1000"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "only-a",
+      "statement": "Only campaign A exceeded media-spend break-even",
+      "evidence_ids": [
+        "campaign-rows"
+      ],
+      "metric_ids": [
+        "a-ratio",
+        "c-ratio",
+        "b-ratio"
+      ],
+      "epistemic_status": "finding",
+      "verification_scope": "reproduced",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [
+        "Other costs and incremental effects are unknown."
+      ]
+    },
+    {
+      "id": "combined-even",
+      "statement": "Combined payout matched media spend at 1.00×",
+      "evidence_ids": [
+        "campaign-rows"
+      ],
+      "metric_ids": [
+        "combined-ratio"
+      ],
+      "epistemic_status": "finding",
+      "verification_scope": "reproduced",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [
+        "Other costs and incremental effects are unknown."
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "payout-bars",
+      "claim_ids": [
+        "only-a"
+      ],
+      "chart": {
+        "type": "horizontal-bar",
+        "unit": "x",
+        "reference_value": "1.00",
+        "reference_label": "Media-spend break-even",
+        "points": [
+          {
+            "label": "A",
+            "metric_id": "a-ratio"
+          },
+          {
+            "label": "C",
+            "metric_id": "c-ratio"
+          },
+          {
+            "label": "B",
+            "metric_id": "b-ratio"
+          }
+        ]
+      }
+    }
+  ],
+  "slides": [
+    {
+      "id": "campaign-comparison",
+      "title": "Only campaign A exceeded media-spend break-even",
+      "layout": "L04",
+      "claim_ids": [
+        "only-a"
+      ],
+      "exhibit_ids": [
+        "payout-bars"
+      ],
+      "context": "Mature payout per dollar of media spend",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "Other costs and incremental effects are unknown."
+      ],
+      "speaker_notes": "Each campaign spent $1,000 in the illustrative data. The dashed line marks the media-only threshold. Next, reconcile the combined payout."
+    },
+    {
+      "id": "aggregate",
+      "title": "Combined payout matched media spend at 1.00×",
+      "layout": "L02",
+      "claim_ids": [
+        "combined-even"
+      ],
+      "exhibit_ids": [],
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "Other costs and incremental effects are unknown."
+      ],
+      "speaker_notes": "Divide the $3,000 combined payout by $3,000 combined spend. The estimate excludes all other costs."
+    }
+  ]
+}

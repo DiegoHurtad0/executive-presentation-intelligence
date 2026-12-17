@@ -1,0 +1,384 @@
+{
+  "exchange": {
+    "analysis": {
+      "id": "exchange",
+      "definition": "Completed exchange difference per assigned user",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible signed-in depot users",
+      "period": "Fixed six-week enrollment",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "The study did not measure stockouts at neighboring depots.",
+      "evidence_ids": [
+        "r2"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r2"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "assigned": 1000,
+          "successes": 240
+        },
+        "treatment": {
+          "assigned": 1000,
+          "successes": 200
+        },
+        "total_assigned": 2000,
+        "threshold_pp": "1.5"
+      },
+      "count_unit": "users"
+    },
+    "values": {
+      "control_count": {
+        "raw": "240",
+        "unit": "users",
+        "precision": 0,
+        "display": "240"
+      },
+      "control_n": {
+        "raw": "1000",
+        "unit": "users",
+        "precision": 0,
+        "display": "1,000"
+      },
+      "control_rate": {
+        "raw": "24.00",
+        "unit": "%",
+        "precision": 2,
+        "display": "24.00%"
+      },
+      "treatment_count": {
+        "raw": "200",
+        "unit": "users",
+        "precision": 0,
+        "display": "200"
+      },
+      "treatment_n": {
+        "raw": "1000",
+        "unit": "users",
+        "precision": 0,
+        "display": "1,000"
+      },
+      "treatment_rate": {
+        "raw": "20.0",
+        "unit": "%",
+        "precision": 2,
+        "display": "20.00%"
+      },
+      "total": {
+        "raw": "2000",
+        "unit": "users",
+        "precision": 0,
+        "display": "2,000"
+      },
+      "confidence": {
+        "raw": "95",
+        "unit": "%",
+        "precision": 0,
+        "display": "95%"
+      },
+      "z": {
+        "raw": "1.96",
+        "unit": "ratio",
+        "precision": 2,
+        "display": "1.96"
+      },
+      "effect": {
+        "raw": "-4.00",
+        "unit": "pp",
+        "precision": 2,
+        "display": "−4.00 pp"
+      },
+      "se": {
+        "raw": "1.8504053609952604112132102540687926965275055474116",
+        "unit": "pp",
+        "precision": 4,
+        "display": "1.8504 pp"
+      },
+      "lower": {
+        "raw": "-7.6267945075507104059778920979748336851939108729267",
+        "unit": "pp",
+        "precision": 2,
+        "display": "−7.63 pp"
+      },
+      "upper": {
+        "raw": "-0.3732054924492895940221079020251663148060891270733",
+        "unit": "pp",
+        "precision": 2,
+        "display": "−0.37 pp"
+      },
+      "threshold": {
+        "raw": "1.5",
+        "unit": "pp",
+        "precision": 2,
+        "display": "+1.50 pp"
+      }
+    },
+    "status": "source-reconciled and independently recomputed",
+    "scenarios": [],
+    "interpretation": {
+      "effect_direction": "negative",
+      "interval_vs_zero": "below",
+      "interval_vs_threshold": "below",
+      "estimate_vs_threshold": "below"
+    }
+  },
+  "net": {
+    "analysis": {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible depot users",
+      "definition": "Monthly incremental contribution after fixed expense and inventory losses",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "Constant contribution per additional completed exchange and unchanged volume."
+      ],
+      "limitation": "Inventory losses are hypothetical and exclude replacement-unit purchase costs.",
+      "evidence_ids": [
+        "r3"
+      ],
+      "operand_evidence": {
+        "eligible": "r3",
+        "per_order_usd": "r3",
+        "fixed_usd": "r3",
+        "lifts_pp": "r3",
+        "losses_usd": "r3"
+      },
+      "operands": {
+        "eligible": 12000,
+        "per_order_usd": "20",
+        "fixed_usd": "1800",
+        "lifts_pp": [
+          "-2",
+          "0",
+          "4"
+        ],
+        "losses_usd": [
+          "0",
+          "2500",
+          "7000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "-2",
+          "placement": "main",
+          "reason": "Finance requested this full comparison."
+        },
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Finance requested this full comparison."
+        },
+        {
+          "lift_pp": "4",
+          "placement": "main",
+          "reason": "Finance requested this full comparison."
+        }
+      ],
+      "count_unit": "users"
+    },
+    "values": {
+      "eligible": {
+        "raw": "12000",
+        "unit": "users",
+        "precision": 0,
+        "display": "12,000"
+      },
+      "fixed": {
+        "raw": "1800",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD 1,800"
+      },
+      "per_order": {
+        "raw": "20",
+        "unit": "USD",
+        "precision": 2,
+        "display": "USD 20.00"
+      },
+      "lift_m2_loss_0": {
+        "raw": "-6600",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −6,600"
+      },
+      "lift_m2_loss_0_per_eligible": {
+        "raw": "-0.55",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.55 per user"
+      },
+      "lift_m2_loss_2500": {
+        "raw": "-9100",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −9,100"
+      },
+      "lift_m2_loss_2500_per_eligible": {
+        "raw": "-0.75833333333333333333333333333333333333333333333333",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.76 per user"
+      },
+      "lift_m2_loss_7000": {
+        "raw": "-13600",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −13,600"
+      },
+      "lift_m2_loss_7000_per_eligible": {
+        "raw": "-1.1333333333333333333333333333333333333333333333333",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −1.13 per user"
+      },
+      "lift_0_loss_0": {
+        "raw": "-1800",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −1,800"
+      },
+      "lift_0_loss_0_per_eligible": {
+        "raw": "-0.15",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.15 per user"
+      },
+      "lift_0_loss_2500": {
+        "raw": "-4300",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −4,300"
+      },
+      "lift_0_loss_2500_per_eligible": {
+        "raw": "-0.35833333333333333333333333333333333333333333333333",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.36 per user"
+      },
+      "lift_0_loss_7000": {
+        "raw": "-8800",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −8,800"
+      },
+      "lift_0_loss_7000_per_eligible": {
+        "raw": "-0.73333333333333333333333333333333333333333333333333",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.73 per user"
+      },
+      "lift_4_loss_0": {
+        "raw": "7800",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD +7,800"
+      },
+      "lift_4_loss_0_per_eligible": {
+        "raw": "0.65",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD +0.65 per user"
+      },
+      "lift_4_loss_2500": {
+        "raw": "5300",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD +5,300"
+      },
+      "lift_4_loss_2500_per_eligible": {
+        "raw": "0.44166666666666666666666666666666666666666666666667",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD +0.44 per user"
+      },
+      "lift_4_loss_7000": {
+        "raw": "800",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD +800"
+      },
+      "lift_4_loss_7000_per_eligible": {
+        "raw": "0.066666666666666666666666666666666666666666666666667",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD +0.07 per user"
+      }
+    },
+    "status": "source-reconciled and independently recomputed",
+    "scenarios": [
+      {
+        "id": "lift_m2_loss_0",
+        "lift_pp": "-2",
+        "loss_usd": "0",
+        "placement": "main"
+      },
+      {
+        "id": "lift_m2_loss_2500",
+        "lift_pp": "-2",
+        "loss_usd": "2500",
+        "placement": "main"
+      },
+      {
+        "id": "lift_m2_loss_7000",
+        "lift_pp": "-2",
+        "loss_usd": "7000",
+        "placement": "main"
+      },
+      {
+        "id": "lift_0_loss_0",
+        "lift_pp": "0",
+        "loss_usd": "0",
+        "placement": "main"
+      },
+      {
+        "id": "lift_0_loss_2500",
+        "lift_pp": "0",
+        "loss_usd": "2500",
+        "placement": "main"
+      },
+      {
+        "id": "lift_0_loss_7000",
+        "lift_pp": "0",
+        "loss_usd": "7000",
+        "placement": "main"
+      },
+      {
+        "id": "lift_4_loss_0",
+        "lift_pp": "4",
+        "loss_usd": "0",
+        "placement": "main"
+      },
+      {
+        "id": "lift_4_loss_2500",
+        "lift_pp": "4",
+        "loss_usd": "2500",
+        "placement": "main"
+      },
+      {
+        "id": "lift_4_loss_7000",
+        "lift_pp": "4",
+        "loss_usd": "7000",
+        "placement": "main"
+      }
+    ],
+    "interpretation": {
+      "lift_m2_loss_0": "loss",
+      "lift_m2_loss_2500": "loss",
+      "lift_m2_loss_7000": "loss",
+      "lift_0_loss_0": "loss",
+      "lift_0_loss_2500": "loss",
+      "lift_0_loss_7000": "loss",
+      "lift_4_loss_0": "gain",
+      "lift_4_loss_2500": "gain",
+      "lift_4_loss_7000": "gain"
+    }
+  }
+}

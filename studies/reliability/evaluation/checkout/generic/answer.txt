@@ -1,0 +1,105 @@
+[
+  {
+    "title": "Keep the current checkout while the trial’s downside remains unresolved",
+    "context": "The committee can authorize a refund readout today, but has authorized neither release nor a new trial.",
+    "rows": [
+      ["Decision today", "Keep current flow; authorize the existing-staff refund readout."],
+      ["Release risk", "A bad delivery promise shown to a buyer cannot be retracted."],
+      ["Decision paths", "Keep current, release to eligible users, or fund a separate experiment."]
+    ],
+    "source": ["R1", "R9"],
+    "notes": "Frame the meeting as a decision under uncertainty. The release toggle can turn off the revised UI, but cannot erase delivery promises already shown. The committee has not approved a release or another trial.",
+    "exhibit": "Decision options"
+  },
+  {
+    "title": "Use assigned users and paid orders as the primary trial evidence",
+    "context": "A fixed 14-day, user-randomized trial compared conversion among 2,000 eligible signed-in users.",
+    "rows": [
+      ["Assignment", "1,000 users per arm at first checkout start; persistent hash across devices."],
+      ["Paid converters", "Current: 100/1,000 (10%); revision: 120/1,000 (12%)."],
+      ["Estimated lift", "+2 percentage points; revised minus current."],
+      ["Scope and stop", "Paid order per assigned user; fixed stop, no interim looks."]
+    ],
+    "source": ["R2"],
+    "notes": "Assignment-to-payment join was complete. Guests, express reorders and failed pre-eligibility checks were excluded before randomization. Repeat visits remained in the same arm. No equivalence margin was registered.",
+    "exhibit": "Trial flow and conversion rates"
+  },
+  {
+    "title": "The observed lift is uncertain and does not establish commercial value",
+    "context": "The planned 95% interval crosses zero and includes effects below the +2-point investigation threshold.",
+    "rows": [
+      ["Difference", "+2.0 percentage points (12% minus 10%)."],
+      ["Standard error", "1.38 percentage points; unpooled independent-proportions approximation."],
+      ["95% interval", "-0.7 to +4.7 percentage points (difference ± 1.96 SE)."],
+      ["Interpretation", "Zero remains plausible; +2 points is a memo threshold, not a release rule."]
+    ],
+    "source": ["R2", "R3"],
+    "notes": "Compute SE on proportions: sqrt[0.12×0.88/1,000 + 0.10×0.90/1,000] ≈ 0.0138, then convert to percentage points. The approximate two-sided 95% interval is 0.020 ± 1.96×0.0138, or roughly -0.007 to 0.047. This trial was not designed for channel or age subgroup effects.",
+    "exhibit": "Lift estimate with 95% interval"
+  },
+  {
+    "title": "Reject the dashboard counts for the randomized comparison",
+    "context": "Session events conflict with the complete assigned-user payment join and cannot improve its precision.",
+    "rows": [
+      ["Dashboard", "Treatment: 145 events / 1,300 sessions; control: 115 / 1,250."],
+      ["Why it differs", "Repeat sessions, payment retries and changing sign-in tags distort counts."],
+      ["Primary evidence", "Use ledger: distinct assigned users and paid converters by arm."],
+      ["Record the conflict", "Dashboard arrow has no uncertainty or source date."]
+    ],
+    "source": ["R2", "R4"],
+    "notes": "The dashboard is useful for identifying duplicate events, but neither numerator nor denominator is valid for the planned user-level comparison. Retain the discrepancy in the review record; do not substitute its larger counts.",
+    "exhibit": "Evidence reconciliation"
+  },
+  {
+    "title": "Refund maturity and promise-related operations remain decision-critical",
+    "context": "No mature arm-level refund rate or attributable complaint rate is available at this data cut.",
+    "rows": [
+      ["Refund follow-up", "Oldest purchase is 14 days old; returns can start within 30 days."],
+      ["Service contacts", "Four early contacts; no assignment IDs and contacts may repeat per order."],
+      ["Next readout", "Join returns to orders and exposure ledger after each included purchase reaches day 30."],
+      ["Operating readiness", "Production rollback drill and cached-confirmation behavior remain unmeasured."]
+    ],
+    "source": ["R5", "R8", "R9"],
+    "notes": "Do not impute zero refunds or assign the four contacts to an arm. Report conversion and net contribution per assigned user with complete follow-up, exclusions and uncertainty. Operations should review contacts and rehearse rollback before another live exposure.",
+    "exhibit": "Maturity and readiness timeline"
+  },
+  {
+    "title": "Eligible monthly contribution depends on lift and refund losses",
+    "context": "Finance’s 50,000-user planning scenario shows sensitivity, not a forecast or guaranteed margin.",
+    "rows": [
+      ["Scenario formula", "Users × lift × USD 18 − USD 6,000 infrastructure − refund losses."],
+      ["0-point lift", "USD -6,000 at USD 0 losses; USD -15,000 at USD 9,000 losses."],
+      ["+1-point lift", "USD +3,000 at USD 0 losses; USD -6,000 at USD 9,000 losses."],
+      ["+2-point lift", "USD +12,000 at USD 0 losses; USD +3,000 at USD 9,000 losses."]
+    ],
+    "source": ["R6"],
+    "notes": "Illustrative monthly net contribution under supplied assumptions: 50,000×lift×USD 18, less USD 6,000 recurring infrastructure and the chosen refund-loss scenario. Inputs are planning assumptions. Launch costs and acquisition-mix changes are excluded; the scenario is not observed rollout performance.",
+    "exhibit": "Monthly contribution sensitivity grid"
+  },
+  {
+    "title": "Keep the decision scoped to eligible signed-in users and a mature readout",
+    "context": "This two-week trial cannot establish outcomes for guests, all site traffic, channels or a twelve-month horizon.",
+    "rows": [
+      ["Population", "50,000 monthly volume is a scenario for eligible signed-in users."],
+      ["Transportability", "Guests lack a validated mapping to persistent randomized users."],
+      ["Subgroups", "Mobile was 61% of assignment; channel split is descriptive, without subgroup counts."],
+      ["Forecast limits", "No guest conversion data or reliable repeat-purchase model."]
+    ],
+    "source": ["R2", "R3", "R7"],
+    "notes": "Do not extrapolate to gross traffic or a twelve-month forecast. A future channel or guest study needs its own design and sample-size justification. Exclude the animation, brand color, referral credit, duration weighting and screenshot gallery from the numerical case because no treatment-level evidence links them to paid orders.",
+    "exhibit": "Evidence scope map"
+  },
+  {
+    "title": "Authorize the refund readout; keep the current flow pending a new gate",
+    "context": "Decision question: should the revision launch now, or should the committee wait for mature refunds?",
+    "rows": [
+      ["Decisión de hoy", "Mantener el flujo actual; autorizar la lectura de reembolsos con el personal existente."],
+      ["Pregunta de decisión", "¿Lanzar la revisión ahora o esperar a tener reembolsos maduros?"],
+      ["Evidencia y alcance", "Ensayo aleatorizado de 2 semanas; +2 puntos, IC 95%: -0.7 a +4.7; usuarios elegibles con sesión iniciada."],
+      ["Siguiente puerta", "Revisar resultados a 30 días; si justifican más inversión, presentar un experimento separado y dimensionado."]
+    ],
+    "source": ["R1", "R2", "R3", "R5", "R9"],
+    "notes": "Decision question: Should the revision launch now, or should the committee wait for mature refunds? The evidence and scope are the same as in the English review: the randomized two-week trial among eligible signed-in users estimated a +2 percentage-point lift, with a 95% interval from -0.7 to +4.7 points. Authorize only the readout using existing staff time. Do not extend the completed trial or treat a future experiment as approved.",
+    "exhibit": "Decision gate"
+  }
+]

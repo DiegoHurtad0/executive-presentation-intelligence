@@ -1,0 +1,4 @@
+-r ../../experiments/native/requirements.txt
+reportlab==4.4.10
+beautifulsoup4==4.12.3
+websocket-client==1.8.0

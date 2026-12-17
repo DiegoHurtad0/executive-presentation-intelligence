@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "qualifiers": [
+    {
+      "id": "decision",
+      "evidence": "R1",
+      "text": "Keep staffed exchange booking at the current depots.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "authority",
+      "evidence": "R1",
+      "text": "An additional deployment requires separate approval.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "risk",
+      "evidence": "R4",
+      "text": "The study did not measure stockouts at neighboring depots.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "scenario",
+      "evidence": "R3",
+      "text": "Inventory losses are hypothetical and exclude replacement-unit purchase costs.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "alternative",
+      "evidence": "R4",
+      "text": "A booking count can rise while completed exchanges fall.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "gate",
+      "evidence": "R4",
+      "text": "Reconcile overnight holds and rehearse inventory release before another live test.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "preference_survey",
+      "evidence": "R4",
+      "reason": "Keep the depot preference survey in the evidence register because it has no assignment denominator."
+    }
+  ]
+}

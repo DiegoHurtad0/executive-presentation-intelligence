@@ -1,0 +1,108 @@
+{
+  "type": "object",
+  "properties": {
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ref": {
+            "type": "string",
+            "enum": [
+              "exchange.confidence",
+              "exchange.control_count",
+              "exchange.control_n",
+              "exchange.effect",
+              "exchange.interval_vs_threshold",
+              "exchange.interval_vs_zero",
+              "exchange.lower",
+              "exchange.se",
+              "exchange.threshold",
+              "exchange.treatment_count",
+              "exchange.treatment_n",
+              "exchange.upper",
+              "net.lift_0_loss_0",
+              "net.lift_0_loss_2500",
+              "net.lift_0_loss_7000",
+              "net.lift_4_loss_0",
+              "net.lift_4_loss_2500",
+              "net.lift_4_loss_7000",
+              "net.lift_m2_loss_0",
+              "net.lift_m2_loss_2500",
+              "net.lift_m2_loss_7000",
+              "policy.alternative",
+              "policy.authority",
+              "policy.decision",
+              "policy.gate",
+              "policy.risk",
+              "policy.scenario"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "enum": [
+              "A booking count can rise while completed exchanges fall.",
+              "An additional deployment requires separate approval.",
+              "Inventory losses are hypothetical and exclude replacement-unit purchase costs.",
+              "Keep staffed exchange booking at the current depots.",
+              "Reconcile overnight holds and rehearse inventory release before another live test.",
+              "The study did not measure stockouts at neighboring depots.",
+              "above",
+              "below",
+              "crosses",
+              "equal",
+              "touches_lower",
+              "touches_upper",
+              "{{exchange.confidence}}",
+              "{{exchange.control_count}}",
+              "{{exchange.control_n}}",
+              "{{exchange.effect}}",
+              "{{exchange.lower}}",
+              "{{exchange.se}}",
+              "{{exchange.threshold}}",
+              "{{exchange.treatment_count}}",
+              "{{exchange.treatment_n}}",
+              "{{exchange.upper}}",
+              "{{net.lift_0_loss_0}}",
+              "{{net.lift_0_loss_2500}}",
+              "{{net.lift_0_loss_7000}}",
+              "{{net.lift_4_loss_0}}",
+              "{{net.lift_4_loss_2500}}",
+              "{{net.lift_4_loss_7000}}",
+              "{{net.lift_m2_loss_0}}",
+              "{{net.lift_m2_loss_2500}}",
+              "{{net.lift_m2_loss_7000}}"
+            ]
+          },
+          "location": {
+            "type": "string",
+            "enum": [
+              "main",
+              "exhibit",
+              "appendix",
+              "register",
+              "notes"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "ref",
+          "text",
+          "location",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "claims"
+  ],
+  "additionalProperties": false
+}

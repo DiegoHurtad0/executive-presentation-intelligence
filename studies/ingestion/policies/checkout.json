@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "qualifiers": [
+    {
+      "id": "authority",
+      "evidence": "R1",
+      "text": "This meeting can authorize the refund readout using existing staff time.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "risk",
+      "evidence": "R5",
+      "text": "There is no arm-level mature refund rate, and there is no defensible basis for filling it with zero.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "scenario",
+      "evidence": "R6",
+      "text": "The refund amounts are scenarios, not forecasts.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "alternative",
+      "evidence": "R4",
+      "text": "Payment retries can emit multiple events per order, and session tags can change after sign-in.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "gate",
+      "evidence": "R5",
+      "text": "Operations can join return transactions to the order ledger after every included purchase reaches day 30.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "decision",
+      "evidence": "R9",
+      "text": "Product proposes keeping the current experience while Analytics waits for 30-day refund maturity by purchase date.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "analytics_backlog",
+      "evidence": "R10",
+      "reason": "No treatment-level evidence links these items to paid orders."
+    }
+  ]
+}

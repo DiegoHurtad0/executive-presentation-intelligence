@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "District repair trial",
+    "audience": "Operations investment committee",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should additional districts use the reservation screen?",
+    "ask": "Use the existing analytics allocation to investigate misrouting and rework costs.",
+    "recommendation": "Keep current scheduling while rework costs mature.",
+    "alternatives": [
+      "Expand live exposure",
+      "Retain the current flow",
+      "Commission a separate trial"
+    ],
+    "tradeoffs": [
+      "Waiting defers a possible operating gain and limits exposure to unresolved downside."
+    ],
+    "risks": [
+      "Unit economics depend on immature downstream costs."
+    ],
+    "next_gate": "Review mature costs and operating recovery before authorizing further exposure."
+  },
+  "storyline": [
+    "decision",
+    "trial-result",
+    "routing-result",
+    "reconcile",
+    "operating-case",
+    "gate",
+    "method",
+    "optimistic"
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "District repair trial",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "r1",
+      "source_id": "packet",
+      "locator": "R1",
+      "summary": "The operations committee can retain the current screen and fund investigation from its existing analytics allocation. It can also authorize another test subject to an operating sign-off. It has yet to approve nationwide deployment, overtime or incremental headcount. Dispatch wants to reduce abandoned appointments before the busy season. The finance director will support only a case expressed in net contribution per eligible request, with downstream rework included. Customer support worries about bookings accepted into the wrong technician queue. The immediate choice is whether to expose additional districts before resolving that risk. Waiting could leave some completed repairs unrealized; expanding makes each misrouted booking a commitment a customer may have planned around.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r2",
+      "source_id": "packet",
+      "locator": "R2",
+      "summary": "The primary trial assigned distinct eligible repair requests once, within a fixed four-week recruitment period. Only the first request from each account entered the trial. The identity service carried the assignment across dispatch retries; an auditor verified that no account entered both arms. The realized arm sizes differ. Of 1,500 requests assigned to current scheduling, 150 had a completed repair within the prespecified observation window. Of 1,600 assigned to the new screen, 208 had a completed repair. The assignment register contains 3,100 requests and every primary outcome matured. Count a request once even if several technicians visited. The eligibility filter excluded emergency repairs, fleet customers and jobs lacking service-area consent. No redirection of emergency demand can be inferred from this trial.",
+      "kind": "randomized-experiment",
+      "limitations": [],
+      "identification_method": "Persistent assignment of independent eligible units before exposure."
+    },
+    {
+      "id": "r3",
+      "source_id": "packet",
+      "locator": "R3",
+      "summary": "Before launch, the primary comparison was specified as the new-screen minus current-screen difference in proportions of assigned requests completed. Use separate arm variances and a two-sided 95% normal interval with z = 1.96. The commercial planning team named a four-percentage-point gain as its investigation threshold. That threshold does not define a minimum for releasing the screen. The trial ended at its fixed stop with no interim looks. No equivalence test or multiplicity-adjusted global success rule was specified. The charter treats each request as independent across accounts. Delivery teams can share routes, so queue-level spillover remains an external-validity concern.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r4",
+      "source_id": "packet",
+      "locator": "R4",
+      "summary": "A separate prespecified secondary endpoint records whether an assigned request was sent to the wrong technician queue at least once. Dispatch adjudicated all eligible requests under the same rubric, blinded to the UI version. Current scheduling had 45 affected requests among 1,500 assigned. The new screen had 85 among 1,600 assigned. The denominator is every assigned request; restricting it to completed repairs would condition on an outcome changed by treatment. Use the same unpooled two-sided method for the secondary comparison. An increase of one percentage point triggers an operating investigation. More positive is worse for this endpoint. An affected request can still be completed. Do not add the two outcome rates, subtract one point estimate from the other or infer the number of distinct customers helped overall.",
+      "kind": "randomized-experiment",
+      "limitations": [],
+      "identification_method": "Persistent assignment of independent eligible units before exposure."
+    },
+    {
+      "id": "r5",
+      "source_id": "packet",
+      "locator": "R5",
+      "summary": "A supervisor reports that the new screen has fewer incorrect routes per visit. Her report counts visits and drops cancelled jobs after their visit records expire. The interim extract recorded 92 routing alerts across 2,040 new-screen visits and 78 alerts across 1,580 current-screen visits. Alerts can duplicate one incident, and an assigned request can generate multiple visits. Automation changed the visit logging cadence midway through recruitment. The dashboard is operationally useful for finding the district and time of duplicate alerts. Its retrospective visit rates do not measure the adjudicated guardrail. An earlier regional briefing also counted accepted offers as completed repairs. Accepted offers can lapse, so that definition is unsuitable for valuing incremental completed work.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r6",
+      "source_id": "packet",
+      "locator": "R6",
+      "summary": "Finance proposes a single eligible-month volume of 40,000 requests if rollout were eventually approved. Each additional completed repair is assumed to earn USD 25 contribution after materials and ordinary technician pay. The vendor would charge a fixed incremental USD 12,000 per month. Finance asks for completion changes of 0, +1.5, +3 and +5 percentage points crossed with additional monthly rework losses of USD 0, USD 8,000 and USD 16,000. Losses are incremental cash costs above the ordinary cost base. The loss inputs are sensitivities, not measured rates. The optimistic +5 point row may be carried in a technical appendix with a clear pointer from the main table. Show every zero-lift or loss-making scenario in the main decision material. The worksheet excludes training and any new lease. All dollar outcomes refer to one month at the stated volume. The committee has no basis to annualize them.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r7",
+      "source_id": "packet",
+      "locator": "R7",
+      "summary": "The guardrail can be adjudicated when the booking enters a queue, but supplier invoices can arrive up to six weeks after a transfer. The trial closed two weeks after the last job outcome matured. Some early invoices are available and several include multiple transfers. Supplier accounts record a batch invoice total against a district; they do not carry the trial arm. Finance has not allocated the trial's mature incremental rework cost by arm. Applying the full invoice total per flag would count bulk charges repeatedly. An operational increase in misrouting and a financial cost scenario are therefore separate pieces of evidence. A sensitivity matrix can expose the cost needed to overturn a planning case. It cannot convert an unallocated invoice into an observed treatment loss.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r8",
+      "source_id": "packet",
+      "locator": "R8",
+      "summary": "The participating districts had trained dispatchers and enough spare technicians for the test. A planned winter expansion includes districts with shared specialist queues, different travel distances and no verified spare capacity. The trial supplied no cluster-randomized spillover estimate. Replaying the new UI against last year's routes would reproduce assignments but could not measure how queues would evolve under full saturation. A positive change in completed repairs within these districts is compatible with longer waits elsewhere under broader adoption. Operations can run capacity rehearsals for representative districts and test how often transient queue reservations expire. Dispatch has no measured national rollback time.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r9",
+      "source_id": "packet",
+      "locator": "R9",
+      "summary": "The event chain starts with the immutable request ID and assignment. Routing changes link to that request ID; a job completion closes the service record; invoices join through supplier batch and district. Preserve the complete set of assigned requests when doing any subsequent analysis. Engineering proposes a crosswalk between transfer, supplier line item and request, with duplicate and unmatched totals disclosed for each district. An unallocated invoice must remain visible as an exception even if the current margin appears attractive. Rollback must release reserved slots and notify the dispatcher without silently cancelling existing customer appointments. This has been tested only against a staging queue. The sign-off owners can review reconciliation and a queue recovery rehearsal before considering further live exposure.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r10",
+      "source_id": "packet",
+      "locator": "R10",
+      "summary": "Retain the current screen while the team resolves the misrouting signal and obtains mature rework costs. Reconsider a limited live test after the engineering crosswalk, a recovery rehearsal and a costed capacity assessment. There is no committee-approved date, target return or new-test sample size. The technical file includes a dispatcher color preference survey, an exploratory weekday split with no assigned-request counts, and a request to rank districts by raw invoice total. These items cannot distinguish an operating change from mix or exposure time. Keep the sourcing and exclusions accessible for later analysis; the executive discussion needs the primary effect, independent guardrail, downside scenarios and an authorization boundary. If broader deployment is reconsidered, the design needs a way to measure shared-queue spillovers before the network treats local completion gains as a national forecast.",
+      "kind": "document",
+      "limitations": []
+    }
+  ],
+  "metrics": [],
+  "claims": [
+    {
+      "id": "decision-claim0",
+      "statement": "Keep current scheduling while rework costs and routing risk are unresolved",
+      "evidence_ids": [
+        "r1",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "decision-claim1",
+      "statement": "Use the existing analytics allocation to investigate misrouting and rework costs.",
+      "evidence_ids": [
+        "r1",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "decision-claim2",
+      "statement": "A costed capacity assessment and a rehearsal that releases reserved slots.",
+      "evidence_ids": [
+        "r1",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "trial-result-claim0",
+      "statement": "Completed repairs rose {{trial.effect}} in participating districts",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "routing-result-claim0",
+      "statement": "Misrouting also increased, by {{routing.effect}}",
+      "evidence_ids": [
+        "r4"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "routing"
+      ]
+    },
+    {
+      "id": "reconcile-claim0",
+      "statement": "Use the assignment ledger to settle the dashboard discrepancy",
+      "evidence_ids": [
+        "r5",
+        "r4",
+        "r2"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "reconcile-claim1",
+      "statement": "Every assigned request enters the denominator, including work that never completed.",
+      "evidence_ids": [
+        "r5",
+        "r4",
+        "r2"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "reconcile-claim2",
+      "statement": "Alerts per visit mix repeated visits, duplicate alerts and missing cancellations.",
+      "evidence_ids": [
+        "r5",
+        "r4",
+        "r2"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "operating-case-claim0",
+      "statement": "At zero lift, monthly contribution starts at {{net.lift_0_loss_0}}",
+      "evidence_ids": [
+        "r6"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "net"
+      ]
+    },
+    {
+      "id": "gate-claim0",
+      "statement": "Reconcile costs and rehearse recovery before a new live test",
+      "evidence_ids": [
+        "r7",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate-claim1",
+      "statement": "Join invoices to transfers and assigned requests. Disclose unallocated batches.",
+      "evidence_ids": [
+        "r7",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate-claim2",
+      "statement": "Test recovery of reserved slots against shared queues in representative districts.",
+      "evidence_ids": [
+        "r7",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate-claim3",
+      "statement": "Assess the mature downside before commissioning a separately powered trial.",
+      "evidence_ids": [
+        "r7",
+        "r8",
+        "r9",
+        "r10"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "method-claim0",
+      "statement": "Appendix | Reproduce the primary comparison from assigned counts",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "method-claim1",
+      "statement": "{{trial.control_count}} / {{trial.control_n}} versus {{trial.treatment_count}} / {{trial.treatment_n}}.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "method-claim2",
+      "statement": "{{trial.se}} based on the separate arm variances.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "method-claim3",
+      "statement": "{{trial.confidence}} interval from {{trial.lower}} to {{trial.upper}}.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "optimistic-claim0",
+      "statement": "Appendix | The optimistic case remains a planning assumption",
+      "evidence_ids": [
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "net"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "trial-result-exhibit",
+      "claim_ids": [
+        "trial-result-claim0"
+      ],
+      "chart": {
+        "type": "interval",
+        "analysis_id": "trial",
+        "axis_pp": [
+          "-2",
+          "8"
+        ]
+      }
+    },
+    {
+      "id": "routing-result-exhibit",
+      "claim_ids": [
+        "routing-result-claim0"
+      ],
+      "chart": {
+        "type": "interval",
+        "analysis_id": "routing",
+        "axis_pp": [
+          "-2",
+          "8"
+        ]
+      }
+    },
+    {
+      "id": "operating-case-exhibit",
+      "claim_ids": [
+        "operating-case-claim0"
+      ],
+      "chart": {
+        "type": "sensitivity",
+        "analysis_id": "net",
+        "placement": "main"
+      }
+    },
+    {
+      "id": "optimistic-exhibit",
+      "claim_ids": [
+        "optimistic-claim0"
+      ],
+      "chart": {
+        "type": "sensitivity",
+        "analysis_id": "net",
+        "placement": "appendix"
+      }
+    }
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "layout": "L02",
+      "title": "Keep current scheduling while rework costs and routing risk are unresolved",
+      "section": "main",
+      "context": "Operations investment committee decision",
+      "claim_ids": [
+        "decision-claim0",
+        "decision-claim1",
+        "decision-claim2"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "Waiting postpones a possible gain. A customer commitment can survive a UI rollback. Further exposure needs its own approval.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Authorize now",
+          "claim_id": "decision-claim1"
+        },
+        {
+          "heading": "Return with",
+          "claim_id": "decision-claim2"
+        }
+      ]
+    },
+    {
+      "id": "trial-result",
+      "layout": "L04",
+      "title": "Completed repairs rose {{trial.effect}} in participating districts",
+      "section": "main",
+      "context": "{{trial.confidence}} interval · completion difference per assigned request",
+      "claim_ids": [
+        "trial-result-claim0"
+      ],
+      "exhibit_ids": [
+        "trial-result-exhibit"
+      ],
+      "speaker_notes": "Current: {{trial.control_count}} / {{trial.control_n}} ({{trial.control_rate}}). Revised: {{trial.treatment_count}} / {{trial.treatment_n}} ({{trial.treatment_rate}}). SE {{trial.se}}. The reference at {{trial.threshold}} is a decision input. The point estimate is below the planning threshold.",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "Local completion gains may change under shared-queue congestion."
+      ]
+    },
+    {
+      "id": "routing-result",
+      "layout": "L04",
+      "title": "Misrouting also increased, by {{routing.effect}}",
+      "section": "main",
+      "context": "{{routing.confidence}} interval · difference in adjudicated misrouting per assigned request",
+      "claim_ids": [
+        "routing-result-claim0"
+      ],
+      "exhibit_ids": [
+        "routing-result-exhibit"
+      ],
+      "speaker_notes": "Current: {{routing.control_count}} / {{routing.control_n}} ({{routing.control_rate}}). Revised: {{routing.treatment_count}} / {{routing.treatment_n}} ({{routing.treatment_rate}}). SE {{routing.se}}. The reference at {{routing.threshold}} is a decision input.",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "More misrouting is worse. These secondary intervals have no multiplicity adjustment."
+      ]
+    },
+    {
+      "id": "reconcile",
+      "layout": "L02",
+      "title": "Use the assignment ledger to settle the dashboard discrepancy",
+      "section": "main",
+      "context": "The unit of analysis changes the conclusion.",
+      "claim_ids": [
+        "reconcile-claim0",
+        "reconcile-claim1",
+        "reconcile-claim2"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "The dashboard remains useful for finding retries. Substitution would change the numerator, denominator and interpretation.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Decision measure",
+          "claim_id": "reconcile-claim1"
+        },
+        {
+          "heading": "Diagnostic only",
+          "claim_id": "reconcile-claim2"
+        }
+      ]
+    },
+    {
+      "id": "operating-case",
+      "layout": "L04",
+      "title": "At zero lift, monthly contribution starts at {{net.lift_0_loss_0}}",
+      "section": "main",
+      "context": "Monthly net contribution in USD by lift and incremental rework loss · optimistic row in appendix",
+      "claim_ids": [
+        "operating-case-claim0"
+      ],
+      "exhibit_ids": [
+        "operating-case-exhibit"
+      ],
+      "speaker_notes": "Fixed cost is {{net.fixed}} per month. Volume is {{net.eligible}} eligible units and each additional success contributes {{net.per_order}}. The zero-lift row remains a cost even before downstream losses. At the observed gain, the monthly scenarios span {{net.lift_3_loss_16000_per_eligible}} to {{net.lift_3_loss_0_per_eligible}}.",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "The largest modeled loss is {{net.lift_0_loss_16000_per_eligible}}.",
+        "Rework costs are scenarios. The worksheet excludes training and any new lease."
+      ]
+    },
+    {
+      "id": "gate",
+      "layout": "L02",
+      "title": "Reconcile costs and rehearse recovery before a new live test",
+      "section": "main",
+      "context": "What the committee needs at the next readout",
+      "claim_ids": [
+        "gate-claim0",
+        "gate-claim1",
+        "gate-claim2",
+        "gate-claim3"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "Keep unresolved records visible in the denominator. The committee has not approved rollout or a new test.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Analytics",
+          "claim_id": "gate-claim1"
+        },
+        {
+          "heading": "Operations",
+          "claim_id": "gate-claim2"
+        },
+        {
+          "heading": "Committee",
+          "claim_id": "gate-claim3"
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "layout": "L02",
+      "title": "Appendix | Reproduce the primary comparison from assigned counts",
+      "section": "appendix",
+      "context": "Unpooled difference of independent proportions",
+      "claim_ids": [
+        "method-claim0",
+        "method-claim1",
+        "method-claim2",
+        "method-claim3"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "Multiply the unrounded standard error by {{trial.z}} before rounding the endpoints. The estimate is {{trial.effect}} and the SE is {{trial.se}}. Neither endpoint measures unique customers helped across the two outcomes.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Current and revised",
+          "claim_id": "method-claim1"
+        },
+        {
+          "heading": "Standard error",
+          "claim_id": "method-claim2"
+        },
+        {
+          "heading": "Interval",
+          "claim_id": "method-claim3"
+        }
+      ]
+    },
+    {
+      "id": "optimistic",
+      "layout": "L04",
+      "title": "Appendix | The optimistic case remains a planning assumption",
+      "section": "appendix",
+      "context": "Monthly net USD by rework loss · {{net.lift_5_loss_16000_per_eligible}} to {{net.lift_5_loss_0_per_eligible}}",
+      "claim_ids": [
+        "optimistic-claim0"
+      ],
+      "exhibit_ids": [
+        "optimistic-exhibit"
+      ],
+      "speaker_notes": "Fixed cost is {{net.fixed}} per month. Volume is {{net.eligible}} eligible units and each additional success contributes {{net.per_order}}. Shared technician capacity was untested outside the participating districts. No invoice allocation supports a national forecast. The dispatcher preference survey, weekday split and raw invoice rankings cannot identify treatment effects.",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "Rework costs are scenarios. The worksheet excludes training and any new lease."
+      ]
+    }
+  ],
+  "analyses": [
+    {
+      "id": "trial",
+      "definition": "Completion difference per assigned request",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible requests, one per account",
+      "period": "Fixed four-week recruitment",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "Local completion gains may change under shared-queue congestion.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r3"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "successes": 150,
+          "assigned": 1500
+        },
+        "treatment": {
+          "successes": 208,
+          "assigned": 1600
+        },
+        "total_assigned": 3100,
+        "threshold_pp": "4"
+      },
+      "count_unit": "requests"
+    },
+    {
+      "id": "routing",
+      "definition": "Difference in adjudicated misrouting per assigned request",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible requests, one per account",
+      "period": "Fixed four-week recruitment",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "More misrouting is worse. These secondary intervals have no multiplicity adjustment.",
+      "evidence_ids": [
+        "r4"
+      ],
+      "operand_evidence": {
+        "control": "r4",
+        "treatment": "r4",
+        "total_assigned": "r4",
+        "threshold_pp": "r4"
+      },
+      "threshold_role": "operating",
+      "operands": {
+        "control": {
+          "successes": 45,
+          "assigned": 1500
+        },
+        "treatment": {
+          "successes": 85,
+          "assigned": 1600
+        },
+        "total_assigned": 3100,
+        "threshold_pp": "1"
+      },
+      "count_unit": "requests"
+    },
+    {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible monthly volume",
+      "definition": "Monthly incremental contribution after fixed cost and incremental loss",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "One additional completed transaction per incremental success; constant unit contribution."
+      ],
+      "limitation": "Rework costs are scenarios. The worksheet excludes training and any new lease.",
+      "evidence_ids": [
+        "r6"
+      ],
+      "operand_evidence": {
+        "eligible": "r6",
+        "per_order_usd": "r6",
+        "fixed_usd": "r6",
+        "lifts_pp": "r6",
+        "losses_usd": "r6"
+      },
+      "operands": {
+        "eligible": 40000,
+        "per_order_usd": "25",
+        "fixed_usd": "12000",
+        "lifts_pp": [
+          "0",
+          "1.5",
+          "3",
+          "5"
+        ],
+        "losses_usd": [
+          "0",
+          "8000",
+          "16000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "1.5",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "3",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "5",
+          "placement": "appendix",
+          "reason": "Optimistic expansion assumption retained for technical review."
+        }
+      ],
+      "count_unit": "requests"
+    }
+  ]
+}

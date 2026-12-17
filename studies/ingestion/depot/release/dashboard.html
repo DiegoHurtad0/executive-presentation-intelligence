@@ -1,0 +1,257 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Depot exchange review</title><style>:root {
+  --epi-title: #0B2540;
+  --epi-body: #334B5C;
+  --epi-focus: #175D8D;
+  --epi-comparison: #4A6578;
+  --epi-grid: #E6EDF1;
+  --epi-background: #FFFFFF;
+  --epi-surface: #F4F7F9;
+  --epi-zero: #718393;
+  --epi-threshold: #A75A20;
+  --epi-zero-label: #465E71;
+  --epi-threshold-label: #8E4816;
+  --epi-interval: #175D8D;
+  --epi-estimate: #0B2540;
+  --epi-positive: #166534;
+  --epi-negative: #B42318;
+  --epi-warning: #92400E;
+  --epi-information: #1D4E89;
+  --epi-unknown: #64748B;
+  --epi-font-body: Arial, sans-serif;
+  --epi-font-editorial: Georgia, serif;
+  --epi-space: 4px;
+  --epi-measure: 72rem;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--epi-title);
+  background: var(--epi-surface);
+  font: 1rem/1.55 var(--epi-font-body);
+  font-variant-numeric: tabular-nums;
+}
+
+main {
+  max-width: var(--epi-measure);
+  margin: auto;
+  padding: clamp(16px,4vw,56px);
+}
+
+header {
+  border-top: 5px solid var(--epi-focus);
+  padding: 24px 0 32px;
+}
+
+header p {
+  max-width: 65ch;
+}
+
+h1,h2 {
+  margin: 0;
+  line-height: 1.12;
+}
+
+h1 {
+  font: clamp(2.25rem,5vw,3.85rem)/1.03 var(--epi-font-editorial);
+  max-width: 27ch;
+  letter-spacing: -.025em;
+}
+
+h2 {
+  font: 1.75rem/1.15 var(--epi-font-editorial);
+}
+
+p {
+  margin: 12px 0;
+  color: var(--epi-body);
+}
+
+small,footer {
+  color: var(--epi-comparison);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(5 * var(--epi-space));
+}
+
+section,details {
+  background: var(--epi-background);
+  padding: clamp(16px,2.6vw,32px);
+  min-width: 0;
+}
+
+.measure,output {
+  display: block;
+  color: var(--epi-title);
+  font-size: clamp(2rem,4vw,3rem);
+  font-weight: bold;
+  line-height: 1.18;
+  margin: 16px 0;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  color: var(--epi-body);
+  font-size: .9rem;
+}
+
+select {
+  font: inherit;
+  color: var(--epi-title);
+  background: var(--epi-background);
+  border: 1px solid var(--epi-comparison);
+  padding: 8px;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+}
+
+svg text {
+  font: 15px var(--epi-font-body);
+  fill: var(--epi-title);
+  text-anchor: middle;
+}
+
+.zero {
+  stroke: var(--epi-zero);
+  stroke-width: 2;
+}
+
+.threshold {
+  stroke: var(--epi-threshold);
+  stroke-width: 3;
+}
+
+.interval {
+  stroke: var(--epi-interval);
+  fill: none;
+  stroke-width: 3;
+}
+
+.point {
+  fill: var(--epi-estimate);
+}
+
+.risk {
+  border-left: 3px solid var(--epi-threshold);
+  padding-left: 12px;
+}
+
+.wide,details {
+  margin-top: 20px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,th {
+  text-align: end;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--epi-grid);
+}
+
+th:first-child {
+  text-align: start;
+}
+
+thead {
+  background: var(--epi-surface);
+}
+
+.selected {
+  outline: 2px solid var(--epi-focus);
+  outline-offset: -2px;
+  font-weight: bold;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0 0 12px;
+}
+
+footer {
+  margin-top: 24px;
+  font-size: .85rem;
+}
+
+@media(max-width:700px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .scroll table {
+    font-size: .88rem;
+  }
+  svg text {
+    font-size: 22px;
+  }
+  td,th {
+    padding: 9px 4px;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--epi-focus);
+  outline-offset: 3px;
+}
+</style><main>
+<header><p>Depot exchange trial · Synthetic operating review</p><h1>Keep staffed exchange booking at the current depots.</h1><p>An additional deployment requires separate approval. Reconcile overnight holds and rehearse inventory release before another live test.</p><small>Decision record · R1, R4</small></header>
+<div class="columns"><section><h2>Completed exchanges</h2><p>Self-service minus staffed booking per assigned user</p>
+<p class="measure">−4.00 pp</p><p>95% interval from −7.63 pp to −0.37 pp.</p><svg viewBox="0 0 600 112" role="img" aria-label="95% interval from −7.63 pp to −0.37 pp. The interval lies below zero and the +1.50 pp investigation threshold.">
+    <line x1="411.42857142857144" x2="411.42857142857144" y1="12" y2="73" class="zero"/>
+    <line x1="467.14285714285717" x2="467.14285714285717" y1="50" y2="78" class="threshold"/>
+    <path d="M128.1476325766879,39 v14 m0,-7 H397.5666531375978 m0,-7 v14" class="interval"/>
+    <circle cx="262.8571428571429" cy="46" r="6" class="point"/>
+    <text x="128.1476325766879" y="23">−7.63 pp</text><text x="397.5666531375978" y="23">−0.37 pp</text>
+    <text x="406.42857142857144" y="88" text-anchor="end">Zero</text><text x="467.14285714285717" y="104">Threshold</text></svg><p>The interval lies below zero and the +1.50 pp investigation threshold.</p>
+<p class="risk">The study did not measure stockouts at neighboring depots.</p><small>Assignment ledger and analysis charter · R2, R4</small></section>
+<section><h2>Monthly contribution</h2><p>12,000 eligible users per month · USD 20.00 per additional exchange · USD 1,800 fixed expense</p>
+<div class="controls"><label>Completion change<select id="lift"><option value="0">-2 pp</option><option value="1" selected>0 pp</option><option value="2">4 pp</option></select></label><label>Inventory loss<select id="loss"><option value="0">USD 0</option><option value="1">USD 2,500</option><option value="2">USD 7,000</option></select></label></div>
+<output id="net" aria-live="polite">USD −1,800</output><p>Incremental to staffed booking for the selected month.</p><p class="risk">Inventory losses are hypothetical and exclude replacement-unit purchase costs.</p><small>Finance assumptions · R3</small></section></div>
+<section class="wide"><h2>All nine financial scenarios</h2><p>Monthly net contribution in USD. The negative-lift sensitivity is separate from the observed trial difference.</p><div class="scroll"><table id="matrix"><thead><tr><th scope='col'>Change in completion</th><th scope='col'>USD 0 loss</th><th scope='col'>USD 2,500 loss</th><th scope='col'>USD 7,000 loss</th></tr></thead><tbody><tr><th scope='row'>-2 pp</th><td>−6,600</td><td>−9,100</td><td>−13,600</td></tr><tr><th scope='row'>0 pp</th><td>−1,800</td><td>−4,300</td><td>−8,800</td></tr><tr><th scope='row'>+4 pp</th><td>+7,800</td><td>+5,300</td><td>+800</td></tr></tbody></table></div></section>
+<details><summary>Statistical method and source records</summary><p>Staffed booking: 240 / 1,000. Self-service: 200 / 1,000. Standard error 1.8504 pp. Eligible signed-in depot users. Fixed six-week enrollment. Independent assigned users, separate arm variances and fixed-horizon inference. No equivalence test was specified.</p><p>A booking count can rise while completed exchanges fall.</p><dl><dt>R1</dt><dd>Keep staffed exchange booking at the current depots. The committee can fund investigation using the current service budget. An additional deployment requires separate approval. The trial tested a self-service booking link that reserves a replacement unit overnight. The operations manager wants faster booking while Finance needs completed exchanges and the cost of unused reservations.</dd><dt>R2</dt><dd>Each eligible signed-in user entered once. Random assignment persisted across repeat visits during the fixed six-week enrollment. Staffed booking completed an exchange for 240 of 1,000 assigned users. Self-service completed one for 200 of 1,000 assigned users. The ledger contains 2,000 assigned users, and all exchanges matured. The charter specifies the self-service minus staffed difference in proportions, separate arm variances and a two-sided 95% normal interval using 1.96. A gain of 1.5 percentage points would justify commercial investigation. The planning threshold grants no deployment authority. Independence across assigned users is assumed. Neither equivalence nor subgroup analysis was prespecified.</dd><dt>R3</dt><dd>Finance models one month with 12,000 eligible users, USD 20 contribution per additional completed exchange and USD 1,800 incremental fixed expense. Cross changes of −2, 0 and +4 percentage points with USD 0, 2,500 and 7,000 in incremental inventory losses. Show all nine combinations. Inventory losses are hypothetical and exclude replacement-unit purchase costs. Values are incremental to staffed booking. The negative-lift row is a planning sensitivity. It is separate from the observed trial difference.</dd><dt>R4</dt><dd>Reservations can hold scarce replacements overnight. The study did not measure stockouts at neighboring depots. A booking count can rise while completed exchanges fall. Reconcile overnight holds and rehearse inventory release before another live test. Keep the depot preference survey in the evidence register because it has no assignment denominator.</dd></dl></details>
+<footer>Executive Presentation Intelligence · Synthetic research</footer></main>
+<script>
+const lift = document.querySelector('#lift');
+const loss = document.querySelector('#loss');
+const grid = document.querySelector('#matrix');
+function selectScenario() {
+  const row = grid.tBodies[0].rows[lift.selectedIndex];
+  const cell = row.cells[loss.selectedIndex + 1];
+  grid.querySelector('.selected')?.classList.remove('selected');
+  cell.classList.add('selected');
+  document.querySelector('#net').textContent = 'USD ' + cell.textContent;
+}
+lift.addEventListener('change', selectScenario);
+loss.addEventListener('change', selectScenario);
+selectScenario();
+</script></html>

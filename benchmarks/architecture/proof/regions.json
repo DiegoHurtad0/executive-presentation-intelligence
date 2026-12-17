@@ -1,0 +1,206 @@
+[
+  [
+    {
+      "name": "Action title",
+      "text": "Authorize shadow traffic before moving customer requests",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "ask heading",
+      "text": "Proposed action",
+      "box": [
+        0.6,
+        1.76,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "ask",
+      "text": "Send shadow requests to the prototype with customer responses disabled.",
+      "box": [
+        0.6,
+        2.26,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "gate heading",
+      "text": "Decision gate",
+      "box": [
+        0.6,
+        3.52,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "gate",
+      "text": "Require a rollback drill and cold-start load test before routing live requests.",
+      "box": [
+        0.6,
+        4.02,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "Alternative heading",
+      "text": "Alternative",
+      "box": [
+        8.862,
+        1.88,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Alternatives",
+      "text": "Move a live cohort now",
+      "box": [
+        8.862,
+        2.4,
+        3.8710000000000004,
+        1.1
+      ]
+    },
+    {
+      "name": "Trade-off heading",
+      "text": "Trade-off",
+      "box": [
+        8.862,
+        3.65,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Trade-offs",
+      "text": "Shadowing costs extra capacity while leaving customer responses on the existing path.",
+      "box": [
+        8.862,
+        4.16,
+        3.8710000000000004,
+        1.55
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "Replay excludes spikes, cold starts and rollback behavior.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Inference architecture research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Action title",
+      "text": "The prototype reduced replay p95 latency by 60 milliseconds",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "left heading",
+      "text": "Current service",
+      "box": [
+        0.6,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "left",
+      "text": "The current service recorded 240 ms p95 on the cached replay.",
+      "box": [
+        0.6,
+        2.72,
+        5.9365000000000006,
+        0.7333333333333333
+      ]
+    },
+    {
+      "name": "left locators",
+      "text": "Record 1",
+      "box": [
+        0.6,
+        3.7333333333333334,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "right heading",
+      "text": "Prototype",
+      "box": [
+        6.7965,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "right",
+      "text": "The prototype recorded 180 ms p95 on the same hardware and workload.",
+      "box": [
+        6.7965,
+        2.72,
+        5.9365000000000006,
+        0.7333333333333333
+      ]
+    },
+    {
+      "name": "right locators",
+      "text": "Record 1, Record 2",
+      "box": [
+        6.7965,
+        3.7333333333333334,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "The replay measured cached requests at 40 requests per second. Peak costs remain unknown.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Inference architecture research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ]
+]

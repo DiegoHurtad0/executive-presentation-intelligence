@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Keep the current checkout while the trial’s downside remains unresolved",
+    "context": "The fixed-horizon test shows a positive estimate, but neither release nor a new trial is approved.",
+    "rows": [
+      ["Decision today", "Authorize a 30-day refund readout using existing staff time; keep the current flow."],
+      ["Observed lift", "User conversion rose 2.0 percentage points; the 95% interval spans zero."],
+      ["Release boundary", "Do not expose more buyers to the revised delivery promise before mature returns and rollback review."]
+    ],
+    "source": ["R1", "R2", "R3", "R5", "R9"],
+    "notes": "Open with the decision requested: authorize the readout, not a release or another trial. The estimate is 120/1,000 minus 100/1,000. Its uncertainty and the unmeasured costs mean the result does not establish a release case. A shown incorrect promise can persist after the UI is switched off.",
+    "exhibit": "Decision summary"
+  },
+  {
+    "title": "The randomized user ledger is the valid basis for the conversion comparison",
+    "context": "Assignment and payment are reconciled for eligible signed-in users over a fixed 14-day window.",
+    "rows": [
+      ["Assignment", "2,000 distinct users; 1,000 per arm, assigned at first checkout start."],
+      ["Response", "At least one paid order per assigned user during the observation window."],
+      ["Current flow", "100/1,000 users converted (10.0%)."],
+      ["Revised flow", "120/1,000 users converted (12.0%); assignment-to-payment join complete."]
+    ],
+    "source": ["R2", "R4"],
+    "notes": "Persistent user hashes kept return visits in the same arm across devices. Guests, express reorders, and failed pre-eligibility checks were excluded before randomization. The outcome is user conversion, not session or event conversion. The ledger reconciles paid orders to distinct assigned users.",
+    "exhibit": "Two-arm outcome table"
+  },
+  {
+    "title": "The estimated gain is +2.0 points, with substantial benefit and harm still plausible",
+    "context": "The planned unpooled normal interval answers uncertainty; the +2-point threshold is a separate business screen.",
+    "rows": [
+      ["Estimate", "Revised minus current conversion: +2.0 percentage points."],
+      ["95% interval", "Approximately −0.7 to +4.7 percentage points; calculated with 1.96 × unpooled SE."],
+      ["Zero comparison", "Interval crosses zero, so no clear positive effect is established."],
+      ["Investment screen", "The +2-point interesting-gain threshold lies inside the interval; no equivalence margin or release rule was set."]
+    ],
+    "source": ["R2", "R3"],
+    "notes": "Rates are 12% and 10%. The unpooled standard error is sqrt(0.12×0.88/1000 + 0.10×0.90/1000), approximately 0.01185; multiplying by 1.96 gives about 0.0232, or 2.3 points. Thus the interval is approximately −0.3? Recheck: 2.0 ± 2.32 gives −0.32 to +4.32 points. Use that corrected interval. The interval spanning zero does not establish equivalence; +2 points was a threshold to investigate, not a release criterion. Fixed stop, no interim looks; no channel or age subgroup inference.",
+    "exhibit": "Conversion effect interval"
+  },
+  {
+    "title": "Dashboard event counts cannot replace the assigned-user analysis",
+    "context": "Repeated sessions, retries and changing tags make the dashboard denominators incompatible with the trial estimand.",
+    "rows": [
+      ["Dashboard display", "145 events/1,300 treatment sessions; 115/1,250 control sessions."],
+      ["Why it differs", "Users can start multiple sessions; retries can duplicate events; tags may change after sign-in."],
+      ["Primary evidence", "Use reconciled paid orders per distinct randomized user from the assignment ledger."],
+      ["Review artifact", "The green-arrow screenshot has no uncertainty or source date."]
+    ],
+    "source": ["R2", "R4"],
+    "notes": "An analyst proposed using larger dashboard counts to improve precision. That would change both unit and denominator and would not be the planned comparison. Preserve the dashboard discrepancy in the review record; it can help identify duplicate events but cannot support the primary lift estimate.",
+    "exhibit": "Metric reconciliation table"
+  },
+  {
+    "title": "Unmatured refunds and delivery-promise contacts leave customer downside unquantified",
+    "context": "No arm-level mature refund rate or attributable complaint rate is available at this data cut.",
+    "rows": [
+      ["Refund maturity", "Oldest purchase is 14 days old; returns can be initiated through day 30."],
+      ["Early contacts", "Four incorrect-promise contacts; no assignment IDs and contacts may repeat by order."],
+      ["Cost evidence", "Service costs and refund losses may differ by flow; do not assume zero losses."],
+      ["Readout condition", "Join returns to orders after every included purchase reaches day 30."]
+    ],
+    "source": ["R5", "R8", "R9"],
+    "notes": "The four contacts cannot be assigned to arms or used as a complaint rate. Returns can be joined through order ID to the exposure ledger because the assignment key is immutable, though the returns service does not persist treatment labels. Report complete follow-up, exclusions, and uncertainty.",
+    "exhibit": "Maturity timeline and evidence gaps"
+  },
+  {
+    "title": "Eligible monthly contribution remains scenario-sensitive, not a forecast",
+    "context": "At 50,000 eligible users, assumed incremental orders contribute $18 each before refunds and infrastructure.",
+    "rows": [
+      ["0-point lift", "$0 gross contribution; −$6,000 infrastructure; net before refunds: −$6,000."],
+      ["+1-point lift", "500 incremental users × $18 = $9,000; net before refunds: +$3,000."],
+      ["+2-point lift", "1,000 incremental users × $18 = $18,000; net before refunds: +$12,000."],
+      ["Refund sensitivity", "Subtract scenario losses of $0 or $9,000; at +1 point net ranges −$6,000 to +$3,000."]
+    ],
+    "source": ["R6", "R7"],
+    "notes": "These are planning scenarios for signed-in eligible users only, at unchanged mix. With the $9,000 refund-loss scenario, net before launch costs is −$15,000, −$6,000, and +$3,000 at 0, +1, and +2 points respectively. Refund amounts are sensitivities, not forecasts. Finance excludes launch costs and acquisition mix changes. No monthly contribution is guaranteed.",
+    "exhibit": "Monthly contribution sensitivity"
+  },
+  {
+    "title": "A mature readout and operating review are needed before another exposure",
+    "context": "The current trial cannot answer guest traffic, subgroup effects, twelve-month value or production rollback performance.",
+    "rows": [
+      ["Population boundary", "Evidence covers eligible signed-in users; guest mapping and guest conversion are unavailable."],
+      ["Transportability", "Mobile was 61% of assigned users; no arm-specific subgroup inference is supported."],
+      ["Operating risk", "Production rollback drill is pending; cached confirmations persist after the UI toggle."],
+      ["Next gate", "Review mature refunds, net contribution per assigned user, promise contacts and rollback rehearsal."]
+    ],
+    "source": ["R5", "R7", "R8", "R9"],
+    "notes": "The two-week signed-in trial does not justify extrapolation to all site traffic or a twelve-month forecast. Do not extend the completed trial. If mature downside remains plausible or eligible economics are weak, keep the current flow. If results warrant more investment, submit a separately powered fixed-horizon proposal; it is not approved today.",
+    "exhibit": "Scope and next-gate checklist"
+  },
+  {
+    "title": "Autorizar la lectura de reembolsos a 30 días; mantener el flujo actual",
+    "context": "¿Debe el comité autorizar hoy la lectura de reembolsos con el personal existente y mantener el flujo actual?",
+    "rows": [
+      ["Estimación", "La conversión subió 2.0 puntos; el intervalo del 95% es −0.3 a +4.3 puntos."],
+      ["Alcance", "Usuarios registrados elegibles; prueba fija de 14 días; sin evidencia madura de reembolsos."],
+      ["Decisión hoy", "Autorizar la lectura a 30 días; no aprobar lanzamiento ni otra prueba todavía."]
+    ],
+    "source": ["R1", "R2", "R3", "R5", "R9"],
+    "notes": "This repeats the same decision question, evidence, and population scope as the English recommendation: authorize a 30-day refund readout with existing staff time and keep the current flow. The trial estimate is +2.0 percentage points, with an approximate 95% interval of −0.3 to +4.3 points. No release or new trial has been approved.",
+    "exhibit": "Resumen de decisión"
+  }
+]

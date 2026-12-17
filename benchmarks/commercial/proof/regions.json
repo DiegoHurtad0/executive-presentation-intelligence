@@ -1,0 +1,206 @@
+[
+  [
+    {
+      "name": "Action title",
+      "text": "Hold the budget split until incremental returns can be measured",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "ask heading",
+      "text": "Proposed action",
+      "box": [
+        0.6,
+        1.76,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "ask",
+      "text": "Keep current allocations for one billing cycle.",
+      "box": [
+        0.6,
+        2.26,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "gate heading",
+      "text": "Decision gate",
+      "box": [
+        0.6,
+        3.52,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "gate",
+      "text": "Review fully loaded costs and a holdout design before shifting spend.",
+      "box": [
+        0.6,
+        4.02,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "Alternative heading",
+      "text": "Alternative",
+      "box": [
+        8.862,
+        1.88,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Alternatives",
+      "text": "Move budget to the click leader",
+      "box": [
+        8.862,
+        2.4,
+        3.8710000000000004,
+        1.1
+      ]
+    },
+    {
+      "name": "Trade-off heading",
+      "text": "Trade-off",
+      "box": [
+        8.862,
+        3.65,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Trade-offs",
+      "text": "Holding spend preserves a comparison window but delays reallocation.",
+      "box": [
+        8.862,
+        4.16,
+        3.8710000000000004,
+        1.55
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "Attributed payout includes demand that may have arrived without advertising.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Advertising allocation research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Action title",
+      "text": "Retention leads on mature payout per dollar of media spend",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "left heading",
+      "text": "Prospecting",
+      "box": [
+        0.6,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "left",
+      "text": "USD 42,000 in mature payout on USD 40,000 in spend returned 1.05× media cost.",
+      "box": [
+        0.6,
+        2.72,
+        5.9365000000000006,
+        1.1
+      ]
+    },
+    {
+      "name": "left locators",
+      "text": "Record 1",
+      "box": [
+        0.6,
+        4.1000000000000005,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "right heading",
+      "text": "Retention",
+      "box": [
+        6.7965,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "right",
+      "text": "USD 23,000 on USD 20,000 returned 1.15× media cost. Retention targeted existing customers.",
+      "box": [
+        6.7965,
+        2.72,
+        5.9365000000000006,
+        1.1
+      ]
+    },
+    {
+      "name": "right locators",
+      "text": "Record 1, Record 2",
+      "box": [
+        6.7965,
+        4.1000000000000005,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "Servicing costs and incremental effects are unknown. December payouts are immature.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Advertising allocation research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ]
+]

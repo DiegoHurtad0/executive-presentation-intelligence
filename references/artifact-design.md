@@ -1,0 +1,27 @@
+# Select the medium and carry the evidence
+
+Start with the decision owner, permitted action, audience, reading time and need to compare or explore data. Carry the population, denominator, time, unit, method, interval, source locator and material qualifications with each result. Preserve the distinction between an observation and a scenario wherever the result appears. Location names in the candidate contract describe audience access. An exhibit can be a chart on a slide, a printed table or a visible dashboard panel. A register can carry a documented exclusion.
+
+| Requested artifact | Organize for the reader | Inspect before delivery |
+|---|---|---|
+| Executive presentation | Sequence the ask, the finding, the downside and the gate. Put an action title over each exhibit. Keep precise methods and secondary evidence in notes or appendix. Use the [slide design references](native-layouts.md). | Export the authored file. Compare text, editable objects, chart workbook/cache, notes, footers, marks, page bounds and projector-scale legibility. |
+| Multipage PDF or analytical report | Set a reading order across actual pages. Give figures captions and nearby units, scope and locators. Keep headers with data rows. Use page references, source register and method detail. A one-pager needs the decision, evidence, material limitation and next action on the same page. | Open each finished page. Inspect page breaks, editorial measure, embedded type, sequence, table values, source notes and print contrast. |
+| Operational or BI dashboard | Name the outcome and denominator. Place observed outcomes beside comparable references. Label scenario controls, default state, time window and selected units. Keep operational risks visible through filter changes. | Test a neutral state, all relevant extreme states, empty data where supported, keyboard access, active selection and agreement with a static table. |
+| Responsive analytical HTML | Use headings and landmarks, a single-column reading order on narrow screens, labelled controls, a usable static comparison and progressive disclosure for methods. | Exercise actual interactions, full-page reflow, text size, visible focus and repeated selection on narrow and wide viewports. |
+| Scientific chart, SVG or PNG exhibit | Choose a common quantitative scale, display the estimate and interval endpoints, and label the reference and business threshold separately. Supply the data, method and source alongside the figure. | Check projected coordinates against unrounded data. Inspect the final export in its destination size. Include text alternatives and exact figures when color or size loses precision. |
+| Architecture diagram, DOCX or Markdown brief | Preserve system boundaries, evidence locators, units, accessible headings and decision hierarchy. Fit the structure to the document or diagram. | Reopen the actual deliverable in its target tool. Check connectors, pagination, table headings, citations and legibility as applicable. These routes have guidance only. |
+
+## Use the shared design without a PowerPoint runtime
+
+Read the [versioned tokens](../design_tokens_proposed.json). Select one of A Executive Blue, B Executive Crimson, C Strategic Green, D Premium Editorial, E Scientific Intelligence or F Modern Technology. Use the palette role mapping for foreground, focus and background. Uncertainty, zero, threshold and estimate have distinct roles. Preserve sign, endpoint labels and table values alongside color. The common hierarchy orders the decision, observed evidence, scenario assumptions, then supporting method. Geometry is chosen for each medium. Number strings and rounding come from the calculation ledger.
+
+```sh
+python3 scripts/design_theme.py A --format css > theme.css
+python3 scripts/design_theme.py A --format json > theme.json
+```
+
+The Python module uses the standard library. A host can apply the JSON directly in a native document or drawing tool, or reference the generated CSS variables in HTML or a React stylesheet. A PDF writer can map point margins and type roles to page styles. For a proposed Matplotlib binding use a scoped rcParams context and point/interval artists. For Plotly map font, background and trace defaults into a layout template. For Streamlit translate the supported roles to its theme configuration and style the actual chart library separately. Each additional adapter needs output-specific QA. The only new cross-format visual proof uses palette A. Prior A/E slide studies and all six palettes' contrast measurements have their separate evidence scopes. [Research and API sources](../research/phase-1b.md)
+
+## Use the best available host tool
+
+Claude or Codex can use available native tools when they can carry the evidence, formatting and output checks above. Read the same packet, candidate report, ledger and tokens. Use direct chart data for editable outputs, embed or attach provenance, and audit the delivered bytes. A PDF export of a deck is suitable for slide proofing. A requested report needs independent pagination and editorial composition. External skills can contribute a traceable briefing register, a wording pass, or dashboard implementation. Recheck negation, authorization, numbers and denominator after each handoff. The optional executive-briefing-visual-intelligence and human-first-answers / natural-voice routes use the existing [interoperability notes](../research/phase-1b.md). No other repository or host plugin is required to load the contract.

@@ -1,0 +1,206 @@
+[
+  [
+    {
+      "name": "Action title",
+      "text": "Shadow the challenger before changing review decisions",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "ask heading",
+      "text": "Proposed action",
+      "box": [
+        0.6,
+        1.76,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "ask",
+      "text": "Authorize shadow scoring against the incumbent.",
+      "box": [
+        0.6,
+        2.26,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "gate heading",
+      "text": "Decision gate",
+      "box": [
+        0.6,
+        3.52,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "gate",
+      "text": "Wait for late labels and review false positives by business age before a live pilot.",
+      "box": [
+        0.6,
+        4.02,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "Alternative heading",
+      "text": "Alternative",
+      "box": [
+        8.862,
+        1.88,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Alternatives",
+      "text": "Pilot immediately",
+      "box": [
+        8.862,
+        2.4,
+        3.8710000000000004,
+        1.1
+      ]
+    },
+    {
+      "name": "Trade-off heading",
+      "text": "Trade-off",
+      "box": [
+        8.862,
+        3.65,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Trade-offs",
+      "text": "Shadow scoring delays any benefit while revealing errors without affecting applicants.",
+      "box": [
+        8.862,
+        4.16,
+        3.8710000000000004,
+        1.55
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "Late labels could change the observed ranking.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Model review research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Action title",
+      "text": "The challenger found eight more confirmed cases at the same review capacity",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "left heading",
+      "text": "Challenger",
+      "box": [
+        0.6,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "left",
+      "text": "72 of 100 flagged applications were confirmed in the frozen holdout.",
+      "box": [
+        0.6,
+        2.72,
+        5.9365000000000006,
+        0.7333333333333333
+      ]
+    },
+    {
+      "name": "left locators",
+      "text": "Record 1",
+      "box": [
+        0.6,
+        3.7333333333333334,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "right heading",
+      "text": "Incumbent",
+      "box": [
+        6.7965,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "right",
+      "text": "64 of 100 flags were confirmed. Both models used the same 1,000 applications.",
+      "box": [
+        6.7965,
+        2.72,
+        5.9365000000000006,
+        0.7333333333333333
+      ]
+    },
+    {
+      "name": "right locators",
+      "text": "Record 1, Record 2",
+      "box": [
+        6.7965,
+        3.7333333333333334,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "The paired predictions are unavailable. The precision gap has no paired uncertainty estimate.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Model review research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ]
+]

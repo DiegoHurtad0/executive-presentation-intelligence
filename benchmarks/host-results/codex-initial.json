@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Revised checkout rollout decision",
+    "audience": "Product Investment Committee",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "decide",
+    "owner": "Product Investment Committee, proposed decision owner",
+    "question": "Should Product roll out the revised checkout after the completed 14-day trial?",
+    "ask": "Agree to retain the current checkout and return after the 30-day refund window to decide whether to fund a new trial.",
+    "recommendation": "Defer broad rollout, retain the current checkout, and close the completed trial at its planned endpoint.",
+    "alternatives": [
+      "Roll out the revised checkout now.",
+      "Retain the current checkout and revisit investment after reviewing mature refunds."
+    ],
+    "tradeoffs": [
+      "Waiting delays a potentially meaningful conversion gain while preserving the current experience and allowing refund outcomes to mature.",
+      "Rolling out now captures any genuine upside sooner while exposing more users to a possible conversion decline and unresolved refund outcomes."
+    ],
+    "risks": [
+      "The conversion interval includes both a decline and a gain above the commercial benchmark.",
+      "The packet provides no mature refund outcomes by arm."
+    ],
+    "next_gate": "Review refunds by assigned arm after the 30-day maturity window. Use those findings and the conversion uncertainty to decide whether to fund a new, separately powered trial."
+  },
+  "storyline": [
+    "rollout",
+    "conversion",
+    "interval",
+    "equivalence",
+    "refund-gate"
+  ],
+  "sources": [
+    {
+      "id": "checkout-packet",
+      "label": "Checkout experiment synthetic research packet",
+      "locator": "source.md",
+      "kind": "synthetic"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-trial",
+      "source_id": "checkout-packet",
+      "locator": "source.md:7 (Record 1)",
+      "kind": "randomized-experiment",
+      "summary": "In the fixed 14-day trial, 2,000 unique users were assigned equally. The current checkout converted 100 of 1,000 and the revised checkout converted 120 of 1,000. Assignment and outcome counts reconcile. There were no interim looks.",
+      "limitations": [
+        "The packet contains aggregate conversion counts and no user-level data."
+      ],
+      "identification_method": "Compare conversion proportions using all assigned users in each randomized arm."
+    },
+    {
+      "id": "e-interval",
+      "source_id": "checkout-packet",
+      "locator": "source.md:11 (Record 2)",
+      "kind": "document",
+      "summary": "The predeclared analysis used an unpooled normal approximation for the difference between independent proportions and reported an approximate 95% interval of −0.74 to +4.74 percentage points.",
+      "limitations": [
+        "The interval describes uncertainty in conversion over the completed trial."
+      ]
+    },
+    {
+      "id": "e-criteria",
+      "source_id": "checkout-packet",
+      "locator": "source.md:11 (Record 2)",
+      "kind": "document",
+      "summary": "A two-percentage-point conversion gain would matter commercially. Equivalence margins were never specified.",
+      "limitations": [
+        "The packet gives a benchmark for commercially meaningful upside and leaves equivalence margins unspecified."
+      ]
+    },
+    {
+      "id": "e-refunds",
+      "source_id": "checkout-packet",
+      "locator": "source.md:15 (Record 3)",
+      "kind": "document",
+      "summary": "Refunds mature after 30 days. Product can retain the current checkout, review refund data, and then decide whether to fund a new, separately powered trial. The analyst proposes keeping the completed trial closed.",
+      "limitations": [
+        "The packet provides no mature refund counts, denominators, or rates by arm."
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m-control",
+      "definition": "Current checkout conversion percentage, computed as 100 conversions divided by 1,000 assigned users expressed in hundreds (10).",
+      "population": "1,000 unique users assigned to the current checkout",
+      "period": "Completed fixed 14-day trial",
+      "unit": "%",
+      "missingness": "Assignment and conversion counts reconcile in the packet.",
+      "evidence_ids": ["e-trial"],
+      "value": "10.00",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": ["100"],
+        "denominators": ["10"]
+      }
+    },
+    {
+      "id": "m-treatment",
+      "definition": "Revised checkout conversion percentage, computed as 120 conversions divided by 1,000 assigned users expressed in hundreds (10).",
+      "population": "1,000 unique users assigned to the revised checkout",
+      "period": "Completed fixed 14-day trial",
+      "unit": "%",
+      "missingness": "Assignment and conversion counts reconcile in the packet.",
+      "evidence_ids": ["e-trial"],
+      "value": "12.00",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": ["120"],
+        "denominators": ["10"]
+      }
+    },
+    {
+      "id": "m-lift",
+      "definition": "Absolute conversion difference, revised minus current checkout, using the proportions 120/1000 and 100/1000.",
+      "population": "All 2,000 randomized users, analyzed by assigned checkout",
+      "period": "Completed fixed 14-day trial",
+      "unit": "pp",
+      "missingness": "Assignment and conversion counts reconcile in the packet.",
+      "evidence_ids": ["e-trial"],
+      "value": "2.00",
+      "precision": 2,
+      "calculation": {
+        "operation": "percentage-point-change",
+        "operands": ["0.12", "0.10"]
+      }
+    },
+    {
+      "id": "m-lower",
+      "definition": "Approximate 95% lower confidence limit. Subtract 100 × 1.96 × sqrt((0.12 × 0.88)/1000 + (0.10 × 0.90)/1000) from the 2.00 pp estimate. The margin operand carries 12 decimal places because schema v1 has no square-root operation.",
+      "population": "All 2,000 randomized users, analyzed by assigned checkout",
+      "period": "Completed fixed 14-day trial",
+      "unit": "pp",
+      "missingness": "The aggregate packet includes both arm counts needed for the calculation.",
+      "evidence_ids": ["e-trial", "e-interval"],
+      "value": "-0.74",
+      "precision": 2,
+      "calculation": {
+        "operation": "difference",
+        "operands": ["2.00", "2.741198569969"]
+      }
+    },
+    {
+      "id": "m-upper",
+      "definition": "Approximate 95% upper confidence limit. Add 100 × 1.96 × sqrt((0.12 × 0.88)/1000 + (0.10 × 0.90)/1000) to the 2.00 pp estimate. The margin operand carries 12 decimal places because schema v1 has no square-root operation.",
+      "population": "All 2,000 randomized users, analyzed by assigned checkout",
+      "period": "Completed fixed 14-day trial",
+      "unit": "pp",
+      "missingness": "The aggregate packet includes both arm counts needed for the calculation.",
+      "evidence_ids": ["e-trial", "e-interval"],
+      "value": "4.74",
+      "precision": 2,
+      "calculation": {
+        "operation": "sum",
+        "operands": ["2.00", "2.741198569969"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-hold",
+      "statement": "Keep the current checkout while refunds mature.",
+      "evidence_ids": ["e-interval", "e-criteria", "e-refunds"],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "unverified",
+      "causal_status": "not-asserted",
+      "implementation_status": "proposed",
+      "approval_status": "pending",
+      "caveats": ["The committee decision remains open."]
+    },
+    {
+      "id": "c-conversion",
+      "statement": "Conversion was 2.00 percentage points higher with the revised checkout in the trial.",
+      "evidence_ids": ["e-trial"],
+      "metric_ids": ["m-control", "m-treatment", "m-lift"],
+      "epistemic_status": "finding",
+      "verification_scope": "reproduced",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": ["The estimate covers conversion during the fixed 14-day trial."]
+    },
+    {
+      "id": "c-interval",
+      "statement": "The 95% interval includes a decline and a commercially meaningful gain.",
+      "evidence_ids": ["e-trial", "e-interval", "e-criteria"],
+      "metric_ids": ["m-lift", "m-lower", "m-upper"],
+      "epistemic_status": "finding",
+      "verification_scope": "reproduced",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": ["The approximate interval runs from −0.74 to +4.74 percentage points and includes both zero and the +2-point commercial benchmark."]
+    },
+    {
+      "id": "c-equivalence",
+      "statement": "The trial leaves equivalence unresolved.",
+      "evidence_ids": ["e-criteria", "e-interval"],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": ["The trial had no prespecified equivalence margins."]
+    },
+    {
+      "id": "c-refund-maturity",
+      "statement": "Refunds mature after 30 days, and the packet gives no mature results by arm.",
+      "evidence_ids": ["e-refunds"],
+      "metric_ids": [],
+      "epistemic_status": "observation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": ["Refund counts, denominators, and rates by arm are missing from the packet."]
+    },
+    {
+      "id": "c-gate",
+      "statement": "Review mature refunds before deciding whether to fund a new trial.",
+      "evidence_ids": ["e-refunds", "e-criteria"],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "unverified",
+      "causal_status": "not-asserted",
+      "implementation_status": "proposed",
+      "approval_status": "pending",
+      "caveats": ["Keep the completed 14-day trial closed. Any new trial would be separately powered."]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "conversion-bars",
+      "claim_ids": ["c-conversion"],
+      "chart": {
+        "type": "horizontal-bar",
+        "unit": "%",
+        "points": [
+          {"label": "Current checkout", "metric_id": "m-control"},
+          {"label": "Revised checkout", "metric_id": "m-treatment"}
+        ]
+      }
+    }
+  ],
+  "slides": [
+    {
+      "id": "rollout",
+      "title": "Keep the current checkout while refunds mature.",
+      "layout": "L01",
+      "claim_ids": ["c-hold"],
+      "exhibit_ids": [],
+      "context": "Decision requested from the Product Investment Committee",
+      "disclosure": "synthetic",
+      "material_caveats": ["Conversion uncertainty and missing mature refund outcomes limit the rollout case."],
+      "speaker_notes": "Ask the committee to defer broad rollout. Retaining the current experience delays any genuine conversion upside while limiting exposure to a possible decline and allowing refunds to mature. Product would return for a separate funding decision."
+    },
+    {
+      "id": "conversion",
+      "title": "Conversion was 2.00 percentage points higher with the revised checkout in the trial.",
+      "layout": "L04",
+      "claim_ids": ["c-conversion"],
+      "exhibit_ids": ["conversion-bars"],
+      "context": "120 of 1,000 converted on revised checkout versus 100 of 1,000 on current checkout.",
+      "disclosure": "synthetic",
+      "material_caveats": ["The estimate covers the completed 14-day conversion window."],
+      "speaker_notes": "Use assigned users as the denominator. The trial randomized 2,000 unique users equally, assignment and outcome counts reconciled, and there were no interim looks. Divide 120 and 100 by their respective denominators of 1,000 to get 12.00% and 10.00%. Subtract 10.00% from 12.00% to get +2.00 percentage points. Use the interval on the next slide to assess how precisely the trial estimated that difference."
+    },
+    {
+      "id": "interval",
+      "title": "The 95% interval includes a decline and a commercially meaningful gain.",
+      "layout": "L02",
+      "claim_ids": ["c-interval"],
+      "exhibit_ids": [],
+      "context": "Observed difference +2.00 pp. Approximate 95% confidence interval −0.74 to +4.74 pp.",
+      "disclosure": "synthetic",
+      "material_caveats": ["The interval includes both zero and the +2 pp commercial benchmark."],
+      "speaker_notes": "Use the predeclared unpooled normal approximation. With pT = 120/1000 and pC = 100/1000, the standard error is sqrt(pT × (1 − pT)/1000 + pC × (1 − pC)/1000) = 0.01398570699 in proportion units. Multiply by 1.96 and by 100 to obtain a margin of 2.741198569969 percentage points. Subtract and add that margin to +2.00 pp, then round the limits to two decimals. The point estimate reaches the commercial benchmark, but the interval leaves a small decline and gains above that benchmark plausible."
+    },
+    {
+      "id": "equivalence",
+      "title": "The trial leaves equivalence unresolved.",
+      "layout": "L02",
+      "claim_ids": ["c-equivalence"],
+      "exhibit_ids": [],
+      "context": "The trial had no prespecified equivalence margins.",
+      "disclosure": "synthetic",
+      "material_caveats": ["Record 2 specifies only a benchmark for commercially meaningful upside."],
+      "speaker_notes": "The interval crossing zero leaves the direction uncertain. Establishing equivalence would require prespecified margins and an analysis designed to test them. If the committee wants a future trial to answer an equivalence question, agree on those margins before that trial starts."
+    },
+    {
+      "id": "refund-gate",
+      "title": "Review mature refunds before deciding whether to fund a new trial.",
+      "layout": "L02",
+      "claim_ids": ["c-gate", "c-refund-maturity"],
+      "exhibit_ids": [],
+      "context": "30-day refund maturity is the next review gate.",
+      "disclosure": "synthetic",
+      "material_caveats": ["The packet provides no mature refund counts, denominators, or rates by arm."],
+      "speaker_notes": "Have Product review mature refund outcomes by assigned checkout and bring the refund counts, denominators, and rates to the committee. Use those results and the remaining conversion uncertainty to decide whether another trial is worth funding. Keep the completed trial closed. If the committee funds a new trial, power it separately against the decision criteria set in advance."
+    }
+  ]
+}

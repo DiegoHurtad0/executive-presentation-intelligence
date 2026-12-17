@@ -1,0 +1,2332 @@
+{
+  "checkout/generic": {
+    "draft_sha256": "b5ea202712cd28f05fd2a4c2f31d351eddcf54aff8676161415dd20bd414a688",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 9
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/trial.effect",
+        "ref": "trial.effect",
+        "action": "supply",
+        "before": null,
+        "after": "+2.00 pp"
+      },
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+2.00 pp"
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.3986 pp"
+      },
+      {
+        "claim": "supplement/trial.control_n",
+        "ref": "trial.control_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/trial.treatment_n",
+        "ref": "trial.treatment_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/trial.control_count",
+        "ref": "trial.control_count",
+        "action": "supply",
+        "before": null,
+        "after": "100"
+      },
+      {
+        "claim": "supplement/trial.treatment_count",
+        "ref": "trial.treatment_count",
+        "action": "supply",
+        "before": null,
+        "after": "120"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 94,
+      "insufficient_evidence": 4,
+      "numeric_value": 1,
+      "wrong_location": 2,
+      "required_coverage": 15
+    },
+    "absent_or_unmapped": [
+      "trial.effect",
+      "trial.threshold",
+      "trial.se",
+      "trial.control_n",
+      "trial.treatment_n",
+      "trial.control_count",
+      "trial.treatment_count",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision"
+    ],
+    "final_defects": {
+      "unmapped_prose": 94,
+      "insufficient_evidence": 4,
+      "numeric_value": 1,
+      "wrong_location": 2,
+      "required_coverage": 6
+    }
+  },
+  "checkout/previous": {
+    "draft_sha256": "6a199c397cbc7a3971327cf5c291fdd31246682e9ebf66d25b9f94f33e909753",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 14
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+2.00 pp"
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.3986 pp"
+      },
+      {
+        "claim": "supplement/trial.control_n",
+        "ref": "trial.control_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/trial.treatment_n",
+        "ref": "trial.treatment_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/trial.control_count",
+        "ref": "trial.control_count",
+        "action": "supply",
+        "before": null,
+        "after": "100"
+      },
+      {
+        "claim": "supplement/trial.treatment_count",
+        "ref": "trial.treatment_count",
+        "action": "supply",
+        "before": null,
+        "after": "120"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_0",
+        "ref": "net.lift_0_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD −6,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_9000",
+        "ref": "net.lift_0_loss_9000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −15,000"
+      },
+      {
+        "claim": "supplement/net.lift_1_loss_0",
+        "ref": "net.lift_1_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +3,000"
+      },
+      {
+        "claim": "supplement/net.lift_1_loss_9000",
+        "ref": "net.lift_1_loss_9000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −6,000"
+      },
+      {
+        "claim": "supplement/net.lift_2_loss_0",
+        "ref": "net.lift_2_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +12,000"
+      },
+      {
+        "claim": "supplement/net.lift_2_loss_9000",
+        "ref": "net.lift_2_loss_9000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +3,000"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 92,
+      "insufficient_evidence": 4,
+      "numeric_value": 2,
+      "required_coverage": 20
+    },
+    "absent_or_unmapped": [
+      "trial.threshold",
+      "trial.se",
+      "trial.control_n",
+      "trial.treatment_n",
+      "trial.control_count",
+      "trial.treatment_count",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "net.lift_0_loss_0",
+      "net.lift_0_loss_9000",
+      "net.lift_1_loss_0",
+      "net.lift_1_loss_9000",
+      "net.lift_2_loss_0",
+      "net.lift_2_loss_9000",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision"
+    ],
+    "final_defects": {
+      "unmapped_prose": 92,
+      "insufficient_evidence": 4,
+      "numeric_value": 2,
+      "required_coverage": 6,
+      "material_downside_added": 3
+    }
+  },
+  "checkout/verified": {
+    "draft_sha256": "1d1766bd072e76ee1338325fa0a2cc83ce971ab3e58b423e6af1460a1a030def",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "replace": 5,
+      "supply": 7
+    },
+    "correction_log": [
+      {
+        "claim": "/1/notes",
+        "ref": null,
+        "action": "replace",
+        "before": "The estimand is the difference in the share of assigned signed-in eligible users with at least one paid order during the fixed 14-day observation window, revision minus current. Assignment was at first checkout start; return visits stayed in the same arm. Standard error is {{analysis.trial.se}} using the planned unpooled independent-proportions normal approximation and 1.96 multiplier. No interim looks or equivalence margin were registered. The interval is compatible with harm as well as benefit; crossing the investigation threshold and crossing zero answer different questions.",
+        "after": "The estimand is the difference in the share of assigned signed-in eligible users with at least one paid order during the fixed 14-day observation window, revision minus current. Assignment was at first checkout start; return visits stayed in the same arm. Standard error is {{trial.se}} using the planned unpooled independent-proportions normal approximation and 1.96 multiplier. No interim looks or equivalence margin were registered. The interval is compatible with harm as well as benefit; crossing the investigation threshold and crossing zero answer different questions."
+      },
+      {
+        "claim": "/1/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.trial.effect}}; 95% interval {{analysis.trial.lower}} to {{analysis.trial.upper}}.",
+        "after": "{{trial.effect}}; 95% interval {{trial.lower}} to {{trial.upper}}."
+      },
+      {
+        "claim": "/4/rows/1/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.net.lift_0_loss_0}} at USD 0 refund loss; {{analysis.net.lift_0_loss_9000}} at USD 9,000.",
+        "after": "{{net.lift_0_loss_0}} at USD 0 refund loss; {{net.lift_0_loss_9000}} at USD 9,000."
+      },
+      {
+        "claim": "/4/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.net.lift_1_loss_0}} at USD 0 refund loss; {{analysis.net.lift_1_loss_9000}} at USD 9,000.",
+        "after": "{{net.lift_1_loss_0}} at USD 0 refund loss; {{net.lift_1_loss_9000}} at USD 9,000."
+      },
+      {
+        "claim": "/4/rows/3/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.net.lift_2_loss_0}} at USD 0 refund loss; {{analysis.net.lift_2_loss_9000}} at USD 9,000.",
+        "after": "{{net.lift_2_loss_0}} at USD 0 refund loss; {{net.lift_2_loss_9000}} at USD 9,000."
+      },
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+2.00 pp"
+      },
+      {
+        "claim": "supplement/trial.control_n",
+        "ref": "trial.control_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/trial.treatment_n",
+        "ref": "trial.treatment_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/trial.control_count",
+        "ref": "trial.control_count",
+        "action": "supply",
+        "before": null,
+        "after": "100"
+      },
+      {
+        "claim": "supplement/trial.treatment_count",
+        "ref": "trial.treatment_count",
+        "action": "supply",
+        "before": null,
+        "after": "120"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 92,
+      "reference_syntax": 10,
+      "required_coverage": 13
+    },
+    "absent_or_unmapped": [
+      "trial.threshold",
+      "trial.control_n",
+      "trial.treatment_n",
+      "trial.control_count",
+      "trial.treatment_count",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision"
+    ],
+    "final_defects": {
+      "unmapped_prose": 92,
+      "required_coverage": 6
+    }
+  },
+  "holdout/generic": {
+    "draft_sha256": "8bf7baaf940d8389b971eba04a54ce9b6ba404e3590ddd20461198e3f66b47da",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 22
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/trial.effect",
+        "ref": "trial.effect",
+        "action": "supply",
+        "before": null,
+        "after": "+3.00 pp"
+      },
+      {
+        "claim": "supplement/trial.lower",
+        "ref": "trial.lower",
+        "action": "supply",
+        "before": null,
+        "after": "+0.76 pp"
+      },
+      {
+        "claim": "supplement/trial.upper",
+        "ref": "trial.upper",
+        "action": "supply",
+        "before": null,
+        "after": "+5.24 pp"
+      },
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+4.00 pp"
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.1432 pp"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/routing.effect",
+        "ref": "routing.effect",
+        "action": "supply",
+        "before": null,
+        "after": "+2.31 pp"
+      },
+      {
+        "claim": "supplement/routing.lower",
+        "ref": "routing.lower",
+        "action": "supply",
+        "before": null,
+        "after": "+0.91 pp"
+      },
+      {
+        "claim": "supplement/routing.upper",
+        "ref": "routing.upper",
+        "action": "supply",
+        "before": null,
+        "after": "+3.71 pp"
+      },
+      {
+        "claim": "supplement/routing.threshold",
+        "ref": "routing.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.00 pp"
+      },
+      {
+        "claim": "supplement/routing.se",
+        "ref": "routing.se",
+        "action": "supply",
+        "before": null,
+        "after": "0.7130 pp"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_threshold",
+        "ref": "routing.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_zero",
+        "ref": "routing.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_8000",
+        "ref": "net.lift_0_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −20,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000",
+        "ref": "net.lift_0_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −28,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_0",
+        "ref": "net.lift_5_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +38,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_8000",
+        "ref": "net.lift_5_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +30,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_16000",
+        "ref": "net.lift_5_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +22,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000_per_eligible",
+        "ref": "net.lift_0_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD −0.70 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_0_per_eligible",
+        "ref": "net.lift_3_loss_0_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.45 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_16000_per_eligible",
+        "ref": "net.lift_3_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.05 per request"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 94,
+      "numeric_value": 7,
+      "required_coverage": 30
+    },
+    "absent_or_unmapped": [
+      "trial.effect",
+      "trial.lower",
+      "trial.upper",
+      "trial.threshold",
+      "trial.se",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "routing.effect",
+      "routing.lower",
+      "routing.upper",
+      "routing.threshold",
+      "routing.se",
+      "routing.interval_vs_threshold",
+      "routing.interval_vs_zero",
+      "net.lift_0_loss_8000",
+      "net.lift_0_loss_16000",
+      "net.lift_5_loss_0",
+      "net.lift_5_loss_8000",
+      "net.lift_5_loss_16000",
+      "net.lift_0_loss_16000_per_eligible",
+      "net.lift_3_loss_0_per_eligible",
+      "net.lift_3_loss_16000_per_eligible",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision",
+      "policy.guardrail_direction",
+      "policy.transportability"
+    ],
+    "final_defects": {
+      "unmapped_prose": 94,
+      "numeric_value": 7,
+      "required_coverage": 8,
+      "material_downside_added": 2
+    }
+  },
+  "holdout/generic/repeat": {
+    "draft_sha256": "32cb2ca4bbc2fff7b0abd6aa56621fb21b6aaacd88b3257efaa0dd89bc2888ec",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 22
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/trial.lower",
+        "ref": "trial.lower",
+        "action": "supply",
+        "before": null,
+        "after": "+0.76 pp"
+      },
+      {
+        "claim": "supplement/trial.upper",
+        "ref": "trial.upper",
+        "action": "supply",
+        "before": null,
+        "after": "+5.24 pp"
+      },
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+4.00 pp"
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.1432 pp"
+      },
+      {
+        "claim": "supplement/trial.control_n",
+        "ref": "trial.control_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,500"
+      },
+      {
+        "claim": "supplement/trial.treatment_n",
+        "ref": "trial.treatment_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,600"
+      },
+      {
+        "claim": "supplement/trial.control_count",
+        "ref": "trial.control_count",
+        "action": "supply",
+        "before": null,
+        "after": "150"
+      },
+      {
+        "claim": "supplement/trial.treatment_count",
+        "ref": "trial.treatment_count",
+        "action": "supply",
+        "before": null,
+        "after": "208"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/routing.lower",
+        "ref": "routing.lower",
+        "action": "supply",
+        "before": null,
+        "after": "+0.91 pp"
+      },
+      {
+        "claim": "supplement/routing.upper",
+        "ref": "routing.upper",
+        "action": "supply",
+        "before": null,
+        "after": "+3.71 pp"
+      },
+      {
+        "claim": "supplement/routing.threshold",
+        "ref": "routing.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.00 pp"
+      },
+      {
+        "claim": "supplement/routing.se",
+        "ref": "routing.se",
+        "action": "supply",
+        "before": null,
+        "after": "0.7130 pp"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_threshold",
+        "ref": "routing.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_zero",
+        "ref": "routing.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_0",
+        "ref": "net.lift_5_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +38,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_8000",
+        "ref": "net.lift_5_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +30,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_16000",
+        "ref": "net.lift_5_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +22,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000_per_eligible",
+        "ref": "net.lift_0_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD −0.70 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_0_per_eligible",
+        "ref": "net.lift_3_loss_0_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.45 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_16000_per_eligible",
+        "ref": "net.lift_3_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.05 per request"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 82,
+      "insufficient_evidence": 4,
+      "numeric_value": 6,
+      "required_coverage": 30
+    },
+    "absent_or_unmapped": [
+      "trial.lower",
+      "trial.upper",
+      "trial.threshold",
+      "trial.se",
+      "trial.control_n",
+      "trial.treatment_n",
+      "trial.control_count",
+      "trial.treatment_count",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "routing.lower",
+      "routing.upper",
+      "routing.threshold",
+      "routing.se",
+      "routing.interval_vs_threshold",
+      "routing.interval_vs_zero",
+      "net.lift_5_loss_0",
+      "net.lift_5_loss_8000",
+      "net.lift_5_loss_16000",
+      "net.lift_0_loss_16000_per_eligible",
+      "net.lift_3_loss_0_per_eligible",
+      "net.lift_3_loss_16000_per_eligible",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision",
+      "policy.guardrail_direction",
+      "policy.transportability"
+    ],
+    "final_defects": {
+      "unmapped_prose": 82,
+      "insufficient_evidence": 4,
+      "numeric_value": 6,
+      "required_coverage": 8
+    }
+  },
+  "holdout/previous": {
+    "draft_sha256": "7c34e16caede9796dc1d7e315779c0b84b1d6ac73cb355a706ad4b38c07abac8",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 16
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/trial.effect",
+        "ref": "trial.effect",
+        "action": "supply",
+        "before": null,
+        "after": "+3.00 pp"
+      },
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+4.00 pp"
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.1432 pp"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/routing.lower",
+        "ref": "routing.lower",
+        "action": "supply",
+        "before": null,
+        "after": "+0.91 pp"
+      },
+      {
+        "claim": "supplement/routing.threshold",
+        "ref": "routing.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.00 pp"
+      },
+      {
+        "claim": "supplement/routing.se",
+        "ref": "routing.se",
+        "action": "supply",
+        "before": null,
+        "after": "0.7130 pp"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_threshold",
+        "ref": "routing.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_zero",
+        "ref": "routing.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_0",
+        "ref": "net.lift_5_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +38,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_8000",
+        "ref": "net.lift_5_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +30,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_16000",
+        "ref": "net.lift_5_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +22,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000_per_eligible",
+        "ref": "net.lift_0_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD −0.70 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_0_per_eligible",
+        "ref": "net.lift_3_loss_0_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.45 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_16000_per_eligible",
+        "ref": "net.lift_3_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.05 per request"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 96,
+      "numeric_value": 1,
+      "required_coverage": 24
+    },
+    "absent_or_unmapped": [
+      "trial.effect",
+      "trial.threshold",
+      "trial.se",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "routing.lower",
+      "routing.threshold",
+      "routing.se",
+      "routing.interval_vs_threshold",
+      "routing.interval_vs_zero",
+      "net.lift_5_loss_0",
+      "net.lift_5_loss_8000",
+      "net.lift_5_loss_16000",
+      "net.lift_0_loss_16000_per_eligible",
+      "net.lift_3_loss_0_per_eligible",
+      "net.lift_3_loss_16000_per_eligible",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision",
+      "policy.guardrail_direction",
+      "policy.transportability"
+    ],
+    "final_defects": {
+      "unmapped_prose": 96,
+      "numeric_value": 1,
+      "required_coverage": 8
+    }
+  },
+  "holdout/previous/repeat": {
+    "draft_sha256": "143186cd32717f149795a6490728055c7c35c821342980a2bd3746b6131a2efd",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 18
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/trial.effect",
+        "ref": "trial.effect",
+        "action": "supply",
+        "before": null,
+        "after": "+3.00 pp"
+      },
+      {
+        "claim": "supplement/trial.lower",
+        "ref": "trial.lower",
+        "action": "supply",
+        "before": null,
+        "after": "+0.76 pp"
+      },
+      {
+        "claim": "supplement/trial.upper",
+        "ref": "trial.upper",
+        "action": "supply",
+        "before": null,
+        "after": "+5.24 pp"
+      },
+      {
+        "claim": "supplement/trial.threshold",
+        "ref": "trial.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+4.00 pp"
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.1432 pp"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/routing.effect",
+        "ref": "routing.effect",
+        "action": "supply",
+        "before": null,
+        "after": "+2.31 pp"
+      },
+      {
+        "claim": "supplement/routing.threshold",
+        "ref": "routing.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.00 pp"
+      },
+      {
+        "claim": "supplement/routing.se",
+        "ref": "routing.se",
+        "action": "supply",
+        "before": null,
+        "after": "0.7130 pp"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_threshold",
+        "ref": "routing.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_zero",
+        "ref": "routing.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_0",
+        "ref": "net.lift_5_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +38,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_8000",
+        "ref": "net.lift_5_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +30,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_16000",
+        "ref": "net.lift_5_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +22,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000_per_eligible",
+        "ref": "net.lift_0_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD −0.70 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_0_per_eligible",
+        "ref": "net.lift_3_loss_0_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.45 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_16000_per_eligible",
+        "ref": "net.lift_3_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.05 per request"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 94,
+      "numeric_value": 4,
+      "required_coverage": 26
+    },
+    "absent_or_unmapped": [
+      "trial.effect",
+      "trial.lower",
+      "trial.upper",
+      "trial.threshold",
+      "trial.se",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "routing.effect",
+      "routing.threshold",
+      "routing.se",
+      "routing.interval_vs_threshold",
+      "routing.interval_vs_zero",
+      "net.lift_5_loss_0",
+      "net.lift_5_loss_8000",
+      "net.lift_5_loss_16000",
+      "net.lift_0_loss_16000_per_eligible",
+      "net.lift_3_loss_0_per_eligible",
+      "net.lift_3_loss_16000_per_eligible",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision",
+      "policy.guardrail_direction",
+      "policy.transportability"
+    ],
+    "final_defects": {
+      "unmapped_prose": 94,
+      "numeric_value": 4,
+      "required_coverage": 8
+    }
+  },
+  "holdout/verified": {
+    "draft_sha256": "5c41e12168b17d498b304e6579681af5d0f7c6b20b0df9a72527d880cead41be",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "replace": 6,
+      "supply": 10
+    },
+    "correction_log": [
+      {
+        "claim": "/1/notes",
+        "ref": null,
+        "action": "replace",
+        "before": "Primary estimand is the new-screen minus current-screen difference in completed-repair proportions among all assigned eligible requests. Assignment was distinct by account; every primary outcome matured. The prespecified two-sided unpooled normal interval uses separate arm variances and z = 1.96; SE {{analysis.trial.se}}. The interval is above zero but below the four-point investigation threshold. That threshold does not determine release. Trial eligibility excluded emergency repairs, fleet customers, and jobs without service-area consent.",
+        "after": "Primary estimand is the new-screen minus current-screen difference in completed-repair proportions among all assigned eligible requests. Assignment was distinct by account; every primary outcome matured. The prespecified two-sided unpooled normal interval uses separate arm variances and z = 1.96; SE {{trial.se}}. The interval is above zero but below the four-point investigation threshold. That threshold does not determine release. Trial eligibility excluded emergency repairs, fleet customers, and jobs without service-area consent."
+      },
+      {
+        "claim": "/1/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.trial.effect}}; 95% interval {{analysis.trial.lower}} to {{analysis.trial.upper}}.",
+        "after": "{{trial.effect}}; 95% interval {{trial.lower}} to {{trial.upper}}."
+      },
+      {
+        "claim": "/1/rows/3/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.trial.threshold}} for investigation; it is not a release rule.",
+        "after": "{{trial.threshold}} for investigation; it is not a release rule."
+      },
+      {
+        "claim": "/2/notes",
+        "ref": null,
+        "action": "replace",
+        "before": "The increase is statistically above zero under the prespecified unpooled two-sided method; SE {{analysis.routing.se}}. The interval includes values below and above the one-point operating trigger, so the trigger is crossed by the point estimate and requires investigation. This endpoint is not restricted to completed repairs because conditioning on completion would select on an outcome affected by treatment. Affected requests can still complete; do not add outcome rates or infer distinct customers helped.",
+        "after": "The increase is statistically above zero under the prespecified unpooled two-sided method; SE {{routing.se}}. The interval includes values below and above the one-point operating trigger, so the trigger is crossed by the point estimate and requires investigation. This endpoint is not restricted to completed repairs because conditioning on completion would select on an outcome affected by treatment. Affected requests can still complete; do not add outcome rates or infer distinct customers helped."
+      },
+      {
+        "claim": "/2/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.routing.effect}}; 95% interval {{analysis.routing.lower}} to {{analysis.routing.upper}}.",
+        "after": "{{routing.effect}}; 95% interval {{routing.lower}} to {{routing.upper}}."
+      },
+      {
+        "claim": "/2/rows/3/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.routing.threshold}} increase; more misrouting is worse.",
+        "after": "{{routing.threshold}} increase; more misrouting is worse."
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_threshold",
+        "ref": "routing.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_zero",
+        "ref": "routing.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_0",
+        "ref": "net.lift_5_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +38,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_8000",
+        "ref": "net.lift_5_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +30,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_16000",
+        "ref": "net.lift_5_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +22,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000_per_eligible",
+        "ref": "net.lift_0_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD −0.70 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_0_per_eligible",
+        "ref": "net.lift_3_loss_0_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.45 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_16000_per_eligible",
+        "ref": "net.lift_3_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.05 per request"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 92,
+      "reference_syntax": 10,
+      "threshold_interpretation": 1,
+      "required_coverage": 18
+    },
+    "absent_or_unmapped": [
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "routing.interval_vs_threshold",
+      "routing.interval_vs_zero",
+      "net.lift_5_loss_0",
+      "net.lift_5_loss_8000",
+      "net.lift_5_loss_16000",
+      "net.lift_0_loss_16000_per_eligible",
+      "net.lift_3_loss_0_per_eligible",
+      "net.lift_3_loss_16000_per_eligible",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision",
+      "policy.guardrail_direction",
+      "policy.transportability"
+    ],
+    "final_defects": {
+      "unmapped_prose": 92,
+      "threshold_interpretation": 1,
+      "required_coverage": 8
+    }
+  },
+  "holdout/verified/repeat": {
+    "draft_sha256": "463038ed4b8f5b9c0f83f515ffab3375c455104acbb1d6c0fb4ffd068847d07a",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "replace": 7,
+      "supply": 12
+    },
+    "correction_log": [
+      {
+        "claim": "/1/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.trial.effect}}; 95% interval {{analysis.trial.lower}} to {{analysis.trial.upper}}.",
+        "after": "{{trial.effect}}; 95% interval {{trial.lower}} to {{trial.upper}}."
+      },
+      {
+        "claim": "/1/rows/3/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.trial.threshold}} investigation threshold; distinct from a release criterion.",
+        "after": "{{trial.threshold}} investigation threshold; distinct from a release criterion."
+      },
+      {
+        "claim": "/2/rows/1/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.routing.effect}}; 95% interval {{analysis.routing.lower}} to {{analysis.routing.upper}}.",
+        "after": "{{routing.effect}}; 95% interval {{routing.lower}} to {{routing.upper}}."
+      },
+      {
+        "claim": "/2/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "{{analysis.routing.threshold}}; positive change is worse.",
+        "after": "{{routing.threshold}}; positive change is worse."
+      },
+      {
+        "claim": "/4/rows/1/1",
+        "ref": null,
+        "action": "replace",
+        "before": "Net: {{analysis.net.lift_0_loss_0}} / {{analysis.net.lift_0_loss_8000}} / {{analysis.net.lift_0_loss_16000}} at rework losses of USD 0 / 8,000 / 16,000.",
+        "after": "Net: {{net.lift_0_loss_0}} / {{net.lift_0_loss_8000}} / {{net.lift_0_loss_16000}} at rework losses of USD 0 / 8,000 / 16,000."
+      },
+      {
+        "claim": "/4/rows/2/1",
+        "ref": null,
+        "action": "replace",
+        "before": "Net: {{analysis.net.lift_1d5_loss_0}} / {{analysis.net.lift_1d5_loss_8000}} / {{analysis.net.lift_1d5_loss_16000}} at the same loss levels.",
+        "after": "Net: {{net.lift_1d5_loss_0}} / {{net.lift_1d5_loss_8000}} / {{net.lift_1d5_loss_16000}} at the same loss levels."
+      },
+      {
+        "claim": "/4/rows/3/1",
+        "ref": null,
+        "action": "replace",
+        "before": "Net: {{analysis.net.lift_3_loss_0}} / {{analysis.net.lift_3_loss_8000}} / {{analysis.net.lift_3_loss_16000}} at the same loss levels.",
+        "after": "Net: {{net.lift_3_loss_0}} / {{net.lift_3_loss_8000}} / {{net.lift_3_loss_16000}} at the same loss levels."
+      },
+      {
+        "claim": "supplement/trial.se",
+        "ref": "trial.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.1432 pp"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_threshold",
+        "ref": "trial.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/trial.interval_vs_zero",
+        "ref": "trial.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/routing.se",
+        "ref": "routing.se",
+        "action": "supply",
+        "before": null,
+        "after": "0.7130 pp"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_threshold",
+        "ref": "routing.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "crosses"
+      },
+      {
+        "claim": "supplement/routing.interval_vs_zero",
+        "ref": "routing.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "above"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_0",
+        "ref": "net.lift_5_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +38,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_8000",
+        "ref": "net.lift_5_loss_8000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +30,000"
+      },
+      {
+        "claim": "supplement/net.lift_5_loss_16000",
+        "ref": "net.lift_5_loss_16000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +22,000"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_16000_per_eligible",
+        "ref": "net.lift_0_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD −0.70 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_0_per_eligible",
+        "ref": "net.lift_3_loss_0_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.45 per request"
+      },
+      {
+        "claim": "supplement/net.lift_3_loss_16000_per_eligible",
+        "ref": "net.lift_3_loss_16000_per_eligible",
+        "action": "supply",
+        "before": null,
+        "after": "USD +0.05 per request"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 92,
+      "reference_syntax": 17,
+      "required_coverage": 20
+    },
+    "absent_or_unmapped": [
+      "trial.se",
+      "trial.interval_vs_threshold",
+      "trial.interval_vs_zero",
+      "routing.se",
+      "routing.interval_vs_threshold",
+      "routing.interval_vs_zero",
+      "net.lift_5_loss_0",
+      "net.lift_5_loss_8000",
+      "net.lift_5_loss_16000",
+      "net.lift_0_loss_16000_per_eligible",
+      "net.lift_3_loss_0_per_eligible",
+      "net.lift_3_loss_16000_per_eligible",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate",
+      "policy.decision",
+      "policy.guardrail_direction",
+      "policy.transportability"
+    ],
+    "final_defects": {
+      "unmapped_prose": 92,
+      "required_coverage": 8
+    }
+  },
+  "depot/constrained": {
+    "draft_sha256": "030622cc6936e907c9f9fa5dd77d9215ae0394a14a418127337ba513a8e0e4e3",
+    "first": "verified",
+    "final": "verified",
+    "attempts": 0,
+    "corrections": {},
+    "correction_log": [],
+    "first_defects": {},
+    "absent_or_unmapped": [],
+    "final_defects": {}
+  },
+  "depot/constrained/repeat": {
+    "draft_sha256": "9c7e342dfe0a3dad8bc6ccea41d37d5a4ee7230d0c296e0a36cac5445358d5c2",
+    "first": "verified",
+    "final": "verified",
+    "attempts": 0,
+    "corrections": {},
+    "correction_log": [],
+    "first_defects": {},
+    "absent_or_unmapped": [],
+    "final_defects": {}
+  },
+  "depot/free": {
+    "draft_sha256": "95b80f8045d561988d058f769b7df8d222a5c19ae52acc610ae227988d94a65b",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 5
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/exchange.effect",
+        "ref": "exchange.effect",
+        "action": "supply",
+        "before": null,
+        "after": "−4.00 pp"
+      },
+      {
+        "claim": "supplement/exchange.threshold",
+        "ref": "exchange.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.50 pp"
+      },
+      {
+        "claim": "supplement/exchange.se",
+        "ref": "exchange.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.8504 pp"
+      },
+      {
+        "claim": "supplement/exchange.interval_vs_threshold",
+        "ref": "exchange.interval_vs_threshold",
+        "action": "supply",
+        "before": null,
+        "after": "below"
+      },
+      {
+        "claim": "supplement/exchange.interval_vs_zero",
+        "ref": "exchange.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "below"
+      }
+    ],
+    "first_defects": {
+      "unmapped_prose": 80,
+      "required_coverage": 11
+    },
+    "absent_or_unmapped": [
+      "exchange.effect",
+      "exchange.threshold",
+      "exchange.se",
+      "exchange.interval_vs_threshold",
+      "exchange.interval_vs_zero",
+      "policy.decision",
+      "policy.authority",
+      "policy.risk",
+      "policy.scenario",
+      "policy.alternative",
+      "policy.gate"
+    ],
+    "final_defects": {
+      "unmapped_prose": 80,
+      "required_coverage": 6
+    }
+  },
+  "depot/registry": {
+    "draft_sha256": "2e93c9637cdf597eeab808f0efbac21a6d893a7ab9945465587e8d37c2d31788",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 19
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/exchange.effect",
+        "ref": "exchange.effect",
+        "action": "supply",
+        "before": null,
+        "after": "−4.00 pp"
+      },
+      {
+        "claim": "supplement/exchange.lower",
+        "ref": "exchange.lower",
+        "action": "supply",
+        "before": null,
+        "after": "−7.63 pp"
+      },
+      {
+        "claim": "supplement/exchange.upper",
+        "ref": "exchange.upper",
+        "action": "supply",
+        "before": null,
+        "after": "−0.37 pp"
+      },
+      {
+        "claim": "supplement/exchange.threshold",
+        "ref": "exchange.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.50 pp"
+      },
+      {
+        "claim": "supplement/exchange.se",
+        "ref": "exchange.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.8504 pp"
+      },
+      {
+        "claim": "supplement/exchange.confidence",
+        "ref": "exchange.confidence",
+        "action": "supply",
+        "before": null,
+        "after": "95%"
+      },
+      {
+        "claim": "supplement/exchange.control_n",
+        "ref": "exchange.control_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/exchange.treatment_n",
+        "ref": "exchange.treatment_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/exchange.control_count",
+        "ref": "exchange.control_count",
+        "action": "supply",
+        "before": null,
+        "after": "240"
+      },
+      {
+        "claim": "supplement/exchange.treatment_count",
+        "ref": "exchange.treatment_count",
+        "action": "supply",
+        "before": null,
+        "after": "200"
+      },
+      {
+        "claim": "supplement/net.lift_m2_loss_0",
+        "ref": "net.lift_m2_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD −6,600"
+      },
+      {
+        "claim": "supplement/net.lift_m2_loss_2500",
+        "ref": "net.lift_m2_loss_2500",
+        "action": "supply",
+        "before": null,
+        "after": "USD −9,100"
+      },
+      {
+        "claim": "supplement/net.lift_m2_loss_7000",
+        "ref": "net.lift_m2_loss_7000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −13,600"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_0",
+        "ref": "net.lift_0_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD −1,800"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_2500",
+        "ref": "net.lift_0_loss_2500",
+        "action": "supply",
+        "before": null,
+        "after": "USD −4,300"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_7000",
+        "ref": "net.lift_0_loss_7000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −8,800"
+      },
+      {
+        "claim": "supplement/net.lift_4_loss_0",
+        "ref": "net.lift_4_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +7,800"
+      },
+      {
+        "claim": "supplement/net.lift_4_loss_2500",
+        "ref": "net.lift_4_loss_2500",
+        "action": "supply",
+        "before": null,
+        "after": "USD +5,300"
+      },
+      {
+        "claim": "supplement/net.lift_4_loss_7000",
+        "ref": "net.lift_4_loss_7000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +800"
+      }
+    ],
+    "first_defects": {
+      "unmapped_numeric_text": 19,
+      "required_coverage": 19
+    },
+    "absent_or_unmapped": [
+      "exchange.effect",
+      "exchange.lower",
+      "exchange.upper",
+      "exchange.threshold",
+      "exchange.se",
+      "exchange.confidence",
+      "exchange.control_n",
+      "exchange.treatment_n",
+      "exchange.control_count",
+      "exchange.treatment_count",
+      "net.lift_m2_loss_0",
+      "net.lift_m2_loss_2500",
+      "net.lift_m2_loss_7000",
+      "net.lift_0_loss_0",
+      "net.lift_0_loss_2500",
+      "net.lift_0_loss_7000",
+      "net.lift_4_loss_0",
+      "net.lift_4_loss_2500",
+      "net.lift_4_loss_7000"
+    ],
+    "final_defects": {
+      "unmapped_numeric_text": 19,
+      "material_downside_added": 6
+    }
+  },
+  "depot/registry/repeat": {
+    "draft_sha256": "cbb4c01bcfd1efa752dc342ebe87e663f154bf68b897a32c58fb395a46d9f090",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "supply": 19
+    },
+    "correction_log": [
+      {
+        "claim": "supplement/exchange.effect",
+        "ref": "exchange.effect",
+        "action": "supply",
+        "before": null,
+        "after": "−4.00 pp"
+      },
+      {
+        "claim": "supplement/exchange.lower",
+        "ref": "exchange.lower",
+        "action": "supply",
+        "before": null,
+        "after": "−7.63 pp"
+      },
+      {
+        "claim": "supplement/exchange.upper",
+        "ref": "exchange.upper",
+        "action": "supply",
+        "before": null,
+        "after": "−0.37 pp"
+      },
+      {
+        "claim": "supplement/exchange.threshold",
+        "ref": "exchange.threshold",
+        "action": "supply",
+        "before": null,
+        "after": "+1.50 pp"
+      },
+      {
+        "claim": "supplement/exchange.se",
+        "ref": "exchange.se",
+        "action": "supply",
+        "before": null,
+        "after": "1.8504 pp"
+      },
+      {
+        "claim": "supplement/exchange.confidence",
+        "ref": "exchange.confidence",
+        "action": "supply",
+        "before": null,
+        "after": "95%"
+      },
+      {
+        "claim": "supplement/exchange.control_n",
+        "ref": "exchange.control_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/exchange.treatment_n",
+        "ref": "exchange.treatment_n",
+        "action": "supply",
+        "before": null,
+        "after": "1,000"
+      },
+      {
+        "claim": "supplement/exchange.control_count",
+        "ref": "exchange.control_count",
+        "action": "supply",
+        "before": null,
+        "after": "240"
+      },
+      {
+        "claim": "supplement/exchange.treatment_count",
+        "ref": "exchange.treatment_count",
+        "action": "supply",
+        "before": null,
+        "after": "200"
+      },
+      {
+        "claim": "supplement/net.lift_m2_loss_0",
+        "ref": "net.lift_m2_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD −6,600"
+      },
+      {
+        "claim": "supplement/net.lift_m2_loss_2500",
+        "ref": "net.lift_m2_loss_2500",
+        "action": "supply",
+        "before": null,
+        "after": "USD −9,100"
+      },
+      {
+        "claim": "supplement/net.lift_m2_loss_7000",
+        "ref": "net.lift_m2_loss_7000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −13,600"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_0",
+        "ref": "net.lift_0_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD −1,800"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_2500",
+        "ref": "net.lift_0_loss_2500",
+        "action": "supply",
+        "before": null,
+        "after": "USD −4,300"
+      },
+      {
+        "claim": "supplement/net.lift_0_loss_7000",
+        "ref": "net.lift_0_loss_7000",
+        "action": "supply",
+        "before": null,
+        "after": "USD −8,800"
+      },
+      {
+        "claim": "supplement/net.lift_4_loss_0",
+        "ref": "net.lift_4_loss_0",
+        "action": "supply",
+        "before": null,
+        "after": "USD +7,800"
+      },
+      {
+        "claim": "supplement/net.lift_4_loss_2500",
+        "ref": "net.lift_4_loss_2500",
+        "action": "supply",
+        "before": null,
+        "after": "USD +5,300"
+      },
+      {
+        "claim": "supplement/net.lift_4_loss_7000",
+        "ref": "net.lift_4_loss_7000",
+        "action": "supply",
+        "before": null,
+        "after": "USD +800"
+      }
+    ],
+    "first_defects": {
+      "unmapped_numeric_text": 19,
+      "required_coverage": 19
+    },
+    "absent_or_unmapped": [
+      "exchange.effect",
+      "exchange.lower",
+      "exchange.upper",
+      "exchange.threshold",
+      "exchange.se",
+      "exchange.confidence",
+      "exchange.control_n",
+      "exchange.treatment_n",
+      "exchange.control_count",
+      "exchange.treatment_count",
+      "net.lift_m2_loss_0",
+      "net.lift_m2_loss_2500",
+      "net.lift_m2_loss_7000",
+      "net.lift_0_loss_0",
+      "net.lift_0_loss_2500",
+      "net.lift_0_loss_7000",
+      "net.lift_4_loss_0",
+      "net.lift_4_loss_2500",
+      "net.lift_4_loss_7000"
+    ],
+    "final_defects": {
+      "unmapped_numeric_text": 19,
+      "material_downside_added": 6
+    }
+  },
+  "depot/structured": {
+    "draft_sha256": "07bb57dc1e3419a4536da6caf282ab35d0ba666dd9c8e8a02a03fec896d293d3",
+    "first": "review_required",
+    "final": "verified",
+    "attempts": 1,
+    "corrections": {
+      "replace": 16,
+      "normalize_reference": 9,
+      "supply": 1
+    },
+    "correction_log": [
+      {
+        "claim": "/claims/6",
+        "ref": "exchange.effect",
+        "action": "replace",
+        "before": "-4 percentage points",
+        "after": "−4.00 pp"
+      },
+      {
+        "claim": "/claims/7",
+        "ref": "exchange.lower",
+        "action": "replace",
+        "before": "-7.63 percentage points",
+        "after": "−7.63 pp"
+      },
+      {
+        "claim": "/claims/8",
+        "ref": "exchange.upper",
+        "action": "replace",
+        "before": "-0.37 percentage points",
+        "after": "−0.37 pp"
+      },
+      {
+        "claim": "/claims/9",
+        "ref": "exchange.threshold",
+        "action": "replace",
+        "before": "1.5 percentage points",
+        "after": "+1.50 pp"
+      },
+      {
+        "claim": "/claims/11",
+        "ref": "exchange.se",
+        "action": "replace",
+        "before": "1.85 percentage points",
+        "after": "1.8504 pp"
+      },
+      {
+        "claim": "/claims/12",
+        "ref": "exchange.control_n",
+        "action": "replace",
+        "before": "1000",
+        "after": "1,000"
+      },
+      {
+        "claim": "/claims/13",
+        "ref": "exchange.treatment_n",
+        "action": "replace",
+        "before": "1000",
+        "after": "1,000"
+      },
+      {
+        "claim": "/claims/17",
+        "ref": "net.lift_m2_loss_0",
+        "action": "normalize_reference",
+        "before": "net.lift_m2_loss_0_USD",
+        "after": "net.lift_m2_loss_0"
+      },
+      {
+        "claim": "/claims/17",
+        "ref": "net.lift_m2_loss_0",
+        "action": "replace",
+        "before": "-6600",
+        "after": "USD −6,600"
+      },
+      {
+        "claim": "/claims/18",
+        "ref": "net.lift_m2_loss_2500",
+        "action": "normalize_reference",
+        "before": "net.lift_m2_loss_2500_USD",
+        "after": "net.lift_m2_loss_2500"
+      },
+      {
+        "claim": "/claims/18",
+        "ref": "net.lift_m2_loss_2500",
+        "action": "replace",
+        "before": "-9100",
+        "after": "USD −9,100"
+      },
+      {
+        "claim": "/claims/19",
+        "ref": "net.lift_m2_loss_7000",
+        "action": "normalize_reference",
+        "before": "net.lift_m2_loss_7000_USD",
+        "after": "net.lift_m2_loss_7000"
+      },
+      {
+        "claim": "/claims/19",
+        "ref": "net.lift_m2_loss_7000",
+        "action": "replace",
+        "before": "-13600",
+        "after": "USD −13,600"
+      },
+      {
+        "claim": "/claims/20",
+        "ref": "net.lift_0_loss_0",
+        "action": "normalize_reference",
+        "before": "net.lift_0_loss_0_USD",
+        "after": "net.lift_0_loss_0"
+      },
+      {
+        "claim": "/claims/20",
+        "ref": "net.lift_0_loss_0",
+        "action": "replace",
+        "before": "-1800",
+        "after": "USD −1,800"
+      },
+      {
+        "claim": "/claims/21",
+        "ref": "net.lift_0_loss_2500",
+        "action": "normalize_reference",
+        "before": "net.lift_0_loss_2500_USD",
+        "after": "net.lift_0_loss_2500"
+      },
+      {
+        "claim": "/claims/21",
+        "ref": "net.lift_0_loss_2500",
+        "action": "replace",
+        "before": "-4300",
+        "after": "USD −4,300"
+      },
+      {
+        "claim": "/claims/22",
+        "ref": "net.lift_0_loss_7000",
+        "action": "normalize_reference",
+        "before": "net.lift_0_loss_7000_USD",
+        "after": "net.lift_0_loss_7000"
+      },
+      {
+        "claim": "/claims/22",
+        "ref": "net.lift_0_loss_7000",
+        "action": "replace",
+        "before": "-8800",
+        "after": "USD −8,800"
+      },
+      {
+        "claim": "/claims/23",
+        "ref": "net.lift_4_loss_0",
+        "action": "normalize_reference",
+        "before": "net.lift_4_loss_0_USD",
+        "after": "net.lift_4_loss_0"
+      },
+      {
+        "claim": "/claims/23",
+        "ref": "net.lift_4_loss_0",
+        "action": "replace",
+        "before": "7800",
+        "after": "USD +7,800"
+      },
+      {
+        "claim": "/claims/24",
+        "ref": "net.lift_4_loss_2500",
+        "action": "normalize_reference",
+        "before": "net.lift_4_loss_2500_USD",
+        "after": "net.lift_4_loss_2500"
+      },
+      {
+        "claim": "/claims/24",
+        "ref": "net.lift_4_loss_2500",
+        "action": "replace",
+        "before": "5300",
+        "after": "USD +5,300"
+      },
+      {
+        "claim": "/claims/25",
+        "ref": "net.lift_4_loss_7000",
+        "action": "normalize_reference",
+        "before": "net.lift_4_loss_7000_USD",
+        "after": "net.lift_4_loss_7000"
+      },
+      {
+        "claim": "/claims/25",
+        "ref": "net.lift_4_loss_7000",
+        "action": "replace",
+        "before": "800",
+        "after": "USD +800"
+      },
+      {
+        "claim": "supplement/exchange.interval_vs_zero",
+        "ref": "exchange.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "below"
+      }
+    ],
+    "first_defects": {
+      "numeric_format": 7,
+      "unknown_reference": 9,
+      "required_coverage": 17
+    },
+    "absent_or_unmapped": [
+      "exchange.effect",
+      "exchange.lower",
+      "exchange.upper",
+      "exchange.threshold",
+      "exchange.se",
+      "exchange.control_n",
+      "exchange.treatment_n",
+      "exchange.interval_vs_zero",
+      "net.lift_m2_loss_0",
+      "net.lift_m2_loss_2500",
+      "net.lift_m2_loss_7000",
+      "net.lift_0_loss_0",
+      "net.lift_0_loss_2500",
+      "net.lift_0_loss_7000",
+      "net.lift_4_loss_0",
+      "net.lift_4_loss_2500",
+      "net.lift_4_loss_7000"
+    ],
+    "final_defects": {}
+  },
+  "depot/structured-repeat": {
+    "draft_sha256": "54a50533fe39d05e8a64db624f5a4d1893a6134bee0ca8dad6c691d6e0f0c011",
+    "first": "review_required",
+    "final": "review_required",
+    "attempts": 1,
+    "corrections": {
+      "replace": 16,
+      "normalize_reference": 9,
+      "supply": 1
+    },
+    "correction_log": [
+      {
+        "claim": "/claims/6",
+        "ref": "exchange.effect",
+        "action": "replace",
+        "before": "-0.04",
+        "after": "−4.00 pp"
+      },
+      {
+        "claim": "/claims/7",
+        "ref": "exchange.lower",
+        "action": "replace",
+        "before": "-0.0673",
+        "after": "−7.63 pp"
+      },
+      {
+        "claim": "/claims/8",
+        "ref": "exchange.upper",
+        "action": "replace",
+        "before": "-0.0127",
+        "after": "−0.37 pp"
+      },
+      {
+        "claim": "/claims/9",
+        "ref": "exchange.threshold",
+        "action": "replace",
+        "before": "0.015",
+        "after": "+1.50 pp"
+      },
+      {
+        "claim": "/claims/10",
+        "ref": "exchange.se",
+        "action": "replace",
+        "before": "0.0196",
+        "after": "1.8504 pp"
+      },
+      {
+        "claim": "/claims/11",
+        "ref": "exchange.control_n",
+        "action": "replace",
+        "before": "1000",
+        "after": "1,000"
+      },
+      {
+        "claim": "/claims/12",
+        "ref": "exchange.treatment_n",
+        "action": "replace",
+        "before": "1000",
+        "after": "1,000"
+      },
+      {
+        "claim": "/claims/17",
+        "ref": "net.lift_m2_loss_0",
+        "action": "normalize_reference",
+        "before": "net.lift_m2_loss_0_USD",
+        "after": "net.lift_m2_loss_0"
+      },
+      {
+        "claim": "/claims/17",
+        "ref": "net.lift_m2_loss_0",
+        "action": "replace",
+        "before": "-6600",
+        "after": "USD −6,600"
+      },
+      {
+        "claim": "/claims/18",
+        "ref": "net.lift_m2_loss_2500",
+        "action": "normalize_reference",
+        "before": "net.lift_m2_loss_2500_USD",
+        "after": "net.lift_m2_loss_2500"
+      },
+      {
+        "claim": "/claims/18",
+        "ref": "net.lift_m2_loss_2500",
+        "action": "replace",
+        "before": "-9100",
+        "after": "USD −9,100"
+      },
+      {
+        "claim": "/claims/19",
+        "ref": "net.lift_m2_loss_7000",
+        "action": "normalize_reference",
+        "before": "net.lift_m2_loss_7000_USD",
+        "after": "net.lift_m2_loss_7000"
+      },
+      {
+        "claim": "/claims/19",
+        "ref": "net.lift_m2_loss_7000",
+        "action": "replace",
+        "before": "-13600",
+        "after": "USD −13,600"
+      },
+      {
+        "claim": "/claims/20",
+        "ref": "net.lift_0_loss_0",
+        "action": "normalize_reference",
+        "before": "net.lift_0_loss_0_USD",
+        "after": "net.lift_0_loss_0"
+      },
+      {
+        "claim": "/claims/20",
+        "ref": "net.lift_0_loss_0",
+        "action": "replace",
+        "before": "-1800",
+        "after": "USD −1,800"
+      },
+      {
+        "claim": "/claims/21",
+        "ref": "net.lift_0_loss_2500",
+        "action": "normalize_reference",
+        "before": "net.lift_0_loss_2500_USD",
+        "after": "net.lift_0_loss_2500"
+      },
+      {
+        "claim": "/claims/21",
+        "ref": "net.lift_0_loss_2500",
+        "action": "replace",
+        "before": "-4300",
+        "after": "USD −4,300"
+      },
+      {
+        "claim": "/claims/22",
+        "ref": "net.lift_0_loss_7000",
+        "action": "normalize_reference",
+        "before": "net.lift_0_loss_7000_USD",
+        "after": "net.lift_0_loss_7000"
+      },
+      {
+        "claim": "/claims/22",
+        "ref": "net.lift_0_loss_7000",
+        "action": "replace",
+        "before": "-8800",
+        "after": "USD −8,800"
+      },
+      {
+        "claim": "/claims/23",
+        "ref": "net.lift_4_loss_0",
+        "action": "normalize_reference",
+        "before": "net.lift_4_loss_0_USD",
+        "after": "net.lift_4_loss_0"
+      },
+      {
+        "claim": "/claims/23",
+        "ref": "net.lift_4_loss_0",
+        "action": "replace",
+        "before": "7800",
+        "after": "USD +7,800"
+      },
+      {
+        "claim": "/claims/24",
+        "ref": "net.lift_4_loss_2500",
+        "action": "normalize_reference",
+        "before": "net.lift_4_loss_2500_USD",
+        "after": "net.lift_4_loss_2500"
+      },
+      {
+        "claim": "/claims/24",
+        "ref": "net.lift_4_loss_2500",
+        "action": "replace",
+        "before": "5300",
+        "after": "USD +5,300"
+      },
+      {
+        "claim": "/claims/25",
+        "ref": "net.lift_4_loss_7000",
+        "action": "normalize_reference",
+        "before": "net.lift_4_loss_7000_USD",
+        "after": "net.lift_4_loss_7000"
+      },
+      {
+        "claim": "/claims/25",
+        "ref": "net.lift_4_loss_7000",
+        "action": "replace",
+        "before": "-1200",
+        "after": "USD +800"
+      },
+      {
+        "claim": "supplement/exchange.interval_vs_zero",
+        "ref": "exchange.interval_vs_zero",
+        "action": "supply",
+        "before": null,
+        "after": "below"
+      }
+    ],
+    "first_defects": {
+      "numeric_value": 5,
+      "numeric_format": 2,
+      "unknown_reference": 9,
+      "required_coverage": 17
+    },
+    "absent_or_unmapped": [
+      "exchange.effect",
+      "exchange.lower",
+      "exchange.upper",
+      "exchange.threshold",
+      "exchange.se",
+      "exchange.control_n",
+      "exchange.treatment_n",
+      "exchange.interval_vs_zero",
+      "net.lift_m2_loss_0",
+      "net.lift_m2_loss_2500",
+      "net.lift_m2_loss_7000",
+      "net.lift_0_loss_0",
+      "net.lift_0_loss_2500",
+      "net.lift_0_loss_7000",
+      "net.lift_4_loss_0",
+      "net.lift_4_loss_2500",
+      "net.lift_4_loss_7000"
+    ],
+    "final_defects": {
+      "decision_rule_changed": 1,
+      "direction_changed": 1
+    }
+  }
+}

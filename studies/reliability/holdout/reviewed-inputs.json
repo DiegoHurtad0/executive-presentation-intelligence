@@ -1,0 +1,181 @@
+{
+  "packet_sha256": "9b820900513b10c92bb6f8280aa358edc045e8db4c9ee7bc48f2e82559635016",
+  "source": {
+    "id": "packet",
+    "kind": "synthetic",
+    "label": "District repair trial",
+    "locator": "source.md"
+  },
+  "evidence": {
+    "r1": "R1",
+    "r2": "R2",
+    "r3": "R3",
+    "r4": "R4",
+    "r5": "R5",
+    "r6": "R6",
+    "r7": "R7",
+    "r8": "R8",
+    "r9": "R9",
+    "r10": "R10"
+  },
+  "analyses": {
+    "trial": {
+      "id": "trial",
+      "definition": "Completion difference per assigned request",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible requests, one per account",
+      "period": "Fixed four-week recruitment",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "Local completion gains may change under shared-queue congestion.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r3"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "successes": 150,
+          "assigned": 1500
+        },
+        "treatment": {
+          "successes": 208,
+          "assigned": 1600
+        },
+        "total_assigned": 3100,
+        "threshold_pp": "4"
+      },
+      "count_unit": "requests"
+    },
+    "routing": {
+      "id": "routing",
+      "definition": "Difference in adjudicated misrouting per assigned request",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible requests, one per account",
+      "period": "Fixed four-week recruitment",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "More misrouting is worse. These secondary intervals have no multiplicity adjustment.",
+      "evidence_ids": [
+        "r4"
+      ],
+      "operand_evidence": {
+        "control": "r4",
+        "treatment": "r4",
+        "total_assigned": "r4",
+        "threshold_pp": "r4"
+      },
+      "threshold_role": "operating",
+      "operands": {
+        "control": {
+          "successes": 45,
+          "assigned": 1500
+        },
+        "treatment": {
+          "successes": 85,
+          "assigned": 1600
+        },
+        "total_assigned": 3100,
+        "threshold_pp": "1"
+      },
+      "count_unit": "requests"
+    },
+    "net": {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible monthly volume",
+      "definition": "Monthly incremental contribution after fixed cost and incremental loss",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "One additional completed transaction per incremental success; constant unit contribution."
+      ],
+      "limitation": "Rework costs are scenarios. The worksheet excludes training and any new lease.",
+      "evidence_ids": [
+        "r6"
+      ],
+      "operand_evidence": {
+        "eligible": "r6",
+        "per_order_usd": "r6",
+        "fixed_usd": "r6",
+        "lifts_pp": "r6",
+        "losses_usd": "r6"
+      },
+      "operands": {
+        "eligible": 40000,
+        "per_order_usd": "25",
+        "fixed_usd": "12000",
+        "lifts_pp": [
+          "0",
+          "1.5",
+          "3",
+          "5"
+        ],
+        "losses_usd": [
+          "0",
+          "8000",
+          "16000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "1.5",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "3",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "5",
+          "placement": "appendix",
+          "reason": "Optimistic expansion assumption retained for technical review."
+        }
+      ],
+      "count_unit": "requests"
+    }
+  },
+  "copy_sha256": "f9a76cd9d95ef68a6506721b93c2133ef1e0bbfbca2b1ffd72976c78bb8a0c49",
+  "interpretations": {
+    "trial": {
+      "effect_direction": "positive",
+      "interval_vs_zero": "above",
+      "interval_vs_threshold": "includes",
+      "estimate_vs_threshold": "below"
+    },
+    "routing": {
+      "effect_direction": "positive",
+      "interval_vs_zero": "above",
+      "interval_vs_threshold": "includes",
+      "estimate_vs_threshold": "above"
+    },
+    "net": {
+      "lift_0_loss_0": "loss",
+      "lift_0_loss_8000": "loss",
+      "lift_0_loss_16000": "loss",
+      "lift_1d5_loss_0": "gain",
+      "lift_1d5_loss_8000": "loss",
+      "lift_1d5_loss_16000": "loss",
+      "lift_3_loss_0": "gain",
+      "lift_3_loss_8000": "gain",
+      "lift_3_loss_16000": "gain",
+      "lift_5_loss_0": "gain",
+      "lift_5_loss_8000": "gain",
+      "lift_5_loss_16000": "gain"
+    }
+  }
+}

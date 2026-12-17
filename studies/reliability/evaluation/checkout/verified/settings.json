@@ -1,0 +1,7 @@
+{
+  "case": "checkout",
+  "arm": "verified",
+  "model": "gpt-6-luna",
+  "reasoning": "medium",
+  "prompt_sha256": "6e45137465d80d2424a1f02a42d7dc10d065760e626b3bddcd27fd73ce206c14"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Keep the current screen; resolve routing and cost risks before more exposure",
+    "context": "The trial shows a completion gain, but the misrouting signal and mature costs remain unresolved.",
+    "rows": [
+      ["Decision", "Retain the current screen while investigating the misrouting increase and rework costs."],
+      ["Evidence", "Completions rose 3.00 percentage points; misrouting also rose on assigned requests."],
+      ["Boundary", "No approval for nationwide rollout, overtime, or added headcount."],
+      ["Next gate", "Reconsider a limited live test after reconciliation, recovery, and capacity reviews."]
+    ],
+    "source": ["R1", "R2", "R3", "R4", "R7", "R9", "R10"],
+    "notes": "The committee can fund investigation from its existing analytics allocation and may authorize another test subject to operating sign-off. Recommendation and approval are separate. The trial excludes emergency repairs, fleet customers, and jobs without service-area consent.",
+    "exhibit": "Decision summary"
+  },
+  {
+    "title": "The new screen increased completed repairs by 3.00 points in the trial",
+    "context": "All 3,100 assigned requests matured under the prespecified primary outcome definition.",
+    "rows": [
+      ["Current screen", "150 of 1,500 completed; 10.00%"],
+      ["New screen", "208 of 1,600 completed; 13.00%"],
+      ["Difference", "+3.00 percentage points; 95% CI +0.76 to +5.24"],
+      ["Interpretation", "Estimate is below the 4-point planning threshold; interval includes it."]
+    ],
+    "source": ["R2", "R3"],
+    "notes": "The primary estimand is the new-screen minus current-screen difference in proportions of assigned requests completed. The charter specified separate arm variances and a two-sided 95% normal interval with z=1.96. The four-point threshold is for investigation, not a release criterion. Account-level assignment was verified; shared-route spillover remains a validity concern.",
+    "exhibit": "Two-arm proportions with 95% interval"
+  },
+  {
+    "title": "Misrouting increased by 2.31 points, above the investigation trigger",
+    "context": "The prespecified guardrail counts assigned requests sent to a wrong queue at least once.",
+    "rows": [
+      ["Current screen", "45 of 1,500 affected; 3.00%"],
+      ["New screen", "85 of 1,600 affected; 5.31%"],
+      ["Difference", "+2.31 percentage points; 95% CI +0.92 to +3.71"],
+      ["Trigger", "The +1-point investigation threshold is exceeded."]
+    ],
+    "source": ["R4"],
+    "notes": "Dispatch adjudicated all eligible requests under the same rubric, blinded to UI version. The denominator is every assigned request, not completed repairs, because completion can be changed by treatment. More is worse for this endpoint. An affected request can still be completed; do not combine the endpoint rates or infer distinct customers helped.",
+    "exhibit": "Guardrail proportions with 95% interval"
+  },
+  {
+    "title": "Monthly economics depend on lift and unmeasured rework losses",
+    "context": "At 40,000 eligible requests, modeled contribution is before training and lease costs.",
+    "rows": [
+      ["0-point lift", "Net: -$12k / -$20k / -$28k at $0k / $8k / $16k rework"],
+      ["+1.5-point lift", "Net: +$3k / -$5k / -$13k at $0k / $8k / $16k rework"],
+      ["+3-point lift", "Net: +$18k / +$10k / +$2k at $0k / $8k / $16k rework"],
+      ["+5-point lift", "Net: +$38k / +$30k / +$22k; optimistic case, technical appendix"]
+    ],
+    "source": ["R6"],
+    "notes": "Each monthly net equals 40,000 times completion lift times $25 contribution per additional repair, less the $12,000 vendor fee and the specified incremental rework loss. Rework inputs are sensitivities, not measured rates. The worksheet excludes training and any new lease. Values are one-month scenarios, not forecasts; do not annualize. The main table must retain zero-lift and loss-making cases.",
+    "exhibit": "Monthly net contribution sensitivity table"
+  },
+  {
+    "title": "The visit dashboard cannot override the assigned-request guardrail",
+    "context": "Different units, exclusions, and logging changes make the retrospective dashboard noncomparable.",
+    "rows": [
+      ["Dashboard unit", "Alerts per visit; duplicates possible and visits can repeat per request."],
+      ["Dashboard data", "92 alerts / 2,040 new-screen visits; 78 / 1,580 current-screen visits."],
+      ["Known gaps", "Cancelled jobs drop out; logging cadence changed mid-recruitment."],
+      ["Decision measure", "Use adjudicated affected requests among all assigned requests."]
+    ],
+    "source": ["R4", "R5"],
+    "notes": "The supervisor's report may help locate districts and times with duplicate alerts, but it does not estimate the prespecified guardrail. The briefing that counted accepted offers as completed repairs also uses an unsuitable proxy: accepted offers can lapse.",
+    "exhibit": "Metric definition comparison"
+  },
+  {
+    "title": "Mature rework cost by trial arm is not yet available",
+    "context": "Supplier invoices lag transfers and batch totals cannot be allocated to assigned requests.",
+    "rows": [
+      ["Invoice lag", "Invoices may arrive up to six weeks after transfer; trial closed two weeks after outcomes matured."],
+      ["Allocation gap", "Some early invoices exist; mature incremental cost by arm is unallocated."],
+      ["Double-count risk", "Applying a batch invoice total to each flag would repeat bulk charges."],
+      ["Required treatment", "Keep unallocated invoices visible; use scenarios until costs reconcile."]
+    ],
+    "source": ["R6", "R7", "R9"],
+    "notes": "Operational misrouting and financial rework cost are separate evidence. The sensitivity matrix shows what cost could overturn a planning case; it does not turn unallocated supplier invoices into an observed treatment loss. Engineering proposes a transfer-to-line-item-to-request crosswalk with duplicate and unmatched totals by district.",
+    "exhibit": "Cost maturity and reconciliation flow"
+  },
+  {
+    "title": "Local trial gains do not establish network capacity or safe rollback",
+    "context": "Test districts had trained dispatchers and spare technicians; planned districts differ.",
+    "rows": [
+      ["External validity", "Shared specialist queues, travel distances, and spare capacity differ across districts."],
+      ["Spillover", "No cluster-randomized estimate; broader adoption could lengthen waits elsewhere."],
+      ["Recovery", "Slot release and dispatcher notification tested only against a staging queue."],
+      ["Before next test", "Rehearse representative capacity and queue recovery; assess costed capacity."]
+    ],
+    "source": ["R3", "R8", "R9", "R10"],
+    "notes": "Route replay against last year's data reproduces assignments but cannot measure queue behavior at full saturation. No national rollback time is measured. Existing customer appointments must not be silently cancelled. There is no approved date, target return, or sample size for a next test.",
+    "exhibit": "Readiness gate checklist"
+  },
+  {
+    "title": "Decisión: mantener la pantalla actual hasta cumplir la siguiente puerta",
+    "context": "La pregunta, la evidencia y el alcance son los mismos que en la evaluación en inglés.",
+    "rows": [
+      ["Pregunta de decisión", "¿Exponer más distritos antes de resolver el riesgo de enrutamiento?"],
+      ["Evidencia", "Completaciones: +3,00 puntos; IC 95%: +0,76 a +5,24."],
+      ["Resguardo", "Enrutamiento incorrecto: +2,31 puntos; IC 95%: +0,92 a +3,71."],
+      ["Siguiente puerta", "Reconsiderar una prueba limitada tras conciliar costos, ensayar recuperación y evaluar capacidad."]
+    ],
+    "source": ["R1", "R2", "R3", "R4", "R7", "R8", "R9", "R10"],
+    "notes": "La recomendación es mantener la pantalla actual mientras se resuelven la señal de enrutamiento y los costos maduros de retrabajo. El comité puede reconsiderar una prueba en vivo limitada tras el cruce de datos de ingeniería, un ensayo de recuperación y una evaluación de capacidad con costos. La prueba original excluyó reparaciones de emergencia, clientes de flotas y trabajos sin consentimiento del área de servicio. No se solicita aprobar un despliegue nacional, horas extra ni personal adicional.",
+    "exhibit": "Puerta de decisión"
+  }
+]

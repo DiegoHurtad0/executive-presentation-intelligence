@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Inference architecture",
+    "audience": "Engineering steering committee",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should inference traffic move to the proposed service?",
+    "ask": "Send shadow requests to the prototype with customer responses disabled.",
+    "recommendation": "Authorize shadow traffic before moving customer requests",
+    "alternatives": [
+      "Move a live cohort now"
+    ],
+    "tradeoffs": [
+      "Shadowing costs extra capacity while leaving customer responses on the existing path."
+    ],
+    "risks": [
+      "Replay excludes spikes, cold starts and rollback behavior."
+    ],
+    "next_gate": "Require a rollback drill and cold-start load test before routing live requests."
+  },
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "Inference architecture research packet",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-one",
+      "source_id": "packet",
+      "locator": "Record 1",
+      "kind": "document",
+      "summary": "A replay of 10,000 cached requests at 40 requests per second measured p95 latency of 180 ms for the prototype and 240 ms for the current service on the same hardware. Traffic spikes and cold starts were excluded.",
+      "limitations": [
+        "Replay excludes spikes, cold starts and rollback behavior."
+      ]
+    },
+    {
+      "id": "e-two",
+      "source_id": "packet",
+      "locator": "Record 2",
+      "kind": "document",
+      "summary": "The architecture review found a new queue boundary with no tested rollback. An earlier design memo calls the pipeline production-ready, but the team has only executed replay and unit tests. Operating cost at peak load has not been measured.",
+      "limitations": []
+    },
+    {
+      "id": "e-three",
+      "source_id": "packet",
+      "locator": "Record 3",
+      "kind": "document",
+      "summary": "Engineering proposes shadow traffic with no customer-visible responses, then a rollback drill and cold-start load test. The service owner will consider limited live traffic only after those results are reviewed.",
+      "limitations": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": "primary-metric",
+      "definition": "Current minus prototype p95 latency on replay",
+      "population": "10,000 cached requests on the same hardware at 40 requests per second",
+      "period": "Single cached replay",
+      "unit": "ms",
+      "missingness": "Cold starts and spikes were excluded. Peak operating cost was unmeasured.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "60",
+      "precision": 0,
+      "calculation": {
+        "operation": "difference",
+        "operands": [
+          "240",
+          "180"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "recommend",
+      "statement": "Authorize shadow traffic before moving customer requests",
+      "evidence_ids": [
+        "e-one",
+        "e-two",
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "ask",
+      "statement": "Send shadow requests to the prototype with customer responses disabled.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate",
+      "statement": "Require a rollback drill and cold-start load test before routing live requests.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "finding",
+      "statement": "The prototype reduced replay p95 latency by 60 milliseconds",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "primary-metric"
+      ],
+      "epistemic_status": "finding",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "left",
+      "statement": "The current service recorded 240 ms p95 on the cached replay.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "observation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "right",
+      "statement": "The prototype recorded 180 ms p95 on the same hardware and workload.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    }
+  ],
+  "exhibits": [],
+  "storyline": [
+    "decision",
+    "proof"
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "title": "Authorize shadow traffic before moving customer requests",
+      "layout": "L01",
+      "claim_ids": [
+        "recommend",
+        "ask",
+        "gate"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "recommend",
+        "sections": [
+          {
+            "heading": "Proposed action",
+            "claim_id": "ask"
+          },
+          {
+            "heading": "Decision gate",
+            "claim_id": "gate"
+          }
+        ]
+      },
+      "speaker_notes": "Alternative: Move a live cohort now. Shadowing costs extra capacity while leaving customer responses on the existing path.",
+      "material_caveats": [
+        "Replay excludes spikes, cold starts and rollback behavior."
+      ],
+      "disclosure": "synthetic"
+    },
+    {
+      "id": "proof",
+      "title": "The prototype reduced replay p95 latency by 60 milliseconds",
+      "layout": "L03",
+      "claim_ids": [
+        "finding",
+        "left",
+        "right"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "finding",
+        "sections": [
+          {
+            "heading": "Current service",
+            "claim_id": "left"
+          },
+          {
+            "heading": "Prototype",
+            "claim_id": "right"
+          }
+        ]
+      },
+      "speaker_notes": "The design memo calls the pipeline production-ready. The available evidence covers replay and unit tests. The untested queue rollback is a reason to retain the current response path.",
+      "material_caveats": [
+        "The replay measured cached requests at 40 requests per second. Peak costs remain unknown."
+      ],
+      "disclosure": "synthetic"
+    }
+  ]
+}

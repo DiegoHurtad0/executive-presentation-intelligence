@@ -1,0 +1,206 @@
+[
+  [
+    {
+      "name": "Action title",
+      "text": "Test paid demand before committing to the regional lease",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "ask heading",
+      "text": "Proposed action",
+      "box": [
+        0.6,
+        1.76,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "ask",
+      "text": "Negotiate a distributor pilot and defer the lease decision.",
+      "box": [
+        0.6,
+        2.26,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "gate heading",
+      "text": "Decision gate",
+      "box": [
+        0.6,
+        3.52,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "gate",
+      "text": "Return with paid volume, realized contribution and a costed fit-out proposal.",
+      "box": [
+        0.6,
+        4.02,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "Alternative heading",
+      "text": "Alternative",
+      "box": [
+        8.862,
+        1.88,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Alternatives",
+      "text": "Sign the lease now",
+      "box": [
+        8.862,
+        2.4,
+        3.8710000000000004,
+        1.1
+      ]
+    },
+    {
+      "name": "Trade-off heading",
+      "text": "Trade-off",
+      "box": [
+        8.862,
+        3.65,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Trade-offs",
+      "text": "The pilot delays entry and may change channel economics.",
+      "box": [
+        8.862,
+        4.16,
+        3.8710000000000004,
+        1.55
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "Verbal interest may fail to convert into paid orders.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Regional expansion research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Action title",
+      "text": "The lease needs 20,000 orders to cover annual fixed rent",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "left heading",
+      "text": "Sales forecast",
+      "box": [
+        0.6,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "left",
+      "text": "At 24,000 orders the model yields USD 120,000 after rent, before fit-out and working capital.",
+      "box": [
+        0.6,
+        2.72,
+        5.9365000000000006,
+        1.1
+      ]
+    },
+    {
+      "name": "left locators",
+      "text": "Record 1, Record 2",
+      "box": [
+        0.6,
+        4.1000000000000005,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "right heading",
+      "text": "Downside case",
+      "box": [
+        6.7965,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "right",
+      "text": "At 16,000 orders the same model yields a USD 120,000 shortfall before fit-out and working capital.",
+      "box": [
+        6.7965,
+        2.72,
+        5.9365000000000006,
+        1.1
+      ]
+    },
+    {
+      "name": "right locators",
+      "text": "Record 1, Record 2",
+      "box": [
+        6.7965,
+        4.1000000000000005,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "Both scenarios assume USD 30 contribution per order. Neither represents committed demand.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Regional expansion research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+{
+  "reference-python": {
+    "slides": 9,
+    "text_regions": 86,
+    "table_cells": 12,
+    "workbooks": 1,
+    "notes": 9,
+    "mark_errors_px": [
+      2.14
+    ]
+  },
+  "reference-js": {
+    "slides": 9,
+    "text_regions": 86,
+    "table_cells": 12,
+    "workbooks": 1,
+    "notes": 9,
+    "mark_errors_px": [
+      2.14
+    ]
+  },
+  "interval-python": {
+    "slides": 1,
+    "text_regions": 10,
+    "table_cells": 0,
+    "workbooks": 1,
+    "notes": 1,
+    "mark_errors_px": [
+      2.14
+    ]
+  },
+  "interval-js": {
+    "slides": 1,
+    "text_regions": 10,
+    "table_cells": 0,
+    "workbooks": 1,
+    "notes": 1,
+    "mark_errors_px": [
+      2.14
+    ]
+  },
+  "outside-python": {
+    "slides": 1,
+    "text_regions": 10,
+    "table_cells": 0,
+    "workbooks": 1,
+    "notes": 1,
+    "mark_errors_px": [
+      1.73
+    ]
+  },
+  "outside-js": {
+    "slides": 1,
+    "text_regions": 10,
+    "table_cells": 0,
+    "workbooks": 1,
+    "notes": 1,
+    "mark_errors_px": [
+      1.73
+    ]
+  },
+  "generic": {
+    "slides": 8,
+    "text_regions": 96,
+    "table_cells": 0,
+    "workbooks": 0,
+    "notes": 8,
+    "mark_errors_px": []
+  },
+  "skill": {
+    "slides": 8,
+    "text_regions": 94,
+    "table_cells": 0,
+    "workbooks": 0,
+    "notes": 8,
+    "mark_errors_px": []
+  }
+}
