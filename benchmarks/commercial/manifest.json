@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Advertising allocation",
+    "audience": "Commercial finance director",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should the team move budget into prospecting?",
+    "ask": "Keep current allocations for one billing cycle.",
+    "recommendation": "Hold the budget split until incremental returns can be measured",
+    "alternatives": [
+      "Move budget to the click leader"
+    ],
+    "tradeoffs": [
+      "Holding spend preserves a comparison window but delays reallocation."
+    ],
+    "risks": [
+      "Attributed payout includes demand that may have arrived without advertising."
+    ],
+    "next_gate": "Review fully loaded costs and a holdout design before shifting spend."
+  },
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "Advertising allocation research packet",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-one",
+      "source_id": "packet",
+      "locator": "Record 1",
+      "kind": "document",
+      "summary": "November mature cohorts spent USD 40,000 on prospecting and USD 20,000 on retention. Attributed mature payouts were USD 42,000 and USD 23,000 respectively. These are gross payouts before servicing costs.",
+      "limitations": [
+        "Attributed payout includes demand that may have arrived without advertising."
+      ]
+    },
+    {
+      "id": "e-two",
+      "source_id": "packet",
+      "locator": "Record 2",
+      "kind": "document",
+      "summary": "A dashboard ranks prospecting first by clicks. Retention targets existing customers and includes orders that could have occurred without ads. The December cohort is only seven days old.",
+      "limitations": []
+    },
+    {
+      "id": "e-three",
+      "source_id": "packet",
+      "locator": "Record 3",
+      "kind": "document",
+      "summary": "Finance can hold the split for a billing cycle while designing an incrementality holdout. A reallocation decision requires fully loaded costs and comparable mature cohorts.",
+      "limitations": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": "primary-metric",
+      "definition": "Mature retention payout divided by media spend",
+      "population": "Mature November retention cohort",
+      "period": "November mature cohorts",
+      "unit": "x",
+      "missingness": "Servicing costs and counterfactual orders without advertising are unavailable.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "1.15",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "23000"
+        ],
+        "denominators": [
+          "20000"
+        ]
+      }
+    },
+    {
+      "id": "prospecting-return",
+      "definition": "Mature prospecting payout divided by media spend",
+      "population": "Mature November prospecting cohort",
+      "period": "November mature cohorts",
+      "unit": "x",
+      "missingness": "Servicing costs and counterfactual orders without advertising are unavailable.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "1.05",
+      "precision": 2,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "42000"
+        ],
+        "denominators": [
+          "40000"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "recommend",
+      "statement": "Hold the budget split until incremental returns can be measured",
+      "evidence_ids": [
+        "e-one",
+        "e-two",
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "ask",
+      "statement": "Keep current allocations for one billing cycle.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate",
+      "statement": "Review fully loaded costs and a holdout design before shifting spend.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "finding",
+      "statement": "Retention leads on mature payout per dollar of media spend",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "primary-metric",
+        "prospecting-return"
+      ],
+      "epistemic_status": "finding",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "left",
+      "statement": "USD 42,000 in mature payout on USD 40,000 in spend returned 1.05× media cost.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "metric_ids": [
+        "prospecting-return"
+      ],
+      "epistemic_status": "observation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "right",
+      "statement": "USD 23,000 on USD 20,000 returned 1.15× media cost. Retention targeted existing customers.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "primary-metric"
+      ],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    }
+  ],
+  "exhibits": [],
+  "storyline": [
+    "decision",
+    "proof"
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "title": "Hold the budget split until incremental returns can be measured",
+      "layout": "L01",
+      "claim_ids": [
+        "recommend",
+        "ask",
+        "gate"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "recommend",
+        "sections": [
+          {
+            "heading": "Proposed action",
+            "claim_id": "ask"
+          },
+          {
+            "heading": "Decision gate",
+            "claim_id": "gate"
+          }
+        ]
+      },
+      "speaker_notes": "Alternative: Move budget to the click leader. Holding spend preserves a comparison window but delays reallocation.",
+      "material_caveats": [
+        "Attributed payout includes demand that may have arrived without advertising."
+      ],
+      "disclosure": "synthetic"
+    },
+    {
+      "id": "proof",
+      "title": "Retention leads on mature payout per dollar of media spend",
+      "layout": "L03",
+      "claim_ids": [
+        "finding",
+        "left",
+        "right"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "finding",
+        "sections": [
+          {
+            "heading": "Prospecting",
+            "claim_id": "left"
+          },
+          {
+            "heading": "Retention",
+            "claim_id": "right"
+          }
+        ]
+      },
+      "speaker_notes": "The click dashboard favors prospecting. The mature gross payout ratios are 42,000 / 40,000 and 23,000 / 20,000. Channel selection and servicing costs can change the commercial ranking.",
+      "material_caveats": [
+        "Servicing costs and incremental effects are unknown. December payouts are immature."
+      ],
+      "disclosure": "synthetic"
+    }
+  ]
+}

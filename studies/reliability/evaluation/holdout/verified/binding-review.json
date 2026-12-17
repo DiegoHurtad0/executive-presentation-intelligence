@@ -1,0 +1,280 @@
+{
+  "status": "draft for editorial review",
+  "bindings": [
+    {
+      "path": "/1/rows/2/1",
+      "original": "{{analysis.trial.effect}}",
+      "canonical": "{{trial.effect}}",
+      "display": "+3.00 pp"
+    },
+    {
+      "path": "/1/rows/2/1",
+      "original": "{{analysis.trial.lower}}",
+      "canonical": "{{trial.lower}}",
+      "display": "+0.76 pp"
+    },
+    {
+      "path": "/1/rows/2/1",
+      "original": "{{analysis.trial.upper}}",
+      "canonical": "{{trial.upper}}",
+      "display": "+5.24 pp"
+    },
+    {
+      "path": "/1/rows/3/1",
+      "original": "{{analysis.trial.threshold}}",
+      "canonical": "{{trial.threshold}}",
+      "display": "+4.00 pp"
+    },
+    {
+      "path": "/1/notes",
+      "original": "{{analysis.trial.se}}",
+      "canonical": "{{trial.se}}",
+      "display": "1.1432 pp"
+    },
+    {
+      "path": "/2/rows/2/1",
+      "original": "{{analysis.routing.effect}}",
+      "canonical": "{{routing.effect}}",
+      "display": "+2.31 pp"
+    },
+    {
+      "path": "/2/rows/2/1",
+      "original": "{{analysis.routing.lower}}",
+      "canonical": "{{routing.lower}}",
+      "display": "+0.91 pp"
+    },
+    {
+      "path": "/2/rows/2/1",
+      "original": "{{analysis.routing.upper}}",
+      "canonical": "{{routing.upper}}",
+      "display": "+3.71 pp"
+    },
+    {
+      "path": "/2/rows/3/1",
+      "original": "{{analysis.routing.threshold}}",
+      "canonical": "{{routing.threshold}}",
+      "display": "+1.00 pp"
+    },
+    {
+      "path": "/2/notes",
+      "original": "{{analysis.routing.se}}",
+      "canonical": "{{routing.se}}",
+      "display": "0.7130 pp"
+    }
+  ],
+  "slides": [
+    {
+      "title": "Hold the current screen; resolve routing and cost risk before more exposure",
+      "context": "The committee can fund investigation or another test, but has not approved broad rollout.",
+      "rows": [
+        [
+          "Decision now",
+          "Retain current scheduling while resolving the misrouting signal and mature rework costs."
+        ],
+        [
+          "What is open",
+          "A limited live test may be reconsidered after engineering, recovery, and capacity checks."
+        ],
+        [
+          "Approval boundary",
+          "No nationwide deployment, overtime, or incremental headcount is approved."
+        ]
+      ],
+      "source": [
+        "R1",
+        "R10"
+      ],
+      "notes": "Decision question: should additional districts receive the new screen now? Recommend no. Waiting may leave some completed repairs unrealized; expanding commits customers to bookings that may enter the wrong queue. The committee can authorize another test subject to operating sign-off, but no date, sample size, or return target is approved.",
+      "exhibit": "Decision gate"
+    },
+    {
+      "title": "The fixed trial found more completed repairs, but missed the planning threshold",
+      "context": "All assigned-request outcomes matured in a fixed four-week recruitment trial.",
+      "rows": [
+        [
+          "Current screen",
+          "150 of 1,500 assigned requests completed repairs (10.00%)."
+        ],
+        [
+          "New screen",
+          "208 of 1,600 assigned requests completed repairs (13.00%)."
+        ],
+        [
+          "Estimated difference",
+          "+3.00 pp; 95% interval +0.76 pp to +5.24 pp."
+        ],
+        [
+          "Planning threshold",
+          "+4.00 pp for investigation; it is not a release rule."
+        ]
+      ],
+      "source": [
+        "R2",
+        "R3"
+      ],
+      "notes": "Primary estimand is the new-screen minus current-screen difference in completed-repair proportions among all assigned eligible requests. Assignment was distinct by account; every primary outcome matured. The prespecified two-sided unpooled normal interval uses separate arm variances and z = 1.96; SE 1.1432 pp. The interval is above zero but below the four-point investigation threshold. That threshold does not determine release. Trial eligibility excluded emergency repairs, fleet customers, and jobs without service-area consent.",
+      "exhibit": "Two-arm rates with 95% interval"
+    },
+    {
+      "title": "Adjudicated misrouting increased and crosses the operating investigation trigger",
+      "context": "The independent guardrail counts assigned requests sent to a wrong queue at least once.",
+      "rows": [
+        [
+          "Current screen",
+          "45 of 1,500 assigned requests affected (3.00%)."
+        ],
+        [
+          "New screen",
+          "85 of 1,600 assigned requests affected (5.31%)."
+        ],
+        [
+          "Estimated increase",
+          "+2.31 pp; 95% interval +0.91 pp to +3.71 pp."
+        ],
+        [
+          "Investigation trigger",
+          "+1.00 pp increase; more misrouting is worse."
+        ]
+      ],
+      "source": [
+        "R4"
+      ],
+      "notes": "The increase is statistically above zero under the prespecified unpooled two-sided method; SE 0.7130 pp. The interval includes values below and above the one-point operating trigger, so the trigger is crossed by the point estimate and requires investigation. This endpoint is not restricted to completed repairs because conditioning on completion would select on an outcome affected by treatment. Affected requests can still complete; do not add outcome rates or infer distinct customers helped.",
+      "exhibit": "Guardrail rates with 95% interval"
+    },
+    {
+      "title": "Visit-level dashboard rates cannot replace the assigned-request guardrail",
+      "context": "The dashboard uses a changing visit denominator and may count duplicate alerts.",
+      "rows": [
+        [
+          "Dashboard extract",
+          "92 alerts / 2,040 new-screen visits; 78 / 1,580 current-screen visits."
+        ],
+        [
+          "Why it differs",
+          "Alerts may duplicate incidents; visits can repeat per assigned request."
+        ],
+        [
+          "Measurement changes",
+          "Cancelled-job records expire; logging cadence changed mid-trial."
+        ],
+        [
+          "Valuation caution",
+          "Accepted offers can lapse and were not counted as completed repairs."
+        ]
+      ],
+      "source": [
+        "R5"
+      ],
+      "notes": "The supervisor's report is useful for locating districts and times with duplicate alerts, but it is retrospective and not the adjudicated request-level endpoint. Visit counts and request assignments are different units, and logging changed during recruitment. Accepted offers are also an unsuitable proxy for incremental completed work because offers can lapse. Retain the fixed assigned-request measures for the decision.",
+      "exhibit": "Metric definition comparison"
+    },
+    {
+      "title": "Monthly net contribution is positive only under stronger lift and contained rework",
+      "context": "Scenarios use 40,000 eligible requests, USD 25 per added completion, and USD 12,000 fixed cost.",
+      "rows": [
+        [
+          "0 pp lift",
+          "USD −12,000 / −20,000 / −28,000 net at USD 0 / 8,000 / 16,000 rework loss."
+        ],
+        [
+          "+1.5 pp lift",
+          "USD +3,000 / −5,000 / −13,000 net at USD 0 / 8,000 / 16,000 loss."
+        ],
+        [
+          "+3 pp lift",
+          "USD +18,000 / +10,000 / +2,000 net at USD 0 / 8,000 / 16,000 loss."
+        ],
+        [
+          "Scenario scope",
+          "One month only; worksheet excludes training and new lease costs."
+        ]
+      ],
+      "source": [
+        "R6"
+      ],
+      "notes": "Show the three requested rework-loss columns in the order USD 0, USD 8,000, and USD 16,000. These are sensitivities, not measured treatment losses or forecasts. The +5 pp row is in the technical appendix per Finance's instruction: net contribution is USD +38,000 / +30,000 / +22,000 across the same loss values. See the committee's full scenario matrix for that row. Do not annualize. The worksheet excludes training and any new lease.",
+      "exhibit": "Monthly net contribution scenario matrix"
+    },
+    {
+      "title": "Unallocated supplier invoices leave realized rework cost unknown",
+      "context": "Invoices arrive late and batch totals do not identify trial arm or individual transfer.",
+      "rows": [
+        [
+          "Invoice timing",
+          "Supplier invoices may arrive up to six weeks after a transfer."
+        ],
+        [
+          "Trial maturity",
+          "Trial closed two weeks after the last job outcome matured."
+        ],
+        [
+          "Allocation gap",
+          "Finance has not allocated mature incremental rework cost by arm."
+        ],
+        [
+          "Evidence boundary",
+          "A sensitivity matrix cannot turn an unallocated invoice into observed loss."
+        ]
+      ],
+      "source": [
+        "R7"
+      ],
+      "notes": "Some early invoices are available, but several cover multiple transfers and are recorded only by supplier batch and district. Applying a full batch total to every flag would double count costs. Keep unallocated invoices visible as exceptions in reconciliation. The operational misrouting increase is separate evidence from the financial loss scenarios.",
+      "exhibit": "Cost maturity and allocation timeline"
+    },
+    {
+      "title": "Local trial gains do not establish capacity or safe rollout across districts",
+      "context": "Test districts had trained dispatchers and spare technicians unlike planned winter districts.",
+      "rows": [
+        [
+          "External validity",
+          "Shared specialist queues and longer travel distances were not tested."
+        ],
+        [
+          "Capacity evidence",
+          "No cluster-randomized spillover estimate or national rollback time exists."
+        ],
+        [
+          "Reconsideration gate",
+          "Reconcile costs, rehearse queue recovery, and assess representative capacity."
+        ],
+        [
+          "Further exposure",
+          "Measure shared-queue spillovers before treating local gains as a national forecast."
+        ]
+      ],
+      "source": [
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "notes": "Replay against last year's routes can reproduce assignments but cannot measure how queues evolve at full saturation. Rollback must release reserved slots and notify dispatchers without silently cancelling existing customer appointments; this has only been tested in staging. Engineering should disclose duplicate and unmatched crosswalk totals by district and retain unallocated invoices as exceptions. No target date or new-test sample size is approved.",
+      "exhibit": "Reversible test gate"
+    },
+    {
+      "title": "Mantener la pantalla actual; resolver el riesgo antes de ampliar la exposición",
+      "context": "La pregunta es si nuevos distritos deben usarla ahora; la evidencia y el alcance son los mismos.",
+      "rows": [
+        [
+          "Decisión ahora",
+          "Mantener la programación actual mientras se aclaran el desvío y los costos maduros."
+        ],
+        [
+          "Qué falta",
+          "Reconsiderar una prueba limitada tras validar ingeniería, recuperación y capacidad."
+        ],
+        [
+          "Límite de aprobación",
+          "No se aprueban despliegue nacional, horas extra ni nuevas contrataciones."
+        ]
+      ],
+      "source": [
+        "R1",
+        "R10"
+      ],
+      "notes": "Pregunta de decisión: ¿deben recibir ahora más distritos la nueva pantalla? Se recomienda que no. Esperar puede dejar algunas reparaciones completadas sin realizar; ampliar compromete a clientes con citas que podrían entrar en la cola equivocada. El comité puede autorizar otra prueba sujeta a aprobación operativa, pero no hay fecha, tamaño de muestra ni meta de retorno aprobados.",
+      "exhibit": "Puerta de decisión"
+    }
+  ]
+}

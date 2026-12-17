@@ -1,0 +1,7 @@
+{
+  "case": "holdout",
+  "arm": "generic",
+  "model": "gpt-6-luna",
+  "reasoning": "medium",
+  "prompt_sha256": "f02818b4a0252edd584bb7b18ce9c3a9a3fced8f98f5548c6d845f36db7c43e4"
+}

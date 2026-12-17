@@ -1,5 +1,6 @@
 {
-  "status": "proposed; contrast only",
+  "version": "1.1.0",
+  "status": "Six palettes contrast-checked. See PROJECT_STATE.md for format-specific visual evidence.",
   "palettes": {
     "A": {
       "navy_900": "#0B2540",
@@ -80,5 +81,139 @@
       "text": "#64748B",
       "surface": "#F1F5F9"
     }
+  },
+  "palette_roles": {
+    "A": {
+      "title": "navy_900",
+      "body": "slate_700",
+      "focus": "blue_600",
+      "comparison": "slate_600",
+      "grid": "line",
+      "background": "background",
+      "surface": "surface"
+    },
+    "B": {
+      "title": "primary",
+      "body": "secondary_text",
+      "focus": "accent",
+      "comparison": "secondary_text",
+      "grid": "neutral",
+      "background": "background",
+      "surface": "surface"
+    },
+    "C": {
+      "title": "primary",
+      "body": "secondary_text",
+      "focus": "accent",
+      "comparison": "secondary_text",
+      "grid": "neutral",
+      "background": "background",
+      "surface": "surface"
+    },
+    "D": {
+      "title": "primary",
+      "body": "secondary_text",
+      "focus": "secondary",
+      "comparison": "secondary_text",
+      "grid": "neutral",
+      "background": "background",
+      "surface": "surface"
+    },
+    "E": {
+      "title": "primary",
+      "body": "secondary_text",
+      "focus": "accent",
+      "comparison": "secondary_text",
+      "grid": "neutral",
+      "background": "background",
+      "surface": "surface"
+    },
+    "F": {
+      "title": "primary",
+      "body": "secondary_text",
+      "focus": "accent",
+      "comparison": "secondary_text",
+      "grid": "neutral",
+      "background": "background",
+      "surface": "surface"
+    }
+  },
+  "geometry": {
+    "width_in": 13.333,
+    "height_in": 7.5,
+    "outer_margin_x_in": 0.6,
+    "title_y_in": 0.34,
+    "body_y_in": 1.6,
+    "body_bottom_in": 6.77,
+    "footer_y_in": 7.03,
+    "grid_columns": 12,
+    "column_gutter_in": 0.26
+  },
+  "typography": {
+    "primary_font": "Arial",
+    "alternative_font": "Aptos",
+    "optional_display_font": "Georgia",
+    "projected": {
+      "title_pt": 30,
+      "subtitle_pt": 17,
+      "body_pt": 16,
+      "chart_label_pt": 13,
+      "source_pt": 10.5
+    },
+    "self-reading": {
+      "title_pt": 28,
+      "subtitle_pt": 16,
+      "body_pt": 15,
+      "chart_label_pt": 12,
+      "source_pt": 10
+    }
+  },
+  "cross_format": {
+    "palette_names": {
+      "A": "Executive Blue",
+      "B": "Executive Crimson",
+      "C": "Strategic Green",
+      "D": "Premium Editorial",
+      "E": "Scientific Intelligence",
+      "F": "Modern Technology"
+    },
+    "interval_colors": {
+      "zero": "#718393",
+      "threshold": "#A75A20",
+      "zero_label": "#465E71",
+      "threshold_label": "#8E4816",
+      "interval": "@focus",
+      "estimate": "@title"
+    },
+    "spacing": {
+      "unit_px": 4,
+      "report_margin_pt": 48,
+      "web_measure_rem": 72
+    },
+    "type_roles": {
+      "narrative": "optional_display_font",
+      "labels": "primary_font"
+    },
+    "alignment": {
+      "prose": "start",
+      "numbers": "end"
+    },
+    "hierarchy": [
+      "decision",
+      "observed evidence",
+      "scenario",
+      "method and source"
+    ],
+    "number_format": {
+      "source": "calculation ledger display",
+      "interval": "pp",
+      "loss": "signed USD",
+      "zero": "unsigned after rounding unless sign is required by metric"
+    },
+    "accessibility": [
+      "Label chart marks and state the sign in text.",
+      "Provide a table for exact values.",
+      "Keep decision-changing risks visible when a filter changes."
+    ]
   }
 }

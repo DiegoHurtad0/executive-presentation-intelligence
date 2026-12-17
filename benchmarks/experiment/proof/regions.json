@@ -1,0 +1,206 @@
+[
+  [
+    {
+      "name": "Action title",
+      "text": "Keep the current checkout while refund outcomes mature",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "ask heading",
+      "text": "Proposed action",
+      "box": [
+        0.6,
+        1.76,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "ask",
+      "text": "Retain the current experience through the refund review.",
+      "box": [
+        0.6,
+        2.26,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "gate heading",
+      "text": "Decision gate",
+      "box": [
+        0.6,
+        3.52,
+        8.002,
+        0.44
+      ]
+    },
+    {
+      "name": "gate",
+      "text": "Review 30-day refunds, then decide whether to fund a separately powered trial.",
+      "box": [
+        0.6,
+        4.02,
+        8.002,
+        1.16
+      ]
+    },
+    {
+      "name": "Alternative heading",
+      "text": "Alternative",
+      "box": [
+        8.862,
+        1.88,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Alternatives",
+      "text": "Roll out the revised checkout",
+      "box": [
+        8.862,
+        2.4,
+        3.8710000000000004,
+        1.1
+      ]
+    },
+    {
+      "name": "Trade-off heading",
+      "text": "Trade-off",
+      "box": [
+        8.862,
+        3.65,
+        3.8710000000000004,
+        0.4
+      ]
+    },
+    {
+      "name": "Trade-offs",
+      "text": "Waiting delays a possible gain and limits exposure to unresolved downside.",
+      "box": [
+        8.862,
+        4.16,
+        3.8710000000000004,
+        1.55
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "A positive point estimate alone cannot settle the rollout decision.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Checkout experiment research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Action title",
+      "text": "The observed two-point gain is compatible with a small decline",
+      "box": [
+        0.6,
+        0.34,
+        12.133000000000001,
+        1.08
+      ]
+    },
+    {
+      "name": "left heading",
+      "text": "Observed difference",
+      "box": [
+        0.6,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "left",
+      "text": "Treatment converted 120 of 1,000 users versus 100 of 1,000 in control.",
+      "box": [
+        0.6,
+        2.72,
+        5.9365000000000006,
+        0.7333333333333333
+      ]
+    },
+    {
+      "name": "left locators",
+      "text": "Record 1",
+      "box": [
+        0.6,
+        3.7333333333333334,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "right heading",
+      "text": "Uncertainty",
+      "box": [
+        6.7965,
+        2.02,
+        5.9365000000000006,
+        0.6
+      ]
+    },
+    {
+      "name": "right",
+      "text": "The approximate 95% interval spans −0.74 to +4.74 percentage points.",
+      "box": [
+        6.7965,
+        2.72,
+        5.9365000000000006,
+        0.7333333333333333
+      ]
+    },
+    {
+      "name": "right locators",
+      "text": "Record 1, Record 2",
+      "box": [
+        6.7965,
+        3.7333333333333334,
+        5.9365000000000006,
+        0.42
+      ]
+    },
+    {
+      "name": "Material limitation",
+      "text": "The interval crosses zero. The trial did not test equivalence.",
+      "box": [
+        0.6,
+        6.06,
+        12.133000000000001,
+        0.82
+      ]
+    },
+    {
+      "name": "Source",
+      "text": "Synthetic research  |  Checkout experiment research packet",
+      "box": [
+        0.6,
+        7.03,
+        12.133000000000001,
+        0.3
+      ]
+    }
+  ]
+]

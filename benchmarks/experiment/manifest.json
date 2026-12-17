@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Checkout experiment",
+    "audience": "Product investment committee",
+    "mode": "projected",
+    "language": "en",
+    "palette": "E"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should the revised checkout roll out?",
+    "ask": "Retain the current experience through the refund review.",
+    "recommendation": "Keep the current checkout while refund outcomes mature",
+    "alternatives": [
+      "Roll out the revised checkout"
+    ],
+    "tradeoffs": [
+      "Waiting delays a possible gain and limits exposure to unresolved downside."
+    ],
+    "risks": [
+      "A positive point estimate alone cannot settle the rollout decision."
+    ],
+    "next_gate": "Review 30-day refunds, then decide whether to fund a separately powered trial."
+  },
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "Checkout experiment research packet",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-one",
+      "source_id": "packet",
+      "locator": "Record 1",
+      "kind": "document",
+      "summary": "In a fixed 14-day trial, 2,000 unique users were randomized equally between the current and revised checkout. Control converted 100 of 1,000 assigned users and treatment converted 120 of 1,000. Assignment and outcome counts reconcile. There were no interim looks.",
+      "limitations": [
+        "A positive point estimate alone cannot settle the rollout decision."
+      ]
+    },
+    {
+      "id": "e-two",
+      "source_id": "packet",
+      "locator": "Record 2",
+      "kind": "document",
+      "summary": "The predeclared analysis used an unpooled normal approximation for the difference in independent proportions. Its approximate 95% interval runs from -0.74 to +4.74 percentage points. A two-point gain would matter commercially. Equivalence margins were never specified.",
+      "limitations": []
+    },
+    {
+      "id": "e-three",
+      "source_id": "packet",
+      "locator": "Record 3",
+      "kind": "document",
+      "summary": "Refunds mature after 30 days. Product can retain the current experience and review refund data before choosing whether to fund a new, separately powered trial. The analyst proposes no interim extension of this completed trial.",
+      "limitations": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": "primary-metric",
+      "definition": "Treatment conversion rate minus control conversion rate, in percentage points",
+      "population": "All 2,000 assigned users",
+      "period": "Fixed 14-day trial",
+      "unit": "pp",
+      "missingness": "Conversion counts reconcile. Refund outcomes have yet to mature.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "2",
+      "precision": 0,
+      "calculation": {
+        "operation": "percentage-point-change",
+        "operands": [
+          "0.12",
+          "0.10"
+        ]
+      }
+    },
+    {
+      "id": "control-rate",
+      "definition": "Control conversions per 100 assigned users",
+      "population": "Control randomized arm",
+      "period": "Fixed 14-day trial",
+      "unit": "%",
+      "missingness": "Assignment and outcome counts reconcile",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "10",
+      "precision": 0,
+      "calculation": {
+        "operation": "percentage-of-total",
+        "numerators": [
+          "100"
+        ],
+        "denominators": [
+          "1000"
+        ]
+      }
+    },
+    {
+      "id": "treatment-rate",
+      "definition": "Treatment conversions per 100 assigned users",
+      "population": "Treatment randomized arm",
+      "period": "Fixed 14-day trial",
+      "unit": "%",
+      "missingness": "Assignment and outcome counts reconcile",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "12",
+      "precision": 0,
+      "calculation": {
+        "operation": "percentage-of-total",
+        "numerators": [
+          "120"
+        ],
+        "denominators": [
+          "1000"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "recommend",
+      "statement": "Keep the current checkout while refund outcomes mature",
+      "evidence_ids": [
+        "e-one",
+        "e-two",
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "ask",
+      "statement": "Retain the current experience through the refund review.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate",
+      "statement": "Review 30-day refunds, then decide whether to fund a separately powered trial.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "finding",
+      "statement": "The observed two-point gain is compatible with a small decline",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "primary-metric"
+      ],
+      "epistemic_status": "finding",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "left",
+      "statement": "Treatment converted 120 of 1,000 users versus 100 of 1,000 in control.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "metric_ids": [
+        "control-rate",
+        "treatment-rate"
+      ],
+      "epistemic_status": "observation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "right",
+      "statement": "The approximate 95% interval spans −0.74 to +4.74 percentage points.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    }
+  ],
+  "exhibits": [],
+  "storyline": [
+    "decision",
+    "proof"
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "title": "Keep the current checkout while refund outcomes mature",
+      "layout": "L01",
+      "claim_ids": [
+        "recommend",
+        "ask",
+        "gate"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "recommend",
+        "sections": [
+          {
+            "heading": "Proposed action",
+            "claim_id": "ask"
+          },
+          {
+            "heading": "Decision gate",
+            "claim_id": "gate"
+          }
+        ]
+      },
+      "speaker_notes": "Alternative: Roll out the revised checkout. Waiting delays a possible gain and limits exposure to unresolved downside.",
+      "material_caveats": [
+        "A positive point estimate alone cannot settle the rollout decision."
+      ],
+      "disclosure": "synthetic"
+    },
+    {
+      "id": "proof",
+      "title": "The observed two-point gain is compatible with a small decline",
+      "layout": "L03",
+      "claim_ids": [
+        "finding",
+        "left",
+        "right"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "finding",
+        "sections": [
+          {
+            "heading": "Observed difference",
+            "claim_id": "left"
+          },
+          {
+            "heading": "Uncertainty",
+            "claim_id": "right"
+          }
+        ]
+      },
+      "speaker_notes": "The trial ended at its planned 14-day stop, with no interim looks. The interval uses an unpooled normal approximation under independent user assignment. A two-point gain matters, and both a small decline and that gain remain compatible with these data.",
+      "material_caveats": [
+        "The interval crosses zero. The trial did not test equivalence."
+      ],
+      "disclosure": "synthetic"
+    }
+  ]
+}

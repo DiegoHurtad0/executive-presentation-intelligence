@@ -1,0 +1,289 @@
+{
+  "status": "draft for editorial review",
+  "bindings": [
+    {
+      "path": "/1/rows/2/1",
+      "original": "{{analysis.trial.effect}}",
+      "canonical": "{{trial.effect}}",
+      "display": "+2.00 pp"
+    },
+    {
+      "path": "/1/rows/2/1",
+      "original": "{{analysis.trial.lower}}",
+      "canonical": "{{trial.lower}}",
+      "display": "−0.74 pp"
+    },
+    {
+      "path": "/1/rows/2/1",
+      "original": "{{analysis.trial.upper}}",
+      "canonical": "{{trial.upper}}",
+      "display": "+4.74 pp"
+    },
+    {
+      "path": "/1/notes",
+      "original": "{{analysis.trial.se}}",
+      "canonical": "{{trial.se}}",
+      "display": "1.3986 pp"
+    },
+    {
+      "path": "/4/rows/1/1",
+      "original": "{{analysis.net.lift_0_loss_0}}",
+      "canonical": "{{net.lift_0_loss_0}}",
+      "display": "USD −6,000"
+    },
+    {
+      "path": "/4/rows/1/1",
+      "original": "{{analysis.net.lift_0_loss_9000}}",
+      "canonical": "{{net.lift_0_loss_9000}}",
+      "display": "USD −15,000"
+    },
+    {
+      "path": "/4/rows/2/1",
+      "original": "{{analysis.net.lift_1_loss_0}}",
+      "canonical": "{{net.lift_1_loss_0}}",
+      "display": "USD +3,000"
+    },
+    {
+      "path": "/4/rows/2/1",
+      "original": "{{analysis.net.lift_1_loss_9000}}",
+      "canonical": "{{net.lift_1_loss_9000}}",
+      "display": "USD −6,000"
+    },
+    {
+      "path": "/4/rows/3/1",
+      "original": "{{analysis.net.lift_2_loss_0}}",
+      "canonical": "{{net.lift_2_loss_0}}",
+      "display": "USD +12,000"
+    },
+    {
+      "path": "/4/rows/3/1",
+      "original": "{{analysis.net.lift_2_loss_9000}}",
+      "canonical": "{{net.lift_2_loss_9000}}",
+      "display": "USD +3,000"
+    }
+  ],
+  "slides": [
+    {
+      "title": "Keep the current checkout while refund outcomes mature",
+      "context": "Authorize a 30-day refund readout now; defer release and any new trial.",
+      "rows": [
+        [
+          "Decision today",
+          "Fund the readout with existing staff time; no release or trial is authorized."
+        ],
+        [
+          "Why wait",
+          "Bad delivery promises persist after rollback, and refund outcomes are immature."
+        ],
+        [
+          "Next gate",
+          "Review mature refunds, net contribution, customer contacts, and rollback readiness."
+        ]
+      ],
+      "source": [
+        "R1",
+        "R5",
+        "R8",
+        "R9"
+      ],
+      "notes": "The committee can authorize the proposed readout today. This is a reversible learning step, not approval to expose more users or to extend the completed trial. The readout should inform a separate committee decision.",
+      "exhibit": "Decision gate"
+    },
+    {
+      "title": "The randomized trial estimates a modest lift with meaningful uncertainty",
+      "context": "The fixed-horizon test found +2.00 pp, but its 95% interval includes zero.",
+      "rows": [
+        [
+          "Assigned users",
+          "1,000 current flow; 1,000 revision, assigned 1:1 over 14 days."
+        ],
+        [
+          "Paid converters",
+          "100 current (10.00%); 120 revision (12.00%)."
+        ],
+        [
+          "Estimated lift",
+          "+2.00 pp; 95% interval −0.74 pp to +4.74 pp."
+        ],
+        [
+          "Interpretation",
+          "The interval spans no lift and material positive lift; the +2.00 pp threshold is not a release rule."
+        ]
+      ],
+      "source": [
+        "R2",
+        "R3"
+      ],
+      "notes": "The estimand is the difference in the share of assigned signed-in eligible users with at least one paid order during the fixed 14-day observation window, revision minus current. Assignment was at first checkout start; return visits stayed in the same arm. Standard error is 1.3986 pp using the planned unpooled independent-proportions normal approximation and 1.96 multiplier. No interim looks or equivalence margin were registered. The interval is compatible with harm as well as benefit; crossing the investigation threshold and crossing zero answer different questions.",
+      "exhibit": "Two-proportion interval"
+    },
+    {
+      "title": "Keep the user-level ledger as the primary evidence",
+      "context": "The marketing dashboard counts sessions and events, not randomized users.",
+      "rows": [
+        [
+          "Planned comparison",
+          "Assigned-user converters / assigned users: 100 / 1,000 vs 120 / 1,000."
+        ],
+        [
+          "Dashboard view",
+          "115 events / 1,250 control sessions; 145 / 1,300 treatment sessions."
+        ],
+        [
+          "Why it differs",
+          "Repeat sessions, payment retries, and changing sign-in tags break the assigned-user denominator."
+        ],
+        [
+          "Evidence choice",
+          "The reconciled ledger supports the planned comparison; the green arrow has no uncertainty or source date."
+        ]
+      ],
+      "source": [
+        "R2",
+        "R4"
+      ],
+      "notes": "Do not substitute dashboard counts to improve apparent precision. Its event data can help identify duplicate events, but it cannot replace either numerator or denominator in the planned randomized comparison. Preserve the discrepancy in the review record and show the assigned-user result.",
+      "exhibit": "Evidence reconciliation"
+    },
+    {
+      "title": "Refund maturity is the key unresolved downside",
+      "context": "No purchase has complete 30-day return follow-up at this data cut.",
+      "rows": [
+        [
+          "Follow-up",
+          "Oldest purchase is 14 days old; returns can start within 30 days."
+        ],
+        [
+          "Customer contacts",
+          "Four early promise-related contacts lack assignment IDs; no arm rate can be inferred."
+        ],
+        [
+          "Readout",
+          "Join returns through order IDs to the immutable exposure ledger after day 30."
+        ],
+        [
+          "Report",
+          "Show conversion and net contribution per assigned user by arm, with exclusions and uncertainty."
+        ]
+      ],
+      "source": [
+        "R5",
+        "R8",
+        "R9"
+      ],
+      "notes": "There is no mature arm-level refund rate, and filling missing outcomes with zero would be unjustified. One order can generate multiple service contacts, and tickets cannot be assigned to trial arms. The returns service lacks treatment labels, but its order IDs can be joined through the order ledger to the immutable exposure key. State complete follow-up and exclusions in the readout.",
+      "exhibit": "Maturity timeline"
+    },
+    {
+      "title": "Eligible monthly economics range from loss to contribution",
+      "context": "Scenario economics cover 50,000 signed-in eligible users, not total site traffic.",
+      "rows": [
+        [
+          "Inputs",
+          "USD 18 contribution per incremental order; USD 6,000 monthly infrastructure cost."
+        ],
+        [
+          "0 pp lift",
+          "USD −6,000 at USD 0 refund loss; USD −15,000 at USD 9,000."
+        ],
+        [
+          "+1 pp lift",
+          "USD +3,000 at USD 0 refund loss; USD −6,000 at USD 9,000."
+        ],
+        [
+          "+2 pp lift",
+          "USD +12,000 at USD 0 refund loss; USD +3,000 at USD 9,000."
+        ]
+      ],
+      "source": [
+        "R6",
+        "R7"
+      ],
+      "notes": "These are planning sensitivities, not forecasts or observed rollout economics. Scenarios apply the assumed lift to 50,000 eligible users, multiply incremental converted users by USD 18 contribution before refund losses, then subtract USD 6,000 recurring monthly infrastructure cost and the stated refund-loss scenario. Launch costs and acquisition mix changes are excluded. Refund losses of USD 0 and USD 9,000 are assumptions, not estimates. No monthly contribution is guaranteed.",
+      "exhibit": "Monthly net contribution sensitivity"
+    },
+    {
+      "title": "Do not extrapolate the trial to guests or a twelve-month forecast",
+      "context": "The trial covers signed-in eligible users; guest mapping and repeat behavior are unknown.",
+      "rows": [
+        [
+          "Trial scope",
+          "2,000 distinct signed-in eligible users; guests and express reorders were excluded."
+        ],
+        [
+          "Traffic mix",
+          "Mobile users were 61% of assigned users; subgroup inference is unsupported."
+        ],
+        [
+          "Commercial boundary",
+          "50,000 monthly users is a planning scenario for the same eligible type, not gross traffic."
+        ],
+        [
+          "Open questions",
+          "No validated guest mapping, guest conversion counts, or reliable repeat-purchase model."
+        ]
+      ],
+      "source": [
+        "R2",
+        "R6",
+        "R7"
+      ],
+      "notes": "The channel split is descriptive only; arm-specific subgroup counts are not provided, and the study was not designed for channel or age-group effects. The two-week signed-in experiment cannot support a guest extrapolation or twelve-month forecast. Keep the scenario population visible anywhere the monthly sensitivity is discussed.",
+      "exhibit": "Population boundary"
+    },
+    {
+      "title": "Require mature economics and a production rollback rehearsal before exposure",
+      "context": "Staging confirmed the toggle; production rollback timing and cached-promise behavior remain untested.",
+      "rows": [
+        [
+          "Current controls",
+          "Immutable exposure key is written before either flow renders; returns join through order IDs."
+        ],
+        [
+          "Operating gap",
+          "Production rollback drill is pending; cached confirmations persist after toggling off."
+        ],
+        [
+          "Next action",
+          "Keep current flow, complete the refund readout, review contacts, and rehearse rollback."
+        ],
+        [
+          "Approval boundary",
+          "If economics warrant further investment, submit a separately powered fixed-horizon proposal."
+        ]
+      ],
+      "source": [
+        "R8",
+        "R9"
+      ],
+      "notes": "The current trial is complete and should not be extended. Before any new live exposure, Operations should review delivery-promise contacts and rehearse production rollback, including cached confirmations. No rollback time or service-level result has been measured. A new study needs a separate sample-size justification and committee review.",
+      "exhibit": "Readout-to-approval gate"
+    },
+    {
+      "title": "Mantener el flujo actual hasta madurar los reembolsos",
+      "context": "Autorizar ahora la lectura a 30 días; aplazar el lanzamiento y cualquier nuevo ensayo.",
+      "rows": [
+        [
+          "Decisión de hoy",
+          "Financiar la lectura con el personal actual; no se autoriza el lanzamiento ni otro ensayo."
+        ],
+        [
+          "Motivo para esperar",
+          "Las promesas de entrega incorrectas persisten tras la reversión y los reembolsos no han madurado."
+        ],
+        [
+          "Siguiente decisión",
+          "Revisar reembolsos maduros, contribución neta, contactos de clientes y preparación para revertir."
+        ]
+      ],
+      "source": [
+        "R1",
+        "R5",
+        "R8",
+        "R9"
+      ],
+      "notes": "La pregunta de decisión es la misma que en inglés: ¿autorizar la lectura de reembolsos con el personal actual y aplazar el lanzamiento y cualquier nuevo ensayo? La evidencia y el alcance son iguales: usuarios elegibles con sesión iniciada, comparación aleatorizada ya completada, resultados de reembolso con seguimiento de 30 días aún incompleto y escenarios mensuales para 50,000 usuarios elegibles. La autorización de la lectura no aprueba una nueva exposición ni extiende el ensayo concluido.",
+      "exhibit": "Decisión y siguiente etapa"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "epi-native-render-study",
+  "private": true,
+  "dependencies": { "pptxgenjs": "4.0.1" }
+}

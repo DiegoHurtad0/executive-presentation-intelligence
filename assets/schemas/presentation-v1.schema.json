@@ -1,0 +1,1100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Executive Presentation Intelligence manifest v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "metadata",
+    "decision",
+    "storyline",
+    "sources",
+    "evidence",
+    "metrics",
+    "claims",
+    "exhibits",
+    "slides"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "type": "integer"
+    },
+    "metadata": {
+      "$ref": "#/$defs/metadata"
+    },
+    "decision": {
+      "$ref": "#/$defs/decision"
+    },
+    "storyline": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 1
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric"
+      },
+      "minItems": 0
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      },
+      "minItems": 1
+    },
+    "exhibits": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/exhibit"
+      },
+      "minItems": 0
+    },
+    "slides": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/slide"
+      },
+      "minItems": 1
+    },
+    "analyses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/quantitativeAnalysis"
+      },
+      "minItems": 1,
+      "maxItems": 128
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "\\S",
+      "not": {
+        "pattern": "[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f]"
+      }
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}(?![\\s\\S])"
+    },
+    "decimal": {
+      "type": "string",
+      "pattern": "^-?(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{1,12})?(?![\\s\\S])"
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "title",
+        "audience",
+        "mode",
+        "language",
+        "palette"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "audience": {
+          "$ref": "#/$defs/text"
+        },
+        "mode": {
+          "enum": [
+            "projected",
+            "self-reading"
+          ]
+        },
+        "language": {
+          "$ref": "#/$defs/text"
+        },
+        "palette": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "decision": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "purpose",
+            "question"
+          ],
+          "properties": {
+            "purpose": {
+              "const": "inform"
+            },
+            "question": {
+              "$ref": "#/$defs/text"
+            },
+            "next_gate": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "purpose",
+            "question",
+            "ask",
+            "recommendation",
+            "alternatives",
+            "tradeoffs",
+            "risks",
+            "next_gate"
+          ],
+          "properties": {
+            "purpose": {
+              "enum": [
+                "decide",
+                "approve"
+              ]
+            },
+            "question": {
+              "$ref": "#/$defs/text"
+            },
+            "ask": {
+              "$ref": "#/$defs/text"
+            },
+            "recommendation": {
+              "$ref": "#/$defs/text"
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1
+            },
+            "tradeoffs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1
+            },
+            "risks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1
+            },
+            "next_gate": {
+              "$ref": "#/$defs/text"
+            },
+            "owner": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "locator",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "locator": {
+          "$ref": "#/$defs/text"
+        },
+        "kind": {
+          "enum": [
+            "observed",
+            "synthetic"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "id",
+        "source_id",
+        "locator",
+        "kind",
+        "summary",
+        "limitations"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "source_id": {
+          "$ref": "#/$defs/id"
+        },
+        "locator": {
+          "$ref": "#/$defs/text"
+        },
+        "kind": {
+          "enum": [
+            "dataset",
+            "document",
+            "interview",
+            "randomized-experiment",
+            "quasi-experiment",
+            "simulation"
+          ]
+        },
+        "summary": {
+          "$ref": "#/$defs/text"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "identification_method": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "additionalProperties": false
+    },
+    "calculation": {
+      "type": "object",
+      "required": [
+        "operation"
+      ],
+      "properties": {
+        "operation": {
+          "enum": [
+            "sum",
+            "difference",
+            "percentage-point-change",
+            "basis-point-change",
+            "ratio-of-sums",
+            "percentage-of-total"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "sum"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "operands": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "minItems": 1,
+                "maxItems": 1000
+              }
+            },
+            "required": [
+              "operands"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "enum": [
+                  "difference",
+                  "percentage-point-change",
+                  "basis-point-change"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "operands": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            },
+            "required": [
+              "operands"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "enum": [
+                  "ratio-of-sums",
+                  "percentage-of-total"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "numerators": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "minItems": 1,
+                "maxItems": 1000
+              },
+              "denominators": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "minItems": 1,
+                "maxItems": 1000
+              }
+            },
+            "required": [
+              "numerators",
+              "denominators"
+            ]
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "metric": {
+      "type": "object",
+      "required": [
+        "id",
+        "definition",
+        "population",
+        "period",
+        "unit",
+        "missingness",
+        "evidence_ids",
+        "value",
+        "precision",
+        "calculation"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "definition": {
+          "$ref": "#/$defs/text"
+        },
+        "population": {
+          "$ref": "#/$defs/text"
+        },
+        "period": {
+          "$ref": "#/$defs/text"
+        },
+        "unit": {
+          "$ref": "#/$defs/text"
+        },
+        "missingness": {
+          "$ref": "#/$defs/text"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "value": {
+          "$ref": "#/$defs/decimal"
+        },
+        "precision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "calculation": {
+          "$ref": "#/$defs/calculation"
+        }
+      },
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "required": [
+        "id",
+        "statement",
+        "evidence_ids",
+        "metric_ids",
+        "epistemic_status",
+        "verification_scope",
+        "causal_status",
+        "implementation_status",
+        "approval_status",
+        "caveats"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "statement": {
+          "$ref": "#/$defs/text"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "metric_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "epistemic_status": {
+          "enum": [
+            "observation",
+            "finding",
+            "interpretation",
+            "hypothesis",
+            "assumption",
+            "recommendation",
+            "proposal",
+            "decision"
+          ]
+        },
+        "verification_scope": {
+          "enum": [
+            "unverified",
+            "source-reported",
+            "reproduced",
+            "independent-review"
+          ]
+        },
+        "causal_status": {
+          "enum": [
+            "not-asserted",
+            "association",
+            "identified-effect"
+          ]
+        },
+        "implementation_status": {
+          "enum": [
+            "not-applicable",
+            "proposed",
+            "implemented",
+            "tested",
+            "validated"
+          ]
+        },
+        "approval_status": {
+          "enum": [
+            "not-applicable",
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "caveats": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "analysis_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "maxItems": 128,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "exhibit": {
+      "type": "object",
+      "required": [
+        "id",
+        "claim_ids",
+        "chart"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "chart": {
+          "oneOf": [
+            {
+              "type": "object",
+              "required": [
+                "type",
+                "unit",
+                "points"
+              ],
+              "properties": {
+                "type": {
+                  "const": "horizontal-bar"
+                },
+                "unit": {
+                  "$ref": "#/$defs/text"
+                },
+                "points": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "label",
+                      "metric_id"
+                    ],
+                    "properties": {
+                      "label": {
+                        "$ref": "#/$defs/text"
+                      },
+                      "metric_id": {
+                        "$ref": "#/$defs/id"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "minItems": 1,
+                  "maxItems": 30
+                },
+                "reference_value": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "reference_label": {
+                  "$ref": "#/$defs/text"
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "const": "interval"
+                },
+                "analysis_id": {
+                  "$ref": "#/$defs/id"
+                },
+                "axis_pp": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/decimal"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              },
+              "required": [
+                "type",
+                "analysis_id",
+                "axis_pp"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "const": "sensitivity"
+                },
+                "analysis_id": {
+                  "$ref": "#/$defs/id"
+                },
+                "placement": {
+                  "enum": [
+                    "main",
+                    "appendix"
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "analysis_id",
+                "placement"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "slide": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "layout",
+        "claim_ids",
+        "exhibit_ids",
+        "speaker_notes",
+        "material_caveats"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "layout": {
+          "enum": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05",
+            "L06",
+            "L07",
+            "L08",
+            "L09",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14"
+          ]
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "exhibit_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "speaker_notes": {
+          "$ref": "#/$defs/text"
+        },
+        "material_caveats": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "context": {
+          "$ref": "#/$defs/text"
+        },
+        "disclosure": {
+          "$ref": "#/$defs/text"
+        },
+        "executive_questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1
+        },
+        "qa_status": {
+          "enum": [
+            "pending",
+            "reviewed",
+            "blocked"
+          ]
+        },
+        "composition": {
+          "type": "object",
+          "properties": {
+            "title_claim_id": {
+              "$ref": "#/$defs/id"
+            },
+            "sections": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "heading": {
+                    "$ref": "#/$defs/text"
+                  },
+                  "claim_id": {
+                    "$ref": "#/$defs/id"
+                  }
+                },
+                "required": [
+                  "heading",
+                  "claim_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "title_claim_id",
+            "sections"
+          ],
+          "additionalProperties": false
+        },
+        "section": {
+          "enum": [
+            "main",
+            "appendix"
+          ]
+        },
+        "claim_rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "heading": {
+                "$ref": "#/$defs/text"
+              },
+              "claim_id": {
+                "$ref": "#/$defs/id"
+              }
+            },
+            "required": [
+              "heading",
+              "claim_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2,
+          "maxItems": 4
+        }
+      },
+      "additionalProperties": false
+    },
+    "quantitativeAnalysis": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "maxItems": 128,
+              "uniqueItems": true
+            },
+            "definition": {
+              "$ref": "#/$defs/text"
+            },
+            "population": {
+              "$ref": "#/$defs/text"
+            },
+            "period": {
+              "$ref": "#/$defs/text"
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1,
+              "maxItems": 128
+            },
+            "limitation": {
+              "$ref": "#/$defs/text"
+            },
+            "method": {
+              "const": "independent-proportions-wald95"
+            },
+            "operands": {
+              "type": "object",
+              "properties": {
+                "control": {
+                  "type": "object",
+                  "properties": {
+                    "successes": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 1000000000000
+                    },
+                    "assigned": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 1000000000000
+                    }
+                  },
+                  "required": [
+                    "successes",
+                    "assigned"
+                  ],
+                  "additionalProperties": false
+                },
+                "treatment": {
+                  "type": "object",
+                  "properties": {
+                    "successes": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 1000000000000
+                    },
+                    "assigned": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 1000000000000
+                    }
+                  },
+                  "required": [
+                    "successes",
+                    "assigned"
+                  ],
+                  "additionalProperties": false
+                },
+                "total_assigned": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000000000
+                },
+                "threshold_pp": {
+                  "$ref": "#/$defs/decimal"
+                }
+              },
+              "required": [
+                "control",
+                "treatment",
+                "total_assigned",
+                "threshold_pp"
+              ],
+              "additionalProperties": false
+            },
+            "operand_evidence": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/id"
+              }
+            },
+            "threshold_role": {
+              "enum": [
+                "commercial",
+                "operating"
+              ]
+            },
+            "count_unit": {
+              "enum": [
+                "requests",
+                "users"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "evidence_ids",
+            "definition",
+            "population",
+            "period",
+            "assumptions",
+            "limitation",
+            "method",
+            "operands",
+            "operand_evidence",
+            "threshold_role",
+            "count_unit"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "maxItems": 128,
+              "uniqueItems": true
+            },
+            "definition": {
+              "$ref": "#/$defs/text"
+            },
+            "population": {
+              "$ref": "#/$defs/text"
+            },
+            "period": {
+              "$ref": "#/$defs/text"
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1,
+              "maxItems": 128
+            },
+            "limitation": {
+              "$ref": "#/$defs/text"
+            },
+            "method": {
+              "const": "contribution-sensitivity"
+            },
+            "operands": {
+              "type": "object",
+              "properties": {
+                "eligible": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000000000
+                },
+                "per_order_usd": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "fixed_usd": {
+                  "$ref": "#/$defs/decimal"
+                },
+                "lifts_pp": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/decimal"
+                  },
+                  "minItems": 2,
+                  "maxItems": 5
+                },
+                "losses_usd": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/decimal"
+                  },
+                  "minItems": 1,
+                  "maxItems": 3
+                }
+              },
+              "required": [
+                "eligible",
+                "per_order_usd",
+                "fixed_usd",
+                "lifts_pp",
+                "losses_usd"
+              ],
+              "additionalProperties": false
+            },
+            "coverage": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "lift_pp": {
+                    "$ref": "#/$defs/decimal"
+                  },
+                  "placement": {
+                    "enum": [
+                      "main",
+                      "appendix",
+                      "excluded"
+                    ]
+                  },
+                  "reason": {
+                    "$ref": "#/$defs/text"
+                  }
+                },
+                "required": [
+                  "lift_pp",
+                  "placement",
+                  "reason"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 2,
+              "maxItems": 5
+            },
+            "operand_evidence": {
+              "type": "object",
+              "additionalProperties": {
+                "$ref": "#/$defs/id"
+              }
+            },
+            "count_unit": {
+              "enum": [
+                "requests",
+                "users"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "evidence_ids",
+            "definition",
+            "population",
+            "period",
+            "assumptions",
+            "limitation",
+            "method",
+            "operands",
+            "coverage",
+            "operand_evidence",
+            "count_unit"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "packet_sha256": "25ae11055b1ddf87a78662fd80aceffad236f39d0f933708f401701148abe80b",
+  "source": {
+    "id": "packet",
+    "kind": "synthetic",
+    "label": "Depot exchange trial",
+    "locator": "source.md"
+  },
+  "evidence": {
+    "r1": "R1",
+    "r2": "R2",
+    "r3": "R3",
+    "r4": "R4"
+  },
+  "analyses": {
+    "exchange": {
+      "id": "exchange",
+      "definition": "Completed exchange difference per assigned user",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible signed-in depot users",
+      "period": "Fixed six-week enrollment",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "The study did not measure stockouts at neighboring depots.",
+      "evidence_ids": [
+        "r2"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r2"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "assigned": 1000,
+          "successes": 240
+        },
+        "treatment": {
+          "assigned": 1000,
+          "successes": 200
+        },
+        "total_assigned": 2000,
+        "threshold_pp": "1.5"
+      },
+      "count_unit": "users"
+    },
+    "net": {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible depot users",
+      "definition": "Monthly incremental contribution after fixed expense and inventory losses",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "Constant contribution per additional completed exchange and unchanged volume."
+      ],
+      "limitation": "Inventory losses are hypothetical and exclude replacement-unit purchase costs.",
+      "evidence_ids": [
+        "r3"
+      ],
+      "operand_evidence": {
+        "eligible": "r3",
+        "per_order_usd": "r3",
+        "fixed_usd": "r3",
+        "lifts_pp": "r3",
+        "losses_usd": "r3"
+      },
+      "operands": {
+        "eligible": 12000,
+        "per_order_usd": "20",
+        "fixed_usd": "1800",
+        "lifts_pp": [
+          "-2",
+          "0",
+          "4"
+        ],
+        "losses_usd": [
+          "0",
+          "2500",
+          "7000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "-2",
+          "placement": "main",
+          "reason": "Finance requested this full comparison."
+        },
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Finance requested this full comparison."
+        },
+        {
+          "lift_pp": "4",
+          "placement": "main",
+          "reason": "Finance requested this full comparison."
+        }
+      ],
+      "count_unit": "users"
+    }
+  },
+  "interpretations": {
+    "exchange": {
+      "effect_direction": "negative",
+      "interval_vs_zero": "below",
+      "interval_vs_threshold": "below",
+      "estimate_vs_threshold": "below"
+    },
+    "net": {
+      "lift_m2_loss_0": "loss",
+      "lift_m2_loss_2500": "loss",
+      "lift_m2_loss_7000": "loss",
+      "lift_0_loss_0": "loss",
+      "lift_0_loss_2500": "loss",
+      "lift_0_loss_7000": "loss",
+      "lift_4_loss_0": "gain",
+      "lift_4_loss_2500": "gain",
+      "lift_4_loss_7000": "gain"
+    }
+  }
+}

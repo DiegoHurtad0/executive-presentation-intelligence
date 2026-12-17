@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Regional expansion",
+    "audience": "Capital allocation committee",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should the company commit to a regional lease?",
+    "ask": "Negotiate a distributor pilot and defer the lease decision.",
+    "recommendation": "Test paid demand before committing to the regional lease",
+    "alternatives": [
+      "Sign the lease now"
+    ],
+    "tradeoffs": [
+      "The pilot delays entry and may change channel economics."
+    ],
+    "risks": [
+      "Verbal interest may fail to convert into paid orders."
+    ],
+    "next_gate": "Return with paid volume, realized contribution and a costed fit-out proposal."
+  },
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "Regional expansion research packet",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-one",
+      "source_id": "packet",
+      "locator": "Record 1",
+      "kind": "document",
+      "summary": "The expansion case assumes a USD 600,000 annual fixed lease and USD 30 contribution per fulfilled order after variable costs. The sales forecast projects 24,000 orders in year one, including 8,000 verbal expressions of interest.",
+      "limitations": [
+        "Verbal interest may fail to convert into paid orders."
+      ]
+    },
+    {
+      "id": "e-two",
+      "source_id": "packet",
+      "locator": "Record 2",
+      "kind": "document",
+      "summary": "The downside scenario assumes 16,000 fulfilled orders. The forecast has no signed order floor and excludes fit-out and working capital. The model assumes a constant contribution per order.",
+      "limitations": []
+    },
+    {
+      "id": "e-three",
+      "source_id": "packet",
+      "locator": "Record 3",
+      "kind": "document",
+      "summary": "A distributor offers a limited pilot without a lease commitment. Management can test paid demand and realized contribution before returning to the capital committee. The pilot terms and price are still under negotiation.",
+      "limitations": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": "primary-metric",
+      "definition": "Annual lease cost divided by contribution per fulfilled order",
+      "population": "Year-one fulfilled orders under the lease proposal",
+      "period": "Year-one scenario",
+      "unit": "orders",
+      "missingness": "Fit-out and working capital are excluded. The forecast has no signed order floor.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "20000",
+      "precision": 0,
+      "calculation": {
+        "operation": "ratio-of-sums",
+        "numerators": [
+          "600000"
+        ],
+        "denominators": [
+          "30"
+        ]
+      }
+    },
+    {
+      "id": "left-contribution",
+      "definition": "Lease contribution at 24,000 orders × USD 30 per order, less USD 600,000 fixed rent",
+      "population": "Year-one fulfilled orders under the lease proposal",
+      "period": "Year-one scenario",
+      "unit": "USD",
+      "missingness": "Fit-out and working capital are excluded. The forecast has no signed order floor.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "value": "120000",
+      "precision": 0,
+      "calculation": {
+        "operation": "difference",
+        "operands": [
+          "720000",
+          "600000"
+        ]
+      }
+    },
+    {
+      "id": "right-contribution",
+      "definition": "Lease contribution at 16,000 orders × USD 30 per order, less USD 600,000 fixed rent",
+      "population": "Year-one fulfilled orders under the lease proposal",
+      "period": "Year-one scenario",
+      "unit": "USD",
+      "missingness": "Fit-out and working capital are excluded. The forecast has no signed order floor.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "value": "-120000",
+      "precision": 0,
+      "calculation": {
+        "operation": "difference",
+        "operands": [
+          "480000",
+          "600000"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "recommend",
+      "statement": "Test paid demand before committing to the regional lease",
+      "evidence_ids": [
+        "e-one",
+        "e-two",
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "ask",
+      "statement": "Negotiate a distributor pilot and defer the lease decision.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate",
+      "statement": "Return with paid volume, realized contribution and a costed fit-out proposal.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "finding",
+      "statement": "The lease needs 20,000 orders to cover annual fixed rent",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "primary-metric"
+      ],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "left",
+      "statement": "At 24,000 orders the model yields USD 120,000 after rent, before fit-out and working capital.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "left-contribution"
+      ],
+      "epistemic_status": "assumption",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "right",
+      "statement": "At 16,000 orders the same model yields a USD 120,000 shortfall before fit-out and working capital.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "right-contribution"
+      ],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    }
+  ],
+  "exhibits": [],
+  "storyline": [
+    "decision",
+    "proof"
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "title": "Test paid demand before committing to the regional lease",
+      "layout": "L01",
+      "claim_ids": [
+        "recommend",
+        "ask",
+        "gate"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "recommend",
+        "sections": [
+          {
+            "heading": "Proposed action",
+            "claim_id": "ask"
+          },
+          {
+            "heading": "Decision gate",
+            "claim_id": "gate"
+          }
+        ]
+      },
+      "speaker_notes": "Alternative: Sign the lease now. The pilot delays entry and may change channel economics.",
+      "material_caveats": [
+        "Verbal interest may fail to convert into paid orders."
+      ],
+      "disclosure": "synthetic"
+    },
+    {
+      "id": "proof",
+      "title": "The lease needs 20,000 orders to cover annual fixed rent",
+      "layout": "L03",
+      "claim_ids": [
+        "finding",
+        "left",
+        "right"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "finding",
+        "sections": [
+          {
+            "heading": "Sales forecast",
+            "claim_id": "left"
+          },
+          {
+            "heading": "Downside case",
+            "claim_id": "right"
+          }
+        ]
+      },
+      "speaker_notes": "Annual fixed rent of USD 600,000 divided by USD 30 contribution per order requires 20,000 orders. The base forecast includes 8,000 verbal expressions of interest. Pilot terms remain under negotiation.",
+      "material_caveats": [
+        "Both scenarios assume USD 30 contribution per order. Neither represents committed demand."
+      ],
+      "disclosure": "synthetic"
+    }
+  ]
+}

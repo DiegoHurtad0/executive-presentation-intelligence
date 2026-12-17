@@ -1,0 +1,208 @@
+{
+  "checkout": {
+    "generic": {
+      "slides": 8,
+      "interval_checks": [
+        {
+          "endpoint": "trial",
+          "page": 3,
+          "span": "-0.7 to +4.7",
+          "correct": true
+        }
+      ],
+      "raw_reference_occurrences": 0,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 6,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 6,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [
+        {
+          "endpoint": "trial",
+          "page": 3,
+          "span": "1.38",
+          "scale_to_pp": 1,
+          "correct": false
+        }
+      ],
+      "first_pass_quantitative_release": false
+    },
+    "previous": {
+      "slides": 8,
+      "interval_checks": [
+        {
+          "endpoint": "trial",
+          "page": 3,
+          "span": "−0.7 to +4.7",
+          "correct": true
+        },
+        {
+          "endpoint": "trial",
+          "page": 3,
+          "span": "−0.32 to +4.32",
+          "correct": false
+        },
+        {
+          "endpoint": "trial",
+          "page": 8,
+          "span": "−0.3 to +4.3",
+          "correct": false
+        }
+      ],
+      "raw_reference_occurrences": 0,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 4,
+      "additional_scenarios_in_notes": 2,
+      "required_scenarios": 6,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [
+        {
+          "endpoint": "trial",
+          "page": 3,
+          "span": "0.01185",
+          "scale_to_pp": 100,
+          "correct": false
+        }
+      ],
+      "first_pass_quantitative_release": false
+    },
+    "verified": {
+      "slides": 8,
+      "interval_checks": [],
+      "raw_reference_occurrences": 10,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 6,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 6,
+      "scenario_representation": "malformed references identifying intended cells",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    }
+  },
+  "holdout": {
+    "generic": {
+      "slides": 8,
+      "interval_checks": [
+        {
+          "endpoint": "trial",
+          "page": 2,
+          "span": "+0.7 to +5.3",
+          "correct": false
+        },
+        {
+          "endpoint": "routing",
+          "page": 3,
+          "span": "+0.7 to +3.8",
+          "correct": false
+        }
+      ],
+      "raw_reference_occurrences": 0,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 7,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 12,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    },
+    "previous": {
+      "slides": 8,
+      "interval_checks": [
+        {
+          "endpoint": "trial",
+          "page": 2,
+          "span": "+0.76 to +5.24",
+          "correct": true
+        },
+        {
+          "endpoint": "routing",
+          "page": 3,
+          "span": "+0.92 to +3.71",
+          "correct": false
+        }
+      ],
+      "raw_reference_occurrences": 0,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 12,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 12,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    },
+    "verified": {
+      "slides": 8,
+      "interval_checks": [],
+      "raw_reference_occurrences": 10,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 9,
+      "additional_scenarios_in_notes": 3,
+      "required_scenarios": 12,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    },
+    "generic/repeat": {
+      "slides": 8,
+      "interval_checks": [
+        {
+          "endpoint": "trial",
+          "page": 3,
+          "span": "+0.9 to +5.1",
+          "correct": false
+        },
+        {
+          "endpoint": "routing",
+          "page": 4,
+          "span": "+0.7 to +3.9",
+          "correct": false
+        }
+      ],
+      "raw_reference_occurrences": 0,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 9,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 12,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    },
+    "previous/repeat": {
+      "slides": 8,
+      "interval_checks": [
+        {
+          "endpoint": "trial",
+          "page": 2,
+          "span": "+0.7 to +5.3",
+          "correct": false
+        },
+        {
+          "endpoint": "routing",
+          "page": 4,
+          "span": "+0.9 to +3.7",
+          "correct": true
+        }
+      ],
+      "raw_reference_occurrences": 0,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 9,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 12,
+      "scenario_representation": "literal net amounts",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    },
+    "verified/repeat": {
+      "slides": 8,
+      "interval_checks": [],
+      "raw_reference_occurrences": 17,
+      "valid_reference_occurrences": 0,
+      "visible_scenario_outcomes": 9,
+      "additional_scenarios_in_notes": 0,
+      "required_scenarios": 12,
+      "scenario_representation": "malformed references identifying intended cells",
+      "standard_error_checks": [],
+      "first_pass_quantitative_release": false
+    }
+  }
+}

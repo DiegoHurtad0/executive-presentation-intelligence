@@ -1,0 +1,30 @@
+{
+  "viewports": {
+    "1280": {
+      "viewport_height": 1000,
+      "page_width": 1280
+    },
+    "390": {
+      "viewport_height": 844,
+      "page_width": 390
+    },
+    "320": {
+      "viewport_height": 800,
+      "page_width": 320
+    }
+  },
+  "scenario_outputs": [
+    "USD −6,600",
+    "USD −9,100",
+    "USD −13,600",
+    "USD −1,800",
+    "USD −4,300",
+    "USD −8,800",
+    "USD +7,800",
+    "USD +5,300",
+    "USD +800"
+  ],
+  "selected_cells_verified": 9,
+  "keyboard_disclosure": true,
+  "source_records": 4
+}

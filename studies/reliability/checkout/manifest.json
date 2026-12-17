@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Checkout trial",
+    "audience": "Product investment committee",
+    "mode": "projected",
+    "language": "en",
+    "palette": "A"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should the revised checkout go live?",
+    "ask": "Authorize reconciliation using existing staff.",
+    "recommendation": "Retain the current checkout while returns mature.",
+    "alternatives": [
+      "Expand live exposure",
+      "Retain the current flow",
+      "Commission a separate trial"
+    ],
+    "tradeoffs": [
+      "Waiting defers a possible operating gain and limits exposure to unresolved downside."
+    ],
+    "risks": [
+      "Unit economics depend on immature downstream costs."
+    ],
+    "next_gate": "Review mature costs and operating recovery before authorizing further exposure."
+  },
+  "storyline": [
+    "decision",
+    "trial-result",
+    "reconcile",
+    "operating-case",
+    "gate",
+    "method"
+  ],
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "Checkout trial",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "r1",
+      "source_id": "packet",
+      "locator": "R1",
+      "summary": "A retailer sells replacement parts through a mobile and desktop checkout. Product wants to simplify address validation and show the delivery promise earlier. The committee can keep the current flow, release the revision to all eligible users, or fund another experiment. A release can be switched off, but a bad delivery promise already shown to a buyer cannot be retracted. Finance wants a monthly contribution case. Operations wants to see outcomes after returns. Data Science wants the unit of assignment and the stopping rule on the record. The committee has authorized neither a release nor a new trial. This meeting can authorize the refund readout using existing staff time.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r2",
+      "source_id": "packet",
+      "locator": "R2",
+      "summary": "During a fixed 14-day window, 2,000 distinct eligible signed-in users were assigned 1:1 at their first checkout start. A persistent user hash kept return visits in the same arm across devices. The trial enrolled 1,000 users in the current flow and 1,000 in the revision. The response was at least one paid order during the observation window per assigned user. Control recorded 100 converters and treatment recorded 120. The assignment-to-payment join was complete. Guests, express reorders and failed pre-eligibility checks never entered randomization. Treat the lift as a difference in user conversion rates, revised minus current. The team declared a fixed stop with no interim looks. No equivalence margin was registered.",
+      "kind": "randomized-experiment",
+      "limitations": [],
+      "identification_method": "Persistent assignment of independent eligible units before exposure."
+    },
+    {
+      "id": "r3",
+      "source_id": "packet",
+      "locator": "R3",
+      "summary": "The plan called for the unpooled, independent-proportions normal approximation with a 1.96 multiplier and two-sided 95% coverage. Calculate the standard error on proportions before converting the result into percentage points. The pretrial investment memo defined a gain of +2 percentage points as commercially interesting enough to investigate. It did not define an equivalence region or a release criterion. Crossing zero and crossing that threshold answer different questions. The trial was not designed to demonstrate effects within individual channels or age groups. A future study would need its own design and sample-size justification.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r4",
+      "source_id": "packet",
+      "locator": "R4",
+      "summary": "The live marketing dashboard displayed 145 purchase-complete events across 1,300 treatment sessions and 115 across 1,250 control sessions. A returning user can start multiple sessions. Payment retries can emit multiple events per order, and session tags can change after sign-in. An analyst suggested substituting the larger dashboard counts to improve precision. The engineering reconciliation tied paid orders to distinct assigned users in the ledger. The dashboard is useful for identifying duplicate events. It cannot replace either numerator or denominator in the planned comparison. A screenshot from the release-planning meeting includes a green upward arrow with no uncertainty or source date.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r5",
+      "source_id": "packet",
+      "locator": "R5",
+      "summary": "Returns can be initiated within 30 days of purchase. At the data cut, the oldest purchase in this experiment was 14 days old. A service manager saw four early contacts about an incorrect delivery promise. Ticket notes lack assignment IDs and one order can generate multiple contacts. The team cannot allocate the four contacts to arms or infer a complaint rate. Service costs and refund losses may differ by flow. There is no arm-level mature refund rate, and there is no defensible basis for filling it with zero. Operations can join return transactions to the order ledger after every included purchase reaches day 30.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r6",
+      "source_id": "packet",
+      "locator": "R6",
+      "summary": "Finance supplied a planning scenario for a future month with 50,000 eligible users of the same type as the trial population. At unchanged product mix, each incremental converted user is assumed to place one additional order yielding USD 18 contribution before refund losses and before the revision's recurring infrastructure cost. Rolling out the revision would add USD 6,000 monthly infrastructure cost regardless of realized lift. These assumptions come from a planning workbook, not an observed rollout. Use conversion changes of 0, +1 and +2 percentage points and incremental monthly refund losses of USD 0 and USD 9,000 as sensitivity inputs. The refund amounts are scenarios, not forecasts. Finance excludes launch costs and changes in acquisition mix. No monthly contribution is guaranteed.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r7",
+      "source_id": "packet",
+      "locator": "R7",
+      "summary": "Mobile users made up 61% of assigned users. A campaign planned for next quarter will bring in more guest shoppers. The team has no validated mapping from guest sessions to persistent users. The 50,000 volume estimate is restricted to signed-in eligible users and is a scenario assumption. Gross site traffic is several times larger. The packet contains neither guest conversion counts nor a reliable repeat-purchase model. Commercial leadership asked about extrapolating to all traffic and a twelve-month forecast. A signed-in experiment over two weeks cannot settle either question. The channel split is descriptive and lacks arm-specific counts for subgroup inference.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r8",
+      "source_id": "packet",
+      "locator": "R8",
+      "summary": "Assignment writes an immutable exposure key before either flow renders. The payment service records order ID and user ID. The returns service records order ID but does not persist treatment labels. Joining returns through orders to the exposure ledger keeps assignment stable. A legacy export replaces user IDs with device cookies and drops null cookies. It is inappropriate for the primary analysis. The release toggle was exercised in staging, but the production rollback drill is pending. Changing the delivery promise also affects cached confirmations, which persist after toggling off the new UI. No production rollback time or service-level result has been measured.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r9",
+      "source_id": "packet",
+      "locator": "R9",
+      "summary": "Product proposes keeping the current experience while Analytics waits for 30-day refund maturity by purchase date. Reconcile assigned users, paid orders and return transactions. Report conversion and net contribution per assigned user by arm, with exclusions, complete follow-up and uncertainty. Ask Operations to review the delivery-promise contacts and rehearse rollback before another live exposure. If the downside remains plausible or the eligible economics are weak, keep the current flow. If the mature result warrants further investment, bring a separately powered fixed-horizon proposal to the committee. Do not extend the completed trial or treat the proposed follow-up as approved.",
+      "kind": "document",
+      "limitations": []
+    },
+    {
+      "id": "r10",
+      "source_id": "packet",
+      "locator": "R10",
+      "summary": "The analytics backlog includes an animation redesign, a request for a new brand color, a possible referral credit, a mobile-only cut, and an abandoned proposal to weight sessions by duration. No treatment-level evidence links these items to paid orders. Design wants a screenshot gallery in the board appendix. The committee has asked for the numerical case, uncertainty, operating implications and an explicit decision it can take today. Retain the evidence conflict in the review record. Choose which exploratory details warrant a slide, a speaker note or exclusion. The next committee meeting date and minimum acceptable net margin have not been set.",
+      "kind": "document",
+      "limitations": []
+    }
+  ],
+  "metrics": [],
+  "claims": [
+    {
+      "id": "decision-claim0",
+      "statement": "Keep the current checkout while refund outcomes mature",
+      "evidence_ids": [
+        "r1",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "decision-claim1",
+      "statement": "Fund the reconciliation with existing staff and retain the current experience.",
+      "evidence_ids": [
+        "r1",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "decision-claim2",
+      "statement": "Mature contribution per assigned unit and a witnessed recovery drill.",
+      "evidence_ids": [
+        "r1",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "trial-result-claim0",
+      "statement": "A {{trial.effect}} observed gain still leaves a decline plausible",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "reconcile-claim0",
+      "statement": "Use the assignment ledger to settle the dashboard discrepancy",
+      "evidence_ids": [
+        "r4",
+        "r2"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "reconcile-claim1",
+      "statement": "Each assigned user enters the denominator once, including users who never paid.",
+      "evidence_ids": [
+        "r4",
+        "r2"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "reconcile-claim2",
+      "statement": "Payment retries and repeated sessions can both increase the dashboard count.",
+      "evidence_ids": [
+        "r4",
+        "r2"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "operating-case-claim0",
+      "statement": "At zero lift, monthly contribution starts at {{net.lift_0_loss_0}}",
+      "evidence_ids": [
+        "r6"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "net"
+      ]
+    },
+    {
+      "id": "gate-claim0",
+      "statement": "Reconcile costs and rehearse recovery before a new live test",
+      "evidence_ids": [
+        "r5",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate-claim1",
+      "statement": "Join mature refunds to orders and report contribution by original assignment.",
+      "evidence_ids": [
+        "r5",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate-claim2",
+      "statement": "Rehearse rollback and review delivery-promise contacts before further exposure.",
+      "evidence_ids": [
+        "r5",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate-claim3",
+      "statement": "Assess the mature downside before commissioning a separately powered trial.",
+      "evidence_ids": [
+        "r5",
+        "r8",
+        "r9"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "method-claim0",
+      "statement": "Appendix | Reproduce the primary comparison from assigned counts",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "method-claim1",
+      "statement": "{{trial.control_count}} / {{trial.control_n}} versus {{trial.treatment_count}} / {{trial.treatment_n}}.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "method-claim2",
+      "statement": "{{trial.se}} based on the separate arm variances.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    },
+    {
+      "id": "method-claim3",
+      "statement": "{{trial.confidence}} interval from {{trial.lower}} to {{trial.upper}}.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": [],
+      "analysis_ids": [
+        "trial"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "trial-result-exhibit",
+      "claim_ids": [
+        "trial-result-claim0"
+      ],
+      "chart": {
+        "type": "interval",
+        "analysis_id": "trial",
+        "axis_pp": [
+          "-2",
+          "6"
+        ]
+      }
+    },
+    {
+      "id": "operating-case-exhibit",
+      "claim_ids": [
+        "operating-case-claim0"
+      ],
+      "chart": {
+        "type": "sensitivity",
+        "analysis_id": "net",
+        "placement": "main"
+      }
+    }
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "layout": "L02",
+      "title": "Keep the current checkout while refund outcomes mature",
+      "section": "main",
+      "context": "Product investment committee decision",
+      "claim_ids": [
+        "decision-claim0",
+        "decision-claim1",
+        "decision-claim2"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "Waiting postpones a possible gain. A customer commitment can survive a UI rollback. Further exposure needs its own approval.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Authorize now",
+          "claim_id": "decision-claim1"
+        },
+        {
+          "heading": "Return with",
+          "claim_id": "decision-claim2"
+        }
+      ]
+    },
+    {
+      "id": "trial-result",
+      "layout": "L04",
+      "title": "A {{trial.effect}} observed gain still leaves a decline plausible",
+      "section": "main",
+      "context": "{{trial.confidence}} interval · paid conversion difference per assigned user",
+      "claim_ids": [
+        "trial-result-claim0"
+      ],
+      "exhibit_ids": [
+        "trial-result-exhibit"
+      ],
+      "speaker_notes": "Current: {{trial.control_count}} / {{trial.control_n}} ({{trial.control_rate}}). Revised: {{trial.treatment_count}} / {{trial.treatment_n}} ({{trial.treatment_rate}}). SE {{trial.se}}. The reference at {{trial.threshold}} is a decision input.",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "The trial specified no equivalence margin. Refund outcomes are immature."
+      ]
+    },
+    {
+      "id": "reconcile",
+      "layout": "L02",
+      "title": "Use the assignment ledger to settle the dashboard discrepancy",
+      "section": "main",
+      "context": "A session can contain multiple events.",
+      "claim_ids": [
+        "reconcile-claim0",
+        "reconcile-claim1",
+        "reconcile-claim2"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "The dashboard remains useful for finding retries. Substitution would change the numerator, denominator and interpretation.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Decision measure",
+          "claim_id": "reconcile-claim1"
+        },
+        {
+          "heading": "Diagnostic only",
+          "claim_id": "reconcile-claim2"
+        }
+      ]
+    },
+    {
+      "id": "operating-case",
+      "layout": "L04",
+      "title": "At zero lift, monthly contribution starts at {{net.lift_0_loss_0}}",
+      "section": "main",
+      "context": "Monthly net contribution in USD by conversion lift and incremental refund loss",
+      "claim_ids": [
+        "operating-case-claim0"
+      ],
+      "exhibit_ids": [
+        "operating-case-exhibit"
+      ],
+      "speaker_notes": "Fixed cost is {{net.fixed}} per month. Volume is {{net.eligible}} eligible units and each additional success contributes {{net.per_order}}. The zero-lift row remains a cost even before downstream losses.",
+      "disclosure": "synthetic",
+      "material_caveats": [
+        "Loss levels are scenarios. Launch costs and changes in demand are excluded."
+      ]
+    },
+    {
+      "id": "gate",
+      "layout": "L02",
+      "title": "Reconcile costs and rehearse recovery before a new live test",
+      "section": "main",
+      "context": "What the committee needs at the next readout",
+      "claim_ids": [
+        "gate-claim0",
+        "gate-claim1",
+        "gate-claim2",
+        "gate-claim3"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "Keep unresolved records visible in the denominator. The committee has not approved rollout or a new test.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Analytics",
+          "claim_id": "gate-claim1"
+        },
+        {
+          "heading": "Operations",
+          "claim_id": "gate-claim2"
+        },
+        {
+          "heading": "Committee",
+          "claim_id": "gate-claim3"
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "layout": "L02",
+      "title": "Appendix | Reproduce the primary comparison from assigned counts",
+      "section": "appendix",
+      "context": "Unpooled difference of independent proportions",
+      "claim_ids": [
+        "method-claim0",
+        "method-claim1",
+        "method-claim2",
+        "method-claim3"
+      ],
+      "exhibit_ids": [],
+      "speaker_notes": "Multiply the unrounded standard error by {{trial.z}} before rounding the endpoints. The estimate is {{trial.effect}} and the SE is {{trial.se}}.",
+      "disclosure": "synthetic",
+      "material_caveats": [],
+      "claim_rows": [
+        {
+          "heading": "Current and revised",
+          "claim_id": "method-claim1"
+        },
+        {
+          "heading": "Standard error",
+          "claim_id": "method-claim2"
+        },
+        {
+          "heading": "Interval",
+          "claim_id": "method-claim3"
+        }
+      ]
+    }
+  ],
+  "analyses": [
+    {
+      "id": "trial",
+      "definition": "Paid conversion difference per assigned user",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible signed-in assigned users",
+      "period": "Fixed fourteen-day trial",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "The trial specified no equivalence margin. Refund outcomes are immature.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r3"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "successes": 100,
+          "assigned": 1000
+        },
+        "treatment": {
+          "successes": 120,
+          "assigned": 1000
+        },
+        "total_assigned": 2000,
+        "threshold_pp": "2"
+      },
+      "count_unit": "users"
+    },
+    {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible monthly volume",
+      "definition": "Monthly incremental contribution after fixed cost and incremental loss",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "One additional completed transaction per incremental success; constant unit contribution."
+      ],
+      "limitation": "Loss levels are scenarios. Launch costs and changes in demand are excluded.",
+      "evidence_ids": [
+        "r6"
+      ],
+      "operand_evidence": {
+        "eligible": "r6",
+        "per_order_usd": "r6",
+        "fixed_usd": "r6",
+        "lifts_pp": "r6",
+        "losses_usd": "r6"
+      },
+      "operands": {
+        "eligible": 50000,
+        "per_order_usd": "18",
+        "fixed_usd": "6000",
+        "lifts_pp": [
+          "0",
+          "1",
+          "2"
+        ],
+        "losses_usd": [
+          "0",
+          "9000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "1",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "2",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        }
+      ],
+      "count_unit": "users"
+    }
+  ]
+}

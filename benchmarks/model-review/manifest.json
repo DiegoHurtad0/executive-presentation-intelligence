@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "title": "Model review",
+    "audience": "Head of underwriting",
+    "mode": "projected",
+    "language": "en",
+    "palette": "E"
+  },
+  "decision": {
+    "purpose": "decide",
+    "question": "Should the review team pilot the challenger?",
+    "ask": "Authorize shadow scoring against the incumbent.",
+    "recommendation": "Shadow the challenger before changing review decisions",
+    "alternatives": [
+      "Pilot immediately"
+    ],
+    "tradeoffs": [
+      "Shadow scoring delays any benefit while revealing errors without affecting applicants."
+    ],
+    "risks": [
+      "Late labels could change the observed ranking."
+    ],
+    "next_gate": "Wait for late labels and review false positives by business age before a live pilot."
+  },
+  "sources": [
+    {
+      "id": "packet",
+      "kind": "synthetic",
+      "label": "Model review research packet",
+      "locator": "source.md"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-one",
+      "source_id": "packet",
+      "locator": "Record 1",
+      "kind": "document",
+      "summary": "On a frozen October holdout of 1,000 applications, each model flagged 100 for review. The challenger found 72 confirmed cases among its flags. The incumbent found 64. Each application was scored by both models. The audit did not retain paired predictions.",
+      "limitations": [
+        "Late labels could change the observed ranking."
+      ]
+    },
+    {
+      "id": "e-two",
+      "source_id": "packet",
+      "locator": "Record 2",
+      "kind": "document",
+      "summary": "Only 18 of the 100 challenger flags came from newly established businesses. Their outcome labels often arrive after the holdout closes. The team has no review-time or loss-recovery measurement.",
+      "limitations": []
+    },
+    {
+      "id": "e-three",
+      "source_id": "packet",
+      "locator": "Record 3",
+      "kind": "document",
+      "summary": "Operations can shadow the challenger without changing decisions. The review lead will reconsider a live pilot after the late labels mature and the team measures false positives by business age.",
+      "limitations": []
+    }
+  ],
+  "metrics": [
+    {
+      "id": "primary-metric",
+      "definition": "Difference in confirmed cases at equal flag capacity",
+      "population": "One frozen October holdout of 1,000 applications, 100 flags per model",
+      "period": "October holdout",
+      "unit": "cases",
+      "missingness": "Paired predictions were not retained. Labels for newer businesses can mature after the holdout.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "value": "8",
+      "precision": 0,
+      "calculation": {
+        "operation": "difference",
+        "operands": [
+          "72",
+          "64"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "recommend",
+      "statement": "Shadow the challenger before changing review decisions",
+      "evidence_ids": [
+        "e-one",
+        "e-two",
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "ask",
+      "statement": "Authorize shadow scoring against the incumbent.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "gate",
+      "statement": "Wait for late labels and review false positives by business age before a live pilot.",
+      "evidence_ids": [
+        "e-three"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "recommendation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "pending",
+      "caveats": []
+    },
+    {
+      "id": "finding",
+      "statement": "The challenger found eight more confirmed cases at the same review capacity",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [
+        "primary-metric"
+      ],
+      "epistemic_status": "finding",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "left",
+      "statement": "72 of 100 flagged applications were confirmed in the frozen holdout.",
+      "evidence_ids": [
+        "e-one"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "observation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    },
+    {
+      "id": "right",
+      "statement": "64 of 100 flags were confirmed. Both models used the same 1,000 applications.",
+      "evidence_ids": [
+        "e-one",
+        "e-two"
+      ],
+      "metric_ids": [],
+      "epistemic_status": "interpretation",
+      "verification_scope": "source-reported",
+      "causal_status": "not-asserted",
+      "implementation_status": "not-applicable",
+      "approval_status": "not-applicable",
+      "caveats": []
+    }
+  ],
+  "exhibits": [],
+  "storyline": [
+    "decision",
+    "proof"
+  ],
+  "slides": [
+    {
+      "id": "decision",
+      "title": "Shadow the challenger before changing review decisions",
+      "layout": "L01",
+      "claim_ids": [
+        "recommend",
+        "ask",
+        "gate"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "recommend",
+        "sections": [
+          {
+            "heading": "Proposed action",
+            "claim_id": "ask"
+          },
+          {
+            "heading": "Decision gate",
+            "claim_id": "gate"
+          }
+        ]
+      },
+      "speaker_notes": "Alternative: Pilot immediately. Shadow scoring delays any benefit while revealing errors without affecting applicants.",
+      "material_caveats": [
+        "Late labels could change the observed ranking."
+      ],
+      "disclosure": "synthetic"
+    },
+    {
+      "id": "proof",
+      "title": "The challenger found eight more confirmed cases at the same review capacity",
+      "layout": "L03",
+      "claim_ids": [
+        "finding",
+        "left",
+        "right"
+      ],
+      "exhibit_ids": [],
+      "composition": {
+        "title_claim_id": "finding",
+        "sections": [
+          {
+            "heading": "Challenger",
+            "claim_id": "left"
+          },
+          {
+            "heading": "Incumbent",
+            "claim_id": "right"
+          }
+        ]
+      },
+      "speaker_notes": "Only 18 of 100 challenger flags came from newly established businesses. Paired predictions are missing and delayed labels could affect the comparison. Review cost and loss recovery were never measured.",
+      "material_caveats": [
+        "The paired predictions are unavailable. The precision gap has no paired uncertainty estimate."
+      ],
+      "disclosure": "synthetic"
+    }
+  ]
+}

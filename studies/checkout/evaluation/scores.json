@@ -1,0 +1,20 @@
+{
+  "generic": {
+    "slides": 8,
+    "rows": 32,
+    "visible_words_excluding_footer": 597,
+    "detail_lengths_over_90": 3,
+    "slides_with_resolvable_citations": 8,
+    "standard_error_correct_at_stated_precision": false,
+    "interval_correct_at_stated_precision": false
+  },
+  "skill": {
+    "slides": 8,
+    "rows": 31,
+    "visible_words_excluding_footer": 535,
+    "detail_lengths_over_90": 0,
+    "slides_with_resolvable_citations": 8,
+    "standard_error_correct_at_stated_precision": false,
+    "interval_correct_at_stated_precision": true
+  }
+}

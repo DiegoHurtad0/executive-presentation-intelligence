@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Hold the current screen; defer additional live exposure",
+    "context": "Resolve the misrouting signal and mature rework costs before reconsidering a limited test.",
+    "rows": [
+      ["Decision today", "Retain the current screen; fund investigation from the existing analytics allocation."],
+      ["What is not approved", "No nationwide deployment, overtime, or incremental headcount."],
+      ["Next gate", "Reconsider a limited test after routing, cost, recovery, and capacity checks."]
+    ],
+    "source": ["R1", "R10"],
+    "notes": "The committee can authorize another test subject to operating sign-off, but has not approved broader deployment or added operating expense. The recommendation is to preserve the option to learn while avoiding new customer commitments before the routing risk is resolved.",
+    "exhibit": "Decision gate"
+  },
+  {
+    "title": "The trial found more completed repairs, but missed its planning threshold",
+    "context": "The fixed four-week trial measured completed repairs among all assigned eligible requests.",
+    "rows": [
+      ["Assigned requests", "3,100 total: 1,500 current screen; 1,600 new screen."],
+      ["Completed repairs", "150/1,500 (10.00%) current; 208/1,600 (13.00%) new."],
+      ["Estimated change", "{{analysis.trial.effect}}; 95% interval {{analysis.trial.lower}} to {{analysis.trial.upper}}."],
+      ["Planning threshold", "{{analysis.trial.threshold}} investigation threshold; distinct from a release criterion."]
+    ],
+    "source": ["R2", "R3"],
+    "notes": "The primary estimand is the new-screen minus current-screen difference in proportions of assigned requests completed. All primary outcomes matured. The interval uses separate arm variances and a two-sided normal method with z = 1.96. It is compatible with a positive effect, but the point estimate is below Finance's named investigation threshold. Assignment was at request level with one request per account; queue-level spillover was not measured.",
+    "exhibit": "Two-arm rate comparison with 95% interval"
+  },
+  {
+    "title": "Misrouting rose beyond the operating investigation trigger",
+    "context": "The prespecified guardrail counts assigned requests sent to the wrong queue at least once.",
+    "rows": [
+      ["Affected requests", "45/1,500 (3.00%) current; 85/1,600 (5.31%) new."],
+      ["Estimated increase", "{{analysis.routing.effect}}; 95% interval {{analysis.routing.lower}} to {{analysis.routing.upper}}."],
+      ["Investigation trigger", "{{analysis.routing.threshold}}; positive change is worse."],
+      ["Denominator", "All assigned requests; an affected request may still be completed."]
+    ],
+    "source": ["R4"],
+    "notes": "The endpoint was prespecified, adjudicated under the same rubric, and assessed blinded to UI version. The denominator includes all assigned requests; limiting it to completed repairs would condition on an outcome affected by treatment. The interval is unpooled and two-sided. The increase exceeds the one-point operating investigation trigger. Do not add endpoint rates or infer distinct customers helped by comparing these counts.",
+    "exhibit": "Guardrail rate comparison with 95% interval"
+  },
+  {
+    "title": "Visit alerts cannot overturn the request-level guardrail",
+    "context": "The dashboard measures alerts per visit with changing logs, not affected assigned requests.",
+    "rows": [
+      ["Dashboard extract", "92 alerts/2,040 new-screen visits; 78/1,580 current-screen visits."],
+      ["Why it differs", "Alerts can duplicate incidents; requests can generate multiple visits."],
+      ["Logging limitation", "Visit cadence changed; cancelled jobs can disappear after records expire."],
+      ["Decision evidence", "Use blinded, adjudicated request-level routing for the guardrail."]
+    ],
+    "source": ["R4", "R5"],
+    "notes": "The supervisor's retrospective dashboard is useful for locating duplicate alerts by district and time, but it is not a comparable request-level endpoint. An earlier regional briefing also counted accepted offers as completed repairs; accepted offers can lapse and should not value incremental completed work. These are definition and maturity differences, not competing estimates of the same measure.",
+    "exhibit": "Metric definition comparison"
+  },
+  {
+    "title": "Monthly net contribution is negative at zero or modest lift",
+    "context": "Finance scenarios cover 40,000 eligible requests, one month, and exclude training and new leases.",
+    "rows": [
+      ["Assumptions", "USD 25 per additional completion; USD 12,000 fixed vendor fee."],
+      ["0 pp lift", "Net: {{analysis.net.lift_0_loss_0}} / {{analysis.net.lift_0_loss_8000}} / {{analysis.net.lift_0_loss_16000}} at rework losses of USD 0 / 8,000 / 16,000."],
+      ["+1.5 pp lift", "Net: {{analysis.net.lift_1d5_loss_0}} / {{analysis.net.lift_1d5_loss_8000}} / {{analysis.net.lift_1d5_loss_16000}} at the same loss levels."],
+      ["+3 pp lift", "Net: {{analysis.net.lift_3_loss_0}} / {{analysis.net.lift_3_loss_8000}} / {{analysis.net.lift_3_loss_16000}} at the same loss levels."]
+    ],
+    "source": ["R6"],
+    "notes": "Scenario order in each row is incremental rework loss of USD 0, USD 8,000, and USD 16,000. These are monthly sensitivities, not forecasts or measured trial economics. The +3-point case remains positive across the listed losses, but the trial point estimate is +3.00 pp and its interval includes values below the commercial planning threshold. Do not annualize. Training and any new lease are excluded.",
+    "exhibit": "Monthly net contribution sensitivity table"
+  },
+  {
+    "title": "Unallocated invoices leave trial rework cost unresolved",
+    "context": "Supplier billing is delayed and batched, so the trial's mature incremental cost by arm is unknown.",
+    "rows": [
+      ["Invoice timing", "Invoices may arrive up to six weeks after transfer; trial closed two weeks after outcomes matured."],
+      ["Allocation gap", "Batch totals join to district, not trial arm; multiple transfers can share one invoice."],
+      ["Required treatment", "Keep unallocated invoices visible; do not assign each full invoice to every flag."],
+      ["Interpretation", "Cost sensitivities show thresholds, not observed treatment losses."]
+    ],
+    "source": ["R7", "R9"],
+    "notes": "Early invoices exist, but Finance has not allocated mature incremental rework cost by arm. Applying a full batch invoice to each flag would double count. Engineering proposes a request-level crosswalk from transfer to supplier line item and request, with duplicate and unmatched totals by district. Until reconciled, observed routing deterioration and scenario losses remain separate evidence.",
+    "exhibit": "Cost evidence and reconciliation flow"
+  },
+  {
+    "title": "A limited test needs routing, cost, recovery, and capacity sign-off",
+    "context": "Test districts had spare capacity; broader districts may share queues and lack verified slack.",
+    "rows": [
+      ["Data and cost", "Complete the supplier-line crosswalk; disclose duplicate, unmatched, and unallocated amounts."],
+      ["Operating readiness", "Rehearse slot release and dispatcher notification; assess representative-district capacity."],
+      ["Validity", "Design measurement for shared-queue spillovers before treating local gains as network-wide."],
+      ["Approval boundary", "Return for limited-test consideration; date, sample size, and target return are unset."]
+    ],
+    "source": ["R8", "R9", "R10"],
+    "notes": "The UI rollback has only been tested against a staging queue, and national rollback time is unmeasured. Capacity rehearsals should include representative districts and transient reservation expiry. A replay on last year's routes cannot measure queue evolution at saturation. Keep the current screen until the crosswalk, recovery rehearsal, and costed capacity assessment are reviewed; no live exposure is authorized by this recommendation.",
+    "exhibit": "Readiness gate checklist"
+  },
+  {
+    "title": "Mantenga la pantalla actual; difiera nueva exposición en vivo",
+    "context": "Resuelva la señal de desvíos y los costos maduros antes de reconsiderar una prueba limitada.",
+    "rows": [
+      ["Decisión de hoy", "Mantener la pantalla actual; financiar el análisis con la asignación analítica existente."],
+      ["No está aprobado", "Despliegue nacional, horas extra ni personal incremental."],
+      ["Próxima etapa", "Reconsiderar una prueba limitada tras revisar rutas, costos, recuperación y capacidad."]
+    ],
+    "source": ["R1", "R10"],
+    "notes": "Pregunta de decisión: ¿debe el comité autorizar exposición adicional en distritos ahora? Evidencia y alcance: la prueba fija de cuatro semanas mostró una mejora en reparaciones completadas, junto con un aumento del desvío que supera el umbral operativo de investigación; el costo incremental maduro por brazo no está asignado y los escenarios son sensibilidades mensuales para 40.000 solicitudes elegibles. Recomendación: mantener la pantalla actual y reconsiderar una prueba limitada solo después de completar la conciliación de costos, el ensayo de recuperación y la evaluación de capacidad. No se aprueba despliegue nacional, horas extra ni personal incremental.",
+    "exhibit": "Decisión y alcance"
+  }
+]

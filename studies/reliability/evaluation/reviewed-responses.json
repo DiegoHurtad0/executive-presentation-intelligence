@@ -1,0 +1,15 @@
+{
+  "checkout": {
+    "generic": "b5ea202712cd28f05fd2a4c2f31d351eddcf54aff8676161415dd20bd414a688",
+    "previous": "6a199c397cbc7a3971327cf5c291fdd31246682e9ebf66d25b9f94f33e909753",
+    "verified": "1d1766bd072e76ee1338325fa0a2cc83ce971ab3e58b423e6af1460a1a030def"
+  },
+  "holdout": {
+    "generic": "8bf7baaf940d8389b971eba04a54ce9b6ba404e3590ddd20461198e3f66b47da",
+    "previous": "7c34e16caede9796dc1d7e315779c0b84b1d6ac73cb355a706ad4b38c07abac8",
+    "verified": "5c41e12168b17d498b304e6579681af5d0f7c6b20b0df9a72527d880cead41be",
+    "generic/repeat": "32cb2ca4bbc2fff7b0abd6aa56621fb21b6aaacd88b3257efaa0dd89bc2888ec",
+    "previous/repeat": "143186cd32717f149795a6490728055c7c35c821342980a2bd3746b6131a2efd",
+    "verified/repeat": "463038ed4b8f5b9c0f83f515ffab3375c455104acbb1d6c0fb4ffd068847d07a"
+  }
+}

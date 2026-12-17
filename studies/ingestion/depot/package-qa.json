@@ -1,0 +1,16 @@
+{
+  "powerpoint": {
+    "slides": 4,
+    "text_regions": 36,
+    "table_cells": 16,
+    "workbooks": 1,
+    "notes": 4,
+    "mark_errors_px": [
+      1.97
+    ]
+  },
+  "report_pages": 2,
+  "report_financial_cells": 9,
+  "html_financial_cells": 9,
+  "visible_risk_and_gate": true
+}

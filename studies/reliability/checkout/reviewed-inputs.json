@@ -1,0 +1,128 @@
+{
+  "packet_sha256": "2cb792a3e25b88acb44af16c2e0fa90e3be14a929df73976738263542649cb28",
+  "source": {
+    "id": "packet",
+    "kind": "synthetic",
+    "label": "Checkout trial",
+    "locator": "source.md"
+  },
+  "evidence": {
+    "r1": "R1",
+    "r2": "R2",
+    "r3": "R3",
+    "r4": "R4",
+    "r5": "R5",
+    "r6": "R6",
+    "r7": "R7",
+    "r8": "R8",
+    "r9": "R9",
+    "r10": "R10"
+  },
+  "analyses": {
+    "trial": {
+      "id": "trial",
+      "definition": "Paid conversion difference per assigned user",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible signed-in assigned users",
+      "period": "Fixed fourteen-day trial",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "The trial specified no equivalence margin. Refund outcomes are immature.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r3"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "successes": 100,
+          "assigned": 1000
+        },
+        "treatment": {
+          "successes": 120,
+          "assigned": 1000
+        },
+        "total_assigned": 2000,
+        "threshold_pp": "2"
+      },
+      "count_unit": "users"
+    },
+    "net": {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible monthly volume",
+      "definition": "Monthly incremental contribution after fixed cost and incremental loss",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "One additional completed transaction per incremental success; constant unit contribution."
+      ],
+      "limitation": "Loss levels are scenarios. Launch costs and changes in demand are excluded.",
+      "evidence_ids": [
+        "r6"
+      ],
+      "operand_evidence": {
+        "eligible": "r6",
+        "per_order_usd": "r6",
+        "fixed_usd": "r6",
+        "lifts_pp": "r6",
+        "losses_usd": "r6"
+      },
+      "operands": {
+        "eligible": 50000,
+        "per_order_usd": "18",
+        "fixed_usd": "6000",
+        "lifts_pp": [
+          "0",
+          "1",
+          "2"
+        ],
+        "losses_usd": [
+          "0",
+          "9000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "1",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "2",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        }
+      ],
+      "count_unit": "users"
+    }
+  },
+  "copy_sha256": "f8d7114b1ba4cc8c04a65c07dae71509a4812d58aa70e24bb97dc0934430f82d",
+  "interpretations": {
+    "trial": {
+      "effect_direction": "positive",
+      "interval_vs_zero": "includes",
+      "interval_vs_threshold": "includes",
+      "estimate_vs_threshold": "at"
+    },
+    "net": {
+      "lift_0_loss_0": "loss",
+      "lift_0_loss_9000": "loss",
+      "lift_1_loss_0": "gain",
+      "lift_1_loss_9000": "loss",
+      "lift_2_loss_0": "gain",
+      "lift_2_loss_9000": "gain"
+    }
+  }
+}

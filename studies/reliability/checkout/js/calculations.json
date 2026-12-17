@@ -1,0 +1,327 @@
+{
+  "trial": {
+    "analysis": {
+      "id": "trial",
+      "definition": "Paid conversion difference per assigned user",
+      "method": "independent-proportions-wald95",
+      "population": "Eligible signed-in assigned users",
+      "period": "Fixed fourteen-day trial",
+      "assumptions": [
+        "Independent assignment units and sufficiently large arm cell counts."
+      ],
+      "limitation": "The trial specified no equivalence margin. Refund outcomes are immature.",
+      "evidence_ids": [
+        "r2",
+        "r3"
+      ],
+      "operand_evidence": {
+        "control": "r2",
+        "treatment": "r2",
+        "total_assigned": "r2",
+        "threshold_pp": "r3"
+      },
+      "threshold_role": "commercial",
+      "operands": {
+        "control": {
+          "successes": 100,
+          "assigned": 1000
+        },
+        "treatment": {
+          "successes": 120,
+          "assigned": 1000
+        },
+        "total_assigned": 2000,
+        "threshold_pp": "2"
+      },
+      "count_unit": "users"
+    },
+    "values": {
+      "control_count": {
+        "raw": "100",
+        "unit": "users",
+        "precision": 0,
+        "display": "100"
+      },
+      "control_n": {
+        "raw": "1000",
+        "unit": "users",
+        "precision": 0,
+        "display": "1,000"
+      },
+      "control_rate": {
+        "raw": "10.0",
+        "unit": "%",
+        "precision": 2,
+        "display": "10.00%"
+      },
+      "treatment_count": {
+        "raw": "120",
+        "unit": "users",
+        "precision": 0,
+        "display": "120"
+      },
+      "treatment_n": {
+        "raw": "1000",
+        "unit": "users",
+        "precision": 0,
+        "display": "1,000"
+      },
+      "treatment_rate": {
+        "raw": "12.00",
+        "unit": "%",
+        "precision": 2,
+        "display": "12.00%"
+      },
+      "total": {
+        "raw": "2000",
+        "unit": "users",
+        "precision": 0,
+        "display": "2,000"
+      },
+      "confidence": {
+        "raw": "95",
+        "unit": "%",
+        "precision": 0,
+        "display": "95%"
+      },
+      "z": {
+        "raw": "1.96",
+        "unit": "ratio",
+        "precision": 2,
+        "display": "1.96"
+      },
+      "effect": {
+        "raw": "2.00",
+        "unit": "pp",
+        "precision": 2,
+        "display": "+2.00 pp"
+      },
+      "se": {
+        "raw": "1.3985706989637670798216426724579008166421250439148",
+        "unit": "pp",
+        "precision": 4,
+        "display": "1.3986 pp"
+      },
+      "lower": {
+        "raw": "-0.7411985699689834764504196380174856006185650860730",
+        "unit": "pp",
+        "precision": 2,
+        "display": "−0.74 pp"
+      },
+      "upper": {
+        "raw": "4.7411985699689834764504196380174856006185650860730",
+        "unit": "pp",
+        "precision": 2,
+        "display": "+4.74 pp"
+      },
+      "threshold": {
+        "raw": "2",
+        "unit": "pp",
+        "precision": 2,
+        "display": "+2.00 pp"
+      }
+    },
+    "status": "source-reconciled and independently recomputed",
+    "scenarios": [],
+    "interpretation": {
+      "effect_direction": "positive",
+      "interval_vs_zero": "includes",
+      "interval_vs_threshold": "includes",
+      "estimate_vs_threshold": "at"
+    }
+  },
+  "net": {
+    "analysis": {
+      "id": "net",
+      "method": "contribution-sensitivity",
+      "population": "Eligible monthly volume",
+      "definition": "Monthly incremental contribution after fixed cost and incremental loss",
+      "period": "One hypothetical month",
+      "assumptions": [
+        "One additional completed transaction per incremental success; constant unit contribution."
+      ],
+      "limitation": "Loss levels are scenarios. Launch costs and changes in demand are excluded.",
+      "evidence_ids": [
+        "r6"
+      ],
+      "operand_evidence": {
+        "eligible": "r6",
+        "per_order_usd": "r6",
+        "fixed_usd": "r6",
+        "lifts_pp": "r6",
+        "losses_usd": "r6"
+      },
+      "operands": {
+        "eligible": 50000,
+        "per_order_usd": "18",
+        "fixed_usd": "6000",
+        "lifts_pp": [
+          "0",
+          "1",
+          "2"
+        ],
+        "losses_usd": [
+          "0",
+          "9000"
+        ]
+      },
+      "coverage": [
+        {
+          "lift_pp": "0",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "1",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        },
+        {
+          "lift_pp": "2",
+          "placement": "main",
+          "reason": "Required decision case including baseline and downside."
+        }
+      ],
+      "count_unit": "users"
+    },
+    "values": {
+      "eligible": {
+        "raw": "50000",
+        "unit": "users",
+        "precision": 0,
+        "display": "50,000"
+      },
+      "fixed": {
+        "raw": "6000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD 6,000"
+      },
+      "per_order": {
+        "raw": "18",
+        "unit": "USD",
+        "precision": 2,
+        "display": "USD 18.00"
+      },
+      "lift_0_loss_0": {
+        "raw": "-6000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −6,000"
+      },
+      "lift_0_loss_0_per_eligible": {
+        "raw": "-0.12",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.12 per user"
+      },
+      "lift_0_loss_9000": {
+        "raw": "-15000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −15,000"
+      },
+      "lift_0_loss_9000_per_eligible": {
+        "raw": "-0.3",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.30 per user"
+      },
+      "lift_1_loss_0": {
+        "raw": "3000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD +3,000"
+      },
+      "lift_1_loss_0_per_eligible": {
+        "raw": "0.06",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD +0.06 per user"
+      },
+      "lift_1_loss_9000": {
+        "raw": "-6000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD −6,000"
+      },
+      "lift_1_loss_9000_per_eligible": {
+        "raw": "-0.12",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD −0.12 per user"
+      },
+      "lift_2_loss_0": {
+        "raw": "12000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD +12,000"
+      },
+      "lift_2_loss_0_per_eligible": {
+        "raw": "0.24",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD +0.24 per user"
+      },
+      "lift_2_loss_9000": {
+        "raw": "3000",
+        "unit": "USD",
+        "precision": 0,
+        "display": "USD +3,000"
+      },
+      "lift_2_loss_9000_per_eligible": {
+        "raw": "0.06",
+        "unit": "USD/user",
+        "precision": 2,
+        "display": "USD +0.06 per user"
+      }
+    },
+    "status": "source-reconciled and independently recomputed",
+    "scenarios": [
+      {
+        "id": "lift_0_loss_0",
+        "lift_pp": "0",
+        "loss_usd": "0",
+        "placement": "main"
+      },
+      {
+        "id": "lift_0_loss_9000",
+        "lift_pp": "0",
+        "loss_usd": "9000",
+        "placement": "main"
+      },
+      {
+        "id": "lift_1_loss_0",
+        "lift_pp": "1",
+        "loss_usd": "0",
+        "placement": "main"
+      },
+      {
+        "id": "lift_1_loss_9000",
+        "lift_pp": "1",
+        "loss_usd": "9000",
+        "placement": "main"
+      },
+      {
+        "id": "lift_2_loss_0",
+        "lift_pp": "2",
+        "loss_usd": "0",
+        "placement": "main"
+      },
+      {
+        "id": "lift_2_loss_9000",
+        "lift_pp": "2",
+        "loss_usd": "9000",
+        "placement": "main"
+      }
+    ],
+    "interpretation": {
+      "lift_0_loss_0": "loss",
+      "lift_0_loss_9000": "loss",
+      "lift_1_loss_0": "gain",
+      "lift_1_loss_9000": "loss",
+      "lift_2_loss_0": "gain",
+      "lift_2_loss_9000": "gain"
+    }
+  }
+}

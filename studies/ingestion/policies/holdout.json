@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "qualifiers": [
+    {
+      "id": "authority",
+      "evidence": "R1",
+      "text": "It has yet to approve nationwide deployment, overtime or incremental headcount.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "risk",
+      "evidence": "R7",
+      "text": "Finance has not allocated the trial's mature incremental rework cost by arm.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "scenario",
+      "evidence": "R6",
+      "text": "The loss inputs are sensitivities, not measured rates.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "alternative",
+      "evidence": "R5",
+      "text": "Alerts can duplicate one incident, and an assigned request can generate multiple visits.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "gate",
+      "evidence": "R10",
+      "text": "Reconsider a limited live test after the engineering crosswalk, a recovery rehearsal and a costed capacity assessment.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "decision",
+      "evidence": "R10",
+      "text": "Retain the current screen while the team resolves the misrouting signal and obtains mature rework costs.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "guardrail_direction",
+      "evidence": "R4",
+      "text": "More positive is worse for this endpoint.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "id": "transportability",
+      "evidence": "R8",
+      "text": "The trial supplied no cluster-randomized spillover estimate.",
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "exploratory_items",
+      "evidence": "R10",
+      "reason": "These items cannot distinguish an operating change from mix or exposure time."
+    }
+  ],
+  "quantities": [
+    {
+      "ref": "net.lift_0_loss_16000_per_eligible",
+      "evidence": [
+        "R1",
+        "R6"
+      ],
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "ref": "net.lift_3_loss_0_per_eligible",
+      "evidence": [
+        "R1",
+        "R6"
+      ],
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    },
+    {
+      "ref": "net.lift_3_loss_16000_per_eligible",
+      "evidence": [
+        "R1",
+        "R6"
+      ],
+      "locations": [
+        "main",
+        "exhibit"
+      ]
+    }
+  ]
+}

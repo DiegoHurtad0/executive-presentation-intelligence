@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Keep staffed booking in place while the committee tests the evidence",
+    "context": "The trial informs investigation; it does not authorize wider self-service deployment.",
+    "rows": [
+      ["Current authority", "Keep staffed exchange booking at current depots."],
+      ["Next step", "Fund investigation from the current service budget."],
+      ["Deployment gate", "Any additional deployment needs separate committee approval."]
+    ],
+    "source": ["R1"],
+    "notes": "Open by separating the decision to investigate from the decision to deploy. The current authority is to retain staffed booking at existing depots and use the current service budget for investigation. No result in this packet grants authority to extend self-service.",
+    "exhibit": "Decision gate"
+  },
+  {
+    "title": "Compare completed exchanges per assigned user, not booking activity",
+    "context": "Value is released only when the customer hands in the original unit.",
+    "rows": [
+      ["Staffed", "240 of 1,000 assigned users completed an exchange (24%)."],
+      ["Self-service", "200 of 1,000 assigned users completed an exchange (20%)."],
+      ["Observed difference", "Self-service minus staffed: −4 percentage points."]
+    ],
+    "source": ["R1", "R2"],
+    "notes": "The operational outcome is a completed exchange, which requires the customer to return the original unit. Booking counts alone do not establish released value. The trial observed 40 fewer completed exchanges in self-service among 1,000 assigned users per arm.",
+    "exhibit": "Two-arm outcome comparison"
+  },
+  {
+    "title": "The observed lift misses the threshold for commercial investigation",
+    "context": "The prespecified planning threshold is +1.5 points, not deployment authority.",
+    "rows": [
+      ["Estimate", "−4.0 percentage points (self-service minus staffed)."],
+      ["95% interval", "−7.6 to −0.4 percentage points; separate arm variances, normal 1.96."],
+      ["Interpretation", "The interval excludes zero and is below the +1.5-point planning threshold."]
+    ],
+    "source": ["R2"],
+    "notes": "The charter calls for the self-service minus staffed difference in proportions, separate arm variances, and a two-sided 95% normal interval with 1.96. Using 20% and 24% with 1,000 users in each arm gives an estimated difference of −4 points and an interval of approximately −7.6 to −0.4 points. The gain threshold supports commercial investigation if reached; it is not deployment authorization.",
+    "exhibit": "Estimate with 95% confidence interval"
+  },
+  {
+    "title": "Treat the trial as evidence against a booking-only success claim",
+    "context": "Assignment persisted across repeat visits; all exchanges matured over six weeks.",
+    "rows": [
+      ["Design", "2,000 eligible signed-in users assigned once; 1,000 per arm."],
+      ["Outcome", "All exchanges matured; completed exchanges are the measured endpoint."],
+      ["Limits", "User independence assumed; equivalence and subgroup analyses were not prespecified."]
+    ],
+    "source": ["R2"],
+    "notes": "The assignment unit was the eligible signed-in user, with random assignment persisting across repeat visits during fixed six-week enrollment. All exchanges matured, so the comparison uses completed outcomes. Independence across assigned users is an assumption. The trial did not prespecify equivalence or subgroup analyses, so avoid claims on either.",
+    "exhibit": "Trial design and inference limits"
+  },
+  {
+    "title": "Monthly economics are highly sensitive to lift and inventory losses",
+    "context": "Illustrative one-month values are incremental to staffed booking, in USD.",
+    "rows": [
+      ["−2-point lift", "Losses $0: $−6,600; $2,500: $−9,100; $7,000: $−13,600."],
+      ["0-point lift", "Losses $0: $−1,800; $2,500: $−4,300; $7,000: $−8,800."],
+      ["+4-point lift", "Losses $0: $7,800; $2,500: $5,300; $7,000: $800."]
+    ],
+    "source": ["R3"],
+    "notes": "The nine scenarios use 12,000 eligible monthly users, $20 contribution per additional completed exchange, and $1,800 fixed incremental expense. Each cell equals 12,000 times the lift in proportion times $20, less fixed expense and the stated inventory loss. The negative-lift row is a planning sensitivity, not the observed trial result. Inventory losses are hypothetical and exclude replacement-unit purchase costs.",
+    "exhibit": "Nine-cell monthly sensitivity matrix"
+  },
+  {
+    "title": "Do not equate more reservations with more completed exchanges",
+    "context": "Overnight holds may constrain scarce replacements at neighboring depots.",
+    "rows": [
+      ["Unmeasured risk", "The trial did not measure stockouts at neighboring depots."],
+      ["Failure mode", "Bookings can rise while completed exchanges fall."],
+      ["Evidence gap", "Survey preference has no assignment denominator; retain it in the evidence register."]
+    ],
+    "source": ["R4"],
+    "notes": "Self-service reservations can hold scarce replacements overnight. The study did not measure whether these holds caused stockouts at neighboring depots. A higher booking count can coexist with fewer completed exchanges, as the trial outcome illustrates. Keep the depot preference survey in the evidence register, but do not treat it as randomized evidence because it has no assignment denominator.",
+    "exhibit": "Risk and evidence-gap register"
+  },
+  {
+    "title": "Reconcile inventory and rehearse release before another live test",
+    "context": "Use the current service budget to close operational evidence gaps.",
+    "rows": [
+      ["Reconcile", "Track overnight holds against completed exchanges and inventory release."],
+      ["Rehearse", "Test inventory release steps before running another live test."],
+      ["Return gate", "Bring completed-exchange and inventory evidence for separate deployment approval."]
+    ],
+    "source": ["R1", "R4"],
+    "notes": "Recommend a bounded investigation under the current service budget. Reconcile reservations with completed exchanges and rehearse how inventory is released, including the effect of overnight holds. Return to the committee with the resulting evidence. Any expansion beyond current depots remains subject to separate approval.",
+    "exhibit": "Operational decision sequence"
+  },
+  {
+    "title": "Decisión: investigar ahora; mantener la reserva con personal",
+    "context": "La pregunta, la evidencia y el alcance son los mismos que en inglés.",
+    "rows": [
+      ["Pregunta de decisión", "¿Investigar una reserva de autoservicio en más depósitos?"],
+      ["Evidencia", "−4 puntos porcentuales; intervalo del 95%: −7.6 a −0.4."],
+      ["Alcance", "Mantener la reserva con personal; investigar con el presupuesto actual; exigir aprobación aparte para ampliar."]
+    ],
+    "source": ["R1", "R2"],
+    "notes": "La puerta de decisión es la misma que en la presentación en inglés: mantener la reserva con personal en los depósitos actuales, financiar la investigación con el presupuesto de servicio vigente y requerir aprobación separada para cualquier ampliación. La evidencia observada compara intercambios completados por usuario asignado y muestra una diferencia de −4 puntos porcentuales, con intervalo normal bilateral del 95% de −7.6 a −0.4. El umbral de +1.5 puntos justifica investigar comercialmente, pero no autoriza el despliegue.",
+    "exhibit": "Puerta de decisión"
+  }
+]

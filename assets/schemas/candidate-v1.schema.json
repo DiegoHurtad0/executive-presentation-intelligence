@@ -1,0 +1,397 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Candidate claim assessment v1",
+  "$defs": {
+    "requirement": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "quantity",
+            "qualifier",
+            "interpretation",
+            "scenario"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "locations": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "main",
+              "exhibit",
+              "notes",
+              "appendix",
+              "register"
+            ]
+          }
+        },
+        "value": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "evidence",
+        "locations",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "original": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "location": {
+          "enum": [
+            "main",
+            "exhibit",
+            "notes",
+            "appendix",
+            "register"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "missing",
+            "contradictory",
+            "unsupported",
+            "ambiguous",
+            "requires_semantic_review",
+            "rejected"
+          ]
+        },
+        "detected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "calculation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "ref",
+        "original",
+        "text",
+        "evidence",
+        "location",
+        "status",
+        "detected",
+        "calculation_refs"
+      ],
+      "additionalProperties": false
+    },
+    "defect": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ref": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "missing",
+            "contradictory",
+            "unsupported",
+            "ambiguous",
+            "requires_semantic_review",
+            "rejected"
+          ]
+        },
+        "code": {
+          "type": "string"
+        },
+        "requirement": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim",
+        "ref",
+        "status",
+        "code",
+        "requirement"
+      ],
+      "additionalProperties": false
+    },
+    "change": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": "string"
+        },
+        "ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "action": {
+          "enum": [
+            "replace",
+            "supply",
+            "normalize_reference"
+          ]
+        },
+        "before": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "after": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim",
+        "ref",
+        "action",
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    },
+    "stage": {
+      "type": "object",
+      "properties": {
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "missing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "defects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/defect"
+          }
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "review_required"
+          ]
+        }
+      },
+      "required": [
+        "claims",
+        "missing",
+        "defects",
+        "status"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "source_sha256": {
+          "type": "string"
+        },
+        "draft_sha256": {
+          "type": "string"
+        },
+        "requirements": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "first": {
+          "$ref": "#/$defs/stage"
+        },
+        "final": {
+          "$ref": "#/$defs/stage"
+        },
+        "attempts": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/change"
+          }
+        },
+        "exclusions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ref",
+              "evidence",
+              "reason",
+              "location"
+            ],
+            "properties": {
+              "ref": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "reason": {
+                "type": "string"
+              },
+              "location": {
+                "const": "register"
+              }
+            }
+          }
+        },
+        "inferences": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "interval_vs_threshold": {
+                "enum": [
+                  "below",
+                  "above",
+                  "crosses",
+                  "touches_lower",
+                  "touches_upper",
+                  "equal"
+                ]
+              },
+              "interval_vs_zero": {
+                "enum": [
+                  "below",
+                  "above",
+                  "crosses",
+                  "touches_lower",
+                  "touches_upper",
+                  "equal"
+                ]
+              },
+              "point_reaches_threshold": {
+                "type": "boolean"
+              },
+              "interval_supports_at_least_threshold": {
+                "type": "boolean"
+              },
+              "interval_supports_strictly_above_threshold": {
+                "type": "boolean"
+              },
+              "inconclusive_for_direction": {
+                "type": "boolean"
+              },
+              "inconclusive_for_at_least_threshold": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "interval_vs_threshold",
+              "interval_vs_zero",
+              "point_reaches_threshold",
+              "interval_supports_at_least_threshold",
+              "interval_supports_strictly_above_threshold",
+              "inconclusive_for_direction",
+              "inconclusive_for_at_least_threshold"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "version",
+        "source_sha256",
+        "requirements",
+        "first",
+        "final",
+        "attempts",
+        "changes",
+        "exclusions",
+        "inferences"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "final": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "rejected"
+            }
+          },
+          "required": [
+            "status"
+          ],
+          "additionalProperties": false
+        },
+        "error": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "final",
+        "error"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

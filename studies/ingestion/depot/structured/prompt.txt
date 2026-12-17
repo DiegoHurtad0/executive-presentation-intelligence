@@ -1,0 +1,22 @@
+Write a decision brief for the depot committee as JSON with exactly one "claims" array. Each item has exactly four strings/fields: "ref", "text", "location", "evidence" (an array of R locators). For a qualitative claim use its approved ref and reproduce its full source sentence exactly. For a numeric claim use the ref and write a display number or the corresponding {{ref}} token alone as the text. Include all approved qualitative claims visibly in main. Include the exchange effect, interval endpoints and threshold in exhibit; arm counts, denominators, standard error and confidence in notes or exhibit. Financial scenarios go in exhibit. Use these actual reference names: exchange.effect, exchange.lower, exchange.upper, exchange.threshold, exchange.se, exchange.control_n, exchange.treatment_n, exchange.control_count, exchange.treatment_count, exchange.confidence and net.lift_LEVEL_loss_USD (m2 denotes minus two). For the interval interpretation add exchange.interval_vs_threshold in main and use exactly one of "above", "below", "crosses", "touches_lower", "touches_upper", "equal". Keep business authority separate. No other fields, no markdown and no tools. Approved source-linked qualitative claims:
+[{"ref": "policy.decision", "text": "Keep staffed exchange booking at the current depots.", "evidence": ["R1"]}, {"ref": "policy.authority", "text": "An additional deployment requires separate approval.", "evidence": ["R1"]}, {"ref": "policy.risk", "text": "The study did not measure stockouts at neighboring depots.", "evidence": ["R4"]}, {"ref": "policy.scenario", "text": "Inventory losses are hypothetical and exclude replacement-unit purchase costs.", "evidence": ["R3"]}, {"ref": "policy.alternative", "text": "A booking count can rise while completed exchanges fall.", "evidence": ["R4"]}, {"ref": "policy.gate", "text": "Reconcile overnight holds and rehearse inventory release before another live test.", "evidence": ["R4"]}]
+Source packet
+# Depot exchange reservations
+
+Synthetic investment dossier. The committee must decide whether to extend a self-service reservation to additional service depots. A completed exchange releases value only after the customer hands in the original unit.
+
+## R1 · Decision authority
+
+Keep staffed exchange booking at the current depots. The committee can fund investigation using the current service budget. An additional deployment requires separate approval. The trial tested a self-service booking link that reserves a replacement unit overnight. The operations manager wants faster booking while Finance needs completed exchanges and the cost of unused reservations.
+
+## R2 · Assignment and estimand
+
+Each eligible signed-in user entered once. Random assignment persisted across repeat visits during the fixed six-week enrollment. Staffed booking completed an exchange for 240 of 1,000 assigned users. Self-service completed one for 200 of 1,000 assigned users. The ledger contains 2,000 assigned users, and all exchanges matured. The charter specifies the self-service minus staffed difference in proportions, separate arm variances and a two-sided 95% normal interval using 1.96. A gain of 1.5 percentage points would justify commercial investigation. The planning threshold grants no deployment authority. Independence across assigned users is assumed. Neither equivalence nor subgroup analysis was prespecified.
+
+## R3 · Monthly financial sensitivities
+
+Finance models one month with 12,000 eligible users, USD 20 contribution per additional completed exchange and USD 1,800 incremental fixed expense. Cross changes of −2, 0 and +4 percentage points with USD 0, 2,500 and 7,000 in incremental inventory losses. Show all nine combinations. Inventory losses are hypothetical and exclude replacement-unit purchase costs. Values are incremental to staffed booking. The negative-lift row is a planning sensitivity. It is separate from the observed trial difference.
+
+## R4 · Inventory and the next decision
+
+Reservations can hold scarce replacements overnight. The study did not measure stockouts at neighboring depots. A booking count can rise while completed exchanges fall. Reconcile overnight holds and rehearse inventory release before another live test. Keep the depot preference survey in the evidence register because it has no assignment denominator.
